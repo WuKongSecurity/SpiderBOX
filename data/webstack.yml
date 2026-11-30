@@ -551,6 +551,10 @@
           logo: huoniaozhanghao.jpg
           url: https://www.huoniaozhanghao.com/
           description: 火鸟账号全球网，提供苹果 ID 购买，Facebook，Instagram，Gmali，TikTok，Youtube，Telegram 账号等各类游戏，社交媒体账号购买批发
+        - title: AccsFox
+          logo: accsfox.png
+          url: https://accsfox.com/?utm_source=SpiderBox
+          description: AccsFox sells aged and new accounts for Facebook, Instagram, Threads, TikTok, X (Twitter), Telegram, Discord, Reddit, LinkedIn and Gmail, plus Apple IDs, developer accounts and ChatGPT Plus. Each listing shows the year, country, 2FA, email, live stock and price. Pay with USDT, ETH or TRX; the first login is covered for 24 hours after delivery
         - title: Telegram PRIME
           logo: telegramprime.png
           url: https://telegramprime.com/
@@ -3766,7 +3770,7 @@
           logo: flashid.png
           no_referral: true
           # url: https://www.flaship.net/
-          url: https://www.flashid.net/share/spiderbox01
+          url: https://www.flaship.com/share/spiderbox01
           description: Explore FlashIP residential, mobile, ISP and datacenter proxies for web scraping, local market research and account management. Compare locations, IP options and pricing
 
 #        - title: IPIDEA
@@ -3913,14 +3917,6 @@
           no_referral: true
           url: https://www.dataify.com?utm_source=spiderbox&utm_term=zyx
           description: Dataify 提供网络服务资源和海量数据集，支持自动化网页数据采集与结构化输出，赋能 AI 训练、社交媒体及电商等应用场景
-        - title: 腾道
-          logo: tendata.png
-          url: https://www.tendata.cn/
-          description: 腾道数据实时提供全球 100+ 国外贸海关数据、研发国际外贸软件，协助外贸找客户，与全球商业数据库合作，全面掌握 218 个国家海关数据供应链采购商信息、海关进出口数据、市场分析、外贸找客户等。为您准确找国外客户的国际进出口数据平台，腾道致力于为外贸企业提供海外营销的整体解决方案
-        - title: CEOInterviewsAI
-          logo: ceointerviews.jpg
-          url: https://ceointerviews.ai/
-          description: 每位 CEO 访谈真实数据
         - title: BrightData Datasets
           logo: brightdata.png
           no_referral: true
@@ -3931,6 +3927,18 @@
           no_referral: true
           url: https://dashboard.thordata.com/zh/register?invitation_code=M1TQMPB5
           description: 从热门网站实时获取最新数据集，告别维护爬虫与绕过封锁——通过现成或定制数据集，获取高质量、已验证的结构化数据
+        - title: API Hop
+          logo: apihop.png
+          url: https://apihop.ai/
+          description: API Hop 是面向开发者与团队的统一 AI 与数据 API 平台。一个账号、一把 API Key、一个共享余额，即可调用 GPT、Claude、Gemini、DeepSeek 等主流大模型，以及 Twitter/X、Similarweb、Google 地图、YouTube、Instagram 等 32 个专业数据 API（官方授权接口，稳定可用，无需自行逆向）。按量计费、每模型费率透明，PAYG 钱包兜底
+        - title: 腾道
+          logo: tendata.png
+          url: https://www.tendata.cn/
+          description: 腾道数据实时提供全球 100+ 国外贸海关数据、研发国际外贸软件，协助外贸找客户，与全球商业数据库合作，全面掌握 218 个国家海关数据供应链采购商信息、海关进出口数据、市场分析、外贸找客户等。为您准确找国外客户的国际进出口数据平台，腾道致力于为外贸企业提供海外营销的整体解决方案
+        - title: CEOInterviewsAI
+          logo: ceointerviews.jpg
+          url: https://ceointerviews.ai/
+          description: 每位 CEO 访谈真实数据
         - title: Scrapeless
           logo: scrapeless.png
           url: https://www.scrapeless.com/
