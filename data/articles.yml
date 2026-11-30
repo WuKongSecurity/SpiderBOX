@@ -1,6 +1,26 @@
 - icon: fas fa-list
   list:
   - links:
+    - author: 只记得当时月色溶溶
+      release_time: 2026.11.29 15:16:29
+      title: win11液体玻璃材质dock栏与系统组件
+      url: https://www.bilibili.com/video/BV1Co1LzEEck
+    - author: 冷月不是程序员
+      release_time: 2026.11.25 22:46:48
+      title: 【教程】一个视频带你搞懂静态库
+      url: https://www.bilibili.com/video/BV1FJyrz2E88
+    - author: AngelToms
+      release_time: 2026.11.25 09:39:24
+      title: 基于linker的so加固-linker执行流程2
+      url: https://www.bilibili.com/video/BV151yizWEqZ
+    - author: 逆向狗都不学
+      release_time: 2026.11.24 10:58:05
+      title: Android逆向之SO文件脱壳
+      url: https://www.bilibili.com/video/BV15iyRzVE7E
+    - author: Breeze_122134
+      release_time: 2026.11.23 21:43:37
+      title: 智能体客服demo
+      url: https://www.bilibili.com/video/BV1eayXzTESM
     - author: AngelToms
       release_time: 2026.11.17 13:38:46
       title: 基于linker的so加固-linker执行流程1
@@ -101,156 +121,180 @@
       release_time: 2026.10.27 00:27:54
       title: 密码学补完计划[第四十九期] Schnorr
       url: https://www.bilibili.com/video/BV1qbno6GEUh
-    - author: 如意-AI浏览器开发
-      release_time: 2026.10.26 22:41:36
-      title: 腾讯天御无感/滑块验证码 ruyijs一键秒杀
-      url: https://www.bilibili.com/video/BV13rno6PEvn
-    - author: 和沐阳学逆向与Ai
-      release_time: 2026.10.26 10:00:00
-      title: 90.不用 Root、不用 Frida,安卓Flutter抓包新方法。eMudhra 证书事件
-      url: https://www.bilibili.com/video/BV1cynU6FEix
-    - author: 小爬菜咦
-      release_time: 2026.10.25 21:26:25
-      title: 通杀jsvmp全量反编译skill思路
-      url: https://www.bilibili.com/video/BV1pxnS6wE6S
-    - author: B站用户骚神
-      release_time: 2026.10.25 10:40:03
-      title: AI操作Photoshop编辑PSD文件！
-      url: https://www.bilibili.com/video/BV1rAH36xEU8
-    - author: 冷月不是程序员
-      release_time: 2026.10.24 20:46:29
-      title: 【教程】一个视频带你搞懂DLL代理
-      url: https://www.bilibili.com/video/BV1NTHK6EEaM
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
-    - author: 菜鸟学Python编程
-      release_time: 2026.11.17 17:19:00
-      title: 优秀开源项目系列 Vol.02 | 5s盾solve
-      url: https://mp.weixin.qq.com/s?__biz=MzAwNTY1OTg0MQ==&mid=2647566753&idx=1&sn=fa27928bab695aa5e650edb3f3f0bbd9
+    - author: 逆向有你
+      release_time: 2026.11.30 09:14:24
+      title: 安卓逆向 -- 某健身APP会员破解分析
+      url: https://mp.weixin.qq.com/s?__biz=MzA4MzgzNTU5MA==&mid=2652042254&idx=1&sn=e326d32913d95e269e6270177a43749f
+    - author: 爬虫逆向技术栈
+      release_time: 2026.11.30 08:30:00
+      title: JSVMP 虚拟机原理（一）：架构基础
+      url: https://mp.weixin.qq.com/s?__biz=Mzk0MjM5MTU3Ng==&mid=2247484019&idx=1&sn=e26f57574108470ad78fbb16cdbfa03f
+    - author: 影17
+      release_time: 2026.11.27 16:09:50
+      title: 简单分析下酷航app
+      url: https://mp.weixin.qq.com/s?__biz=MzkxNzU4OTE4OA==&mid=2247490921&idx=1&sn=a6458ca365670ddfa684d0626a57fd7c
     - author: 柳絮的学习杂记
-      release_time: 2026.11.17 17:05:45
-      title: 许愿式编程之 kasada app
-      url: https://mp.weixin.qq.com/s?__biz=MzIzMDEwOTY4MA==&mid=2247483778&idx=1&sn=35518a25a009eedec954927e1f8796da
-    - author: 猿人学Python
-      release_time: 2026.11.17 16:09:08
-      title: 小伙伴抢茅台获刑三年-爬虫er100人
-      url: https://mp.weixin.qq.com/s?__biz=MjM5NjE0NTY5OA==&mid=2448550544&idx=1&sn=73a93b4254b38cf4649474a5b6950a10
+      release_time: 2026.11.27 15:56:25
+      title: kasada 反解
+      url: https://mp.weixin.qq.com/s?__biz=MzIzMDEwOTY4MA==&mid=2247483782&idx=1&sn=5a368e289f63ca80a8f2003bbf02a6db
     - author: 菜鸟学Python编程
-      release_time: 2026.11.16 17:21:00
-      title: 优秀开源项目系列 Vol.01 | Webcrack
-      url: https://mp.weixin.qq.com/s?__biz=MzAwNTY1OTg0MQ==&mid=2647566739&idx=1&sn=d688824185a410e8a378b83a500aad6f
-    - author: 哆啦安全
-      release_time: 2026.11.16 14:09:51
-      title: 纵深防御与默认安全：Android安全体系的“最终形态”如何构建
-      url: https://mp.weixin.qq.com/s?__biz=Mzg2NzUzNzk1Mw==&mid=2247501555&idx=1&sn=a928298b3db2886fda132b82f03cc1cd
+      release_time: 2026.11.27 14:00:00
+      title: 优秀开源项目系列 Vol.08 | never_jscore
+      url: https://mp.weixin.qq.com/s?__biz=MzAwNTY1OTg0MQ==&mid=2647566804&idx=1&sn=72741149d48553cf6e0a92029a0fe758
     - author: 轩辕的编程宇宙
-      release_time: 2026.11.16 10:52:15
-      title: 24分钟，AI从零造出C编译器，还用它做了个超级玛丽
-      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507111&idx=1&sn=b8d89dde15a48793ca5184a70dc45658
-    - author: 测试工程师成长之路
-      release_time: 2026.11.16 08:30:00
-      title: 126 个链接，换回 41 GB：AI 工具吃掉的 C 盘，还能这么要回来
-      url: https://mp.weixin.qq.com/s?__biz=MzUyNzQ3MTUxMw==&mid=2247579522&idx=1&sn=f1b4f111bf5d6ecef6c6cf95e7b0b78a
-    - author: 榫卯江湖
-      release_time: 2026.11.16 08:11:00
-      title: eCaptureQ 新版，让 Android 抓到的明文更好读
-      url: https://mp.weixin.qq.com/s?__biz=MzUyMDM0OTY5NA==&mid=2247485359&idx=1&sn=31032ac0690ae08475eb563344f16464
-    - author: 将往的爬虫逆向日记
-      release_time: 2026.11.14 18:59:58
-      title: 上千交易员都在用的免费电力网站更新：全国代理购电价格公示数据全量免费下载，煤价实时追踪，负荷预测学习
-      url: https://mp.weixin.qq.com/s?__biz=MzI1MjE1NjIyMw==&mid=2650862665&idx=1&sn=0cb1286e38ef0c36beef2db356514069
-    - author: QDII研究员
-      release_time: 2026.11.14 01:25:19
-      title: 持续更新qdiilens
-      url: https://mp.weixin.qq.com/s?__biz=MzA3NDI2MDQ4OA==&mid=2247484899&idx=1&sn=2aaff9610cdd3841283a2cca78015493
-    - author: 零基础爬虫第一天
-      release_time: 2026.11.13 21:46:41
-      title: art相关1-通过一个frida脚本了解dex结构体
-      url: https://mp.weixin.qq.com/s?__biz=Mzg4OTgxOTI3Mg==&mid=2247484825&idx=1&sn=e80a6da7a3ece829e74203530da07642
-    - author: QDII研究员
-      release_time: 2026.11.13 16:28:10
-      title: QDII日报｜11月13日：纳指100溢价全线回升，高溢价ETF重回17只
-      url: https://mp.weixin.qq.com/s?__biz=MzA3NDI2MDQ4OA==&mid=2247484893&idx=1&sn=4bd500f26532dfa2b566ab5f3a8c0f3e
+      release_time: 2026.11.27 11:01:30
+      title: AI冲击太猛，已经没人在Stack Overflow提问了···
+      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507202&idx=1&sn=615e3c89fade0141ed0ee3302b0710b8
+    - author: 菜鸟学Python编程
+      release_time: 2026.11.26 17:32:00
+      title: 优秀开源项目系列 Vol.07 | iv8
+      url: https://mp.weixin.qq.com/s?__biz=MzAwNTY1OTg0MQ==&mid=2647566800&idx=1&sn=52f0b96da09a1f1c7b9e58e0db943849
     - author: 轩辕的编程宇宙
-      release_time: 2026.11.13 15:28:39
-      title: 代码生成视频这条路，又诞生一个神器，自媒体做MG动画视频告别手搓时代
-      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507099&idx=1&sn=e46b4e09be4fd252714fac74b904c60e
-    - author: 吾爱破解论坛
-      release_time: 2026.11.13 12:20:30
-      title: 披着系统助手的外衣——SystemHelper后门服务分析
-      url: https://mp.weixin.qq.com/s?__biz=MjM5Mjc3MDM2Mw==&mid=2651144871&idx=1&sn=d622fc938a7ad5cbd0d6e028559dc44b
-    - author: Coder小Q
-      release_time: 2026.11.13 08:30:12
-      title: 【杂谈】三藏借符过经阁　八戒换号讨便宜
-      url: https://mp.weixin.qq.com/s?__biz=MzUwOTc3MTQyNg==&mid=2247498269&idx=1&sn=bd0281701c7a5275ff2a2586e5455a0f
-    - author: We逆向
-      release_time: 2026.11.12 20:14:47
-      title: 没有微信也能运行和调试手机小程序？一个带DevTools和插件功能的小程序运行时！
-      url: https://mp.weixin.qq.com/s?__biz=MzY4NzUxNDIwMw==&mid=2247483694&idx=1&sn=38c509ada47945cc1e8ea1102c897ce5
-    - author: QDII研究员
-      release_time: 2026.11.12 16:23:11
-      title: QDII日报｜11月12日：纳指100溢价全线回落，中位数单日降3.51个百分点
-      url: https://mp.weixin.qq.com/s?__biz=MzA3NDI2MDQ4OA==&mid=2247484888&idx=1&sn=75f86ad06d8efc9076a833f28e0175c5
+      release_time: 2026.11.26 16:42:27
+      title: 疑似Opus5.6作品，如果今天只能说一次卧槽，那一定是它！
+      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507187&idx=1&sn=7a5f50c792daa35fae80606550d1f39c
+    - author: jqiu爬虫分析日记
+      release_time: 2026.11.26 16:19:41
+      title: Shopee SG Android 设备注册拆解：300 多项设备信息，究竟上报了什么？
+      url: https://mp.weixin.qq.com/s?__biz=Mzk0ODMwNzg4MA==&mid=2247483918&idx=1&sn=674a5dba42570fd8dc5bb99a90360164
     - author: 极验
-      release_time: 2026.11.12 16:00:00
-      title: 为什么拦截率达到90%，黑产攻击仍然不会停止？
-      url: https://mp.weixin.qq.com/s?__biz=MzI2MDE5MTQxNg==&mid=2649724865&idx=1&sn=b8835b2c1b5b00a513f360dda9e2f061
-    - author: 个人信息与数据保护实务评论
-      release_time: 2026.11.12 15:55:46
-      title: 浙江网信办等部门发布2026版浙江自贸区数据出境负面清单
-      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521168&idx=1&sn=39f79a6e274eaa79d94511672955c538
-    - author: 个人信息与数据保护实务评论
-      release_time: 2026.11.12 15:55:46
-      title: 欧洲数据保护委员会明确2027年第六次协调执法行动主题：招聘环节的自动化决策
-      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521168&idx=2&sn=372215f4f5ff03f1eb592904e46b6516
-    - author: QDII研究员
-      release_time: 2026.11.11 17:17:29
-      title: QDII日报｜11月11日：美股回调引发抢筹，纳指100溢价全线走扩
-      url: https://mp.weixin.qq.com/s?__biz=MzA3NDI2MDQ4OA==&mid=2247484883&idx=1&sn=c15599905fdd11ee1cc74cc0a976cb94
-    - author: 个人信息与数据保护实务评论
-      release_time: 2026.11.11 17:03:23
-      title: 上海市网信办通报2026年第七批属地App问题（智能设备专项）
-      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521144&idx=1&sn=5e8ed82e736b18d5ce2faa6701cbdebf
-    - author: 个人信息与数据保护实务评论
-      release_time: 2026.11.11 17:03:23
-      title: 联邦快递因虚假声明不出售共享个人信息等问题被加州隐私保护局处以297.5万美元罚款
-      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521144&idx=2&sn=14a1c2fa31a7bd7cd304117c1c418cdf
+      release_time: 2026.11.26 16:00:00
+      title: 稀缺资源被抢空，可能只是风险开始
+      url: https://mp.weixin.qq.com/s?__biz=MzI2MDE5MTQxNg==&mid=2649724902&idx=1&sn=8364f9f4aeda2ae77c0780574dda44d3
+    - author: 不落的逆向手札
+      release_time: 2026.11.26 14:51:01
+      title: 某皮请求头参数纯算分析
+      url: https://mp.weixin.qq.com/s?__biz=MzYzNTAzOTIxMw==&mid=2247484031&idx=1&sn=3de3ee91cbc0399a7c8d71565deb2432
     - author: 轩辕的编程宇宙
-      release_time: 2026.11.11 11:33:10
-      title: 用豆包工作做了一个AI信息追踪小助手，真香
-      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507025&idx=1&sn=2a2d7191285dfe92b1283e494141b82c
-    - author: 猿人学Python
-      release_time: 2026.11.11 11:03:02
-      title: 刚毕业就被按头实刑 - 爬虫er100人
-      url: https://mp.weixin.qq.com/s?__biz=MjM5NjE0NTY5OA==&mid=2448550536&idx=1&sn=81d2a19c7c7189154dccba9eecf67753
-    - author: 沐阳逆向与AI学习
-      release_time: 2026.11.11 10:00:00
-      title: 【双十一限时】安卓+iOS逆向双端全能课，双课合报直降千元
-      url: https://mp.weixin.qq.com/s?__biz=MzI2Mzk4MjczMQ==&mid=2247484747&idx=1&sn=19ac08d8a59a601bee8c50d53f731198
-    - author: QDII研究员
-      release_time: 2026.11.10 22:38:59
-      title: QDII日报｜11月10日：嘉实纳指100申购额度
-      url: https://mp.weixin.qq.com/s?__biz=MzA3NDI2MDQ4OA==&mid=2247484877&idx=1&sn=497a5cc7f948ddee723d2b3ec6524d12
-    - author: 上海电特安隐私安全运营技术
-      release_time: 2026.11.10 19:00:00
-      title: 双十一活动钜惠来袭
-      url: https://mp.weixin.qq.com/s?__biz=Mzg3NTYyMDcwNw==&mid=2247486347&idx=1&sn=26e81681b5d3b03a6902a9cc6b2fbd93
-    - author: 上海电特安隐私安全运营技术
-      release_time: 2026.11.10 19:00:00
-      title: AI逆向：07.MinimaxCode全功能无道德无围栏无拒绝不封号
-      url: https://mp.weixin.qq.com/s?__biz=Mzg3NTYyMDcwNw==&mid=2247486347&idx=2&sn=d38591f0168f4e6b55f087c0b384c38e
-    - author: 上海电特安隐私安全运营技术
-      release_time: 2026.11.10 19:00:00
-      title: FHV8：《03.案例2-Kasada风控逆向全流程实战》
-      url: https://mp.weixin.qq.com/s?__biz=Mzg3NTYyMDcwNw==&mid=2247486347&idx=3&sn=117955a51a669e875cfc544a9be6425a
+      release_time: 2026.11.26 12:49:26
+      title: 吃个瓜，T3 Code掀起了中推圈和英推圈大骂战，咋回事
+      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507171&idx=1&sn=96e3da27a719e20559f28b001456af22
+    - author: 软件安全与逆向分析
+      release_time: 2026.11.26 10:56:43
+      title: 2026年看过的那个爽剧，附推荐指数
+      url: https://mp.weixin.qq.com/s?__biz=MzU3MTY5MzQxMA==&mid=2247485526&idx=1&sn=a80d9c413b720c9207ba7d6a27e370d0
+    - author: 榫卯江湖
+      release_time: 2026.11.26 08:15:00
+      title: AI 加速攻击之后，防御如何跟上
+      url: https://mp.weixin.qq.com/s?__biz=MzUyMDM0OTY5NA==&mid=2247485382&idx=1&sn=5ad6c3b0a7ae027214bc402b7ef227fb
+    - author: 季东ooo
+      release_time: 2026.11.25 20:27:56
+      title: 某音App风控参数分析
+      url: https://mp.weixin.qq.com/s?__biz=MzkxNjczODUwMw==&mid=2247484942&idx=1&sn=3385ed001056c0ab6fb1384de51e30ec
+    - author: 毫不犹豫使用AI逆向
+      release_time: 2026.11.25 18:14:29
+      title: 某多多小球验证码纯协议+识别分析
+      url: https://mp.weixin.qq.com/s?__biz=Mzg4NDU4MDY3Nw==&mid=2247484017&idx=1&sn=b1e1068807697027bb7a7a0367f3c2c9
+    - author: 菜鸟学Python编程
+      release_time: 2026.11.25 17:25:00
+      title: 优秀开源项目系列 Vol.06 | Pyv8c
+      url: https://mp.weixin.qq.com/s?__biz=MzAwNTY1OTg0MQ==&mid=2647566794&idx=1&sn=ae86126295282ad5e47f7d6d27d9e5f6
+    - author: 个人信息与数据保护实务评论
+      release_time: 2026.11.25 16:38:25
+      title: 因未履行安全保护义务，福建两家公司被行政处罚
+      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521211&idx=1&sn=358517bf67fc6d0323447b75e96876bc
+    - author: 个人信息与数据保护实务评论
+      release_time: 2026.11.25 16:38:25
+      title: 国家网络安全通报中心通报86款违法违规收集使用个人信息的移动应用
+      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521211&idx=2&sn=89c1472e500b0f8b4257ca15ff700c39
+    - author: 逆向有你
+      release_time: 2026.11.25 11:17:53
+      title: 安卓逆向 -- root后可以做什么-使用np管理器跳过程序验证界面
+      url: https://mp.weixin.qq.com/s?__biz=MzA4MzgzNTU5MA==&mid=2652042246&idx=1&sn=b5703b733f8693b948d744b821c4968c
+    - author: ai辅助逆向手记
+      release_time: 2026.11.24 19:07:50
+      title: 逆向排查的四个思维坑
+      url: https://mp.weixin.qq.com/s?__biz=MzkxMzMxMjM0Ng==&mid=2247483923&idx=1&sn=97bcfb3ff09e4781cdb31683bb3a8acf
+    - author: 个人信息与数据保护实务评论
+      release_time: 2026.11.24 16:48:46
+      title: 工信部通报23款侵害用户权益App及SDK：信息窗口乱跳转、无法关闭，YY、虎扑、懂球帝、快看漫画等在列
+      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521205&idx=1&sn=0e26a5fca7f94b202a2f79bcf193026b
+    - author: 个人信息与数据保护实务评论
+      release_time: 2026.11.24 16:48:46
+      title: 使用敏感对话数据训练AI模型，比利时数据保护局责令某聊天机器人应用限期整改。
+      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521205&idx=2&sn=022572531a59716c9d9da0aa7634b4a6
+    - author: 毫不犹豫使用AI逆向
+      release_time: 2026.11.24 15:54:41
+      title: 企微纯协议接收图片与文件：从长连接解密到 CDN AES 还原
+      url: https://mp.weixin.qq.com/s?__biz=Mzg4NDU4MDY3Nw==&mid=2247484006&idx=1&sn=e0bb8e4efb90f38ac3d72b1765d43f45
+    - author: 哆啦安全
+      release_time: 2026.11.24 15:39:11
+      title: Android iOS HarmonyOS | 移动设备取证系统V3.0
+      url: https://mp.weixin.qq.com/s?__biz=Mzg2NzUzNzk1Mw==&mid=2247501592&idx=1&sn=77b37f7d95b57addf19a2c99c0eb5553
+    - author: 影17
+      release_time: 2026.11.24 14:37:21
+      title: 一周新羊毛！ HungerG – Qoder匿名编程！
+      url: https://mp.weixin.qq.com/s?__biz=MzkxNzU4OTE4OA==&mid=2247490895&idx=1&sn=6eb9a16e548410fcad5c178ed3c8febf
+    - author: 轩辕的编程宇宙
+      release_time: 2026.11.23 21:39:23
+      title: 刚刚，GLM-5.4端上桌了，实测视频效果非常惊艳！
+      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507156&idx=1&sn=ee5f06607ae4f4193607e1065575a35f
+    - author: 零基础爬虫第一天
+      release_time: 2026.11.23 20:42:35
+      title: art相关2-简略版dexdump和fix
+      url: https://mp.weixin.qq.com/s?__biz=Mzg4OTgxOTI3Mg==&mid=2247484833&idx=1&sn=99fcc37186c740f4e23317d6919f7b12
+    - author: 菜鸟学Python编程
+      release_time: 2026.11.23 09:03:10
+      title: 优秀开源项目系列 Vol.05 | UnTwist
+      url: https://mp.weixin.qq.com/s?__biz=MzAwNTY1OTg0MQ==&mid=2647566785&idx=1&sn=ee503ed188eeea76fcb41e99df8865da
+    - author: Coder小Q
+      release_time: 2026.11.23 08:30:00
+      title: 【杂谈】AI 生成的文字，水印藏在哪儿？
+      url: https://mp.weixin.qq.com/s?__biz=MzUwOTc3MTQyNg==&mid=2247498309&idx=1&sn=c5fc00a2c35f68b624322e0c41a93bfb
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
+    - author: hoshu
+      release_time: 2026.11.26 17:42:00
+      title: 转转逆向分享git项目缓发
+      url: https://www.52pojie.cn/thread-2139849-1-1.html
+    - author: HackXK
+      release_time: 2026.11.26 12:23:00
+      title: '[iOS]Surge 6的逆向分析'
+      url: https://www.52pojie.cn/thread-2139796-1-1.html
+    - author: lwxl
+      release_time: 2026.11.25 22:43:00
+      title: 逆向破解 椒盐音乐 12.6.0-play：混淆、防护与遥测的拆解笔记
+      url: https://www.52pojie.cn/thread-2139716-1-1.html
+    - author: hoshu
+      release_time: 2026.11.24 17:29:00
+      title: 某网易ai逆向战利品分享好，格斗游戏
+      url: https://www.52pojie.cn/thread-2139488-1-1.html
+    - author: kzn123123
+      release_time: 2026.11.23 23:36:00
+      title: 我把某果短剧 App 的广告，从代码层干掉了
+      url: https://www.52pojie.cn/thread-2139350-1-1.html
+    - author: 芽衣
+      release_time: 2026.11.23 21:54:00
+      title: RS文件管理器 RS manager 破解会员教程
+      url: https://www.52pojie.cn/thread-2139339-1-1.html
+    - author: hoshu
+      release_time: 2026.11.23 12:37:00
+      title: 某银行apk分享
+      url: https://www.52pojie.cn/thread-2139247-1-1.html
+    - author: Delov
+      release_time: 2026.11.22 17:19:00
+      title: 记一次协议逆向
+      url: https://www.52pojie.cn/thread-2139118-1-1.html
+    - author: taixiang
+      release_time: 2026.11.20 10:33:00
+      title: 荔枝微课视频下载 - 逆向分析报告
+      url: https://www.52pojie.cn/thread-2138800-1-1.html
+    - author: hoshu
+      release_time: 2026.11.19 16:27:00
+      title: 移动支付客户端逆向
+      url: https://www.52pojie.cn/thread-2138688-1-1.html
     - author: ZX0228
       release_time: 2026.11.18 16:32:00
       title: 【逆向分析】拆解一个多品牌车辆钓鱼平台——dxjusjm.com 全链路剖析
       url: https://www.52pojie.cn/thread-2138457-1-1.html
+    - author: imgjx
+      release_time: 2026.11.17 12:08:00
+      title: 【技术向吐槽】加固个屁：BLA v9 逆向吐槽及逆向过程
+      url: https://www.52pojie.cn/thread-2138186-1-1.html
     - author: imgjx
       release_time: 2026.11.16 16:38:00
       title: 【逆向分析】动手拆解BLA的JS WASM加固(V6)
@@ -263,6 +307,10 @@
       release_time: 2026.11.14 22:56:00
       title: 网易某某老鼠逆向记录 —— 补环境调试与动调调试
       url: https://www.52pojie.cn/thread-2137722-1-1.html
+    - author: top777
+      release_time: 2026.11.13 08:08:00
+      title: 从「自动扣费」到「逐章确认」：一款阅读 APP 听书模式的订阅逻辑逆向与改造
+      url: https://www.52pojie.cn/thread-2137309-1-1.html
     - author: wonhurry
       release_time: 2026.11.13 00:45:00
       title: 某邻开门逆向改成独立应用的探索过程--小白初体验
@@ -319,57 +367,94 @@
       release_time: 2026.10.29 19:46:00
       title: 某乖逻辑分析签名逆向与开发云查询设备情况系统
       url: https://www.52pojie.cn/thread-2134854-1-1.html
-    - author: '13955925361'
-      release_time: 2026.10.29 17:40:00
-      title: ob及变种混淆 ast 反解skill
-      url: https://www.52pojie.cn/thread-2134847-1-1.html
-    - author: 鬼魅王子
-      release_time: 2026.10.27 14:08:00
-      title: 某E开屏广告分析：云控、跳过按钮和链式启动
-      url: https://www.52pojie.cn/thread-2134455-1-1.html
-    - author: '13955925361'
-      release_time: 2026.10.26 22:02:00
-      title: 京东登录页wasm滑块逆向
-      url: https://www.52pojie.cn/thread-2134338-1-1.html
-    - author: 狂暴补师亚丝娜
-      release_time: 2026.10.26 19:23:00
-      title: 为了装逼在境外，我把 ColorOS 也逆向了
-      url: https://www.52pojie.cn/thread-2134323-1-1.html
-    - author: Liyunpeng
-      release_time: 2026.10.26 16:01:00
-      title: 如何逆向VMP
-      url: https://www.52pojie.cn/thread-2134287-1-1.html
-    - author: Liyunpeng
-      release_time: 2026.10.24 21:55:00
-      title: so里的加密算法怎么啃，unidbg+frida实操
-      url: https://www.52pojie.cn/thread-2134068-1-1.html
-    - author: '13955925361'
-      release_time: 2026.10.24 20:26:00
-      title: 瑞数6房地产网数据获取
-      url: https://www.52pojie.cn/thread-2134059-1-1.html
-    - author: 飞度设计
-      release_time: 2026.10.22 19:05:00
-      title: 分析某大wp主题9.1逆向授权过程
-      url: https://www.52pojie.cn/thread-2133783-1-1.html
-    - author: ProjektRed
-      release_time: 2026.10.22 09:54:00
-      title: 吉利车机（GKUI19）装第三方 App 记录：从开 ADB 到塞进 /system（小白向，上篇）
-      url: https://www.52pojie.cn/thread-2133683-1-1.html
-    - author: KayaREX
-      release_time: 2026.10.19 17:23:00
-      title: '[原创]REA逆向一切的能力99.9%来自AI本身'
-      url: https://www.52pojie.cn/thread-2133226-1-1.html
-    - author: 0xGuoguo
-      release_time: 2026.10.17 17:47:00
-      title: 零基础如何实现让AI全自动逆向apk完整教程以及全流程记录
-      url: https://www.52pojie.cn/thread-2132974-1-1.html
-    - author: 0xGuoguo
-      release_time: 2026.10.16 16:30:00
-      title: 全流程使用AI对某解压应用（E盾加固）逆向分析与Vibe避坑
-      url: https://www.52pojie.cn/thread-2132838-1-1.html
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: lingyi223
+      release_time: 2026.11.29 21:03:21
+      title: '[原创]番薯 shield  魔改md5'
+      url: https://bbs.kanxue.com/thread-293730.htm
+    - author: 狗都不学爬虫_
+      release_time: 2026.11.28 11:26:09
+      title: App逆向 - 希音 - 无感与图标验证码纯算
+      url: https://blog.csdn.net/qq_53444631/article/details/171540568
+    - author: 药不能停
+      release_time: 2026.11.27 18:59:40
+      title: '[分享] IPA-Decrypt：从 App Store 原包下载到离线 FairPlay 解密的实现'
+      url: https://bbs.kanxue.com/thread-293705.htm
+    - author: mb_vgbqomxc
+      release_time: 2026.11.27 17:21:13
+      title: '[原创][鹏城杯 2022]简单包含   【文件包含，代码审计】'
+      url: https://bbs.kanxue.com/thread-293703.htm
+    - author: taeyeon_ss
+      release_time: 2026.11.27 16:43:08
+      title: 和爱豆更近一步(2)——某爱豆聊天App重新打包并绕过签名检查
+      url: https://bbs.kanxue.com/thread-293701.htm
+    - author: smousef
+      release_time: 2026.11.27 16:18:06
+      title: '[原创]中国某信运营app的登录加密请求分析'
+      url: https://bbs.kanxue.com/thread-293700.htm
+    - author: alds
+      release_time: 2026.11.26 23:49:40
+      title: '[原创] MobiKwik root检测以及绕过方案'
+      url: https://bbs.kanxue.com/thread-293694.htm
+    - author: A九三
+      release_time: 2026.11.26 16:17:48
+      title: Shopee SG Android 设备注册拆解：300 多项设备信息，究竟上报了什么？
+      url: https://blog.csdn.net/weixin_44691004/article/details/171433385
+    - author: Solar安全
+      release_time: 2026.11.26 16:13:58
+      title: 【勒索预警】勒索组织已盯上使用飞塔防火墙和域控的企业
+      url: https://bbs.kanxue.com/thread-293689.htm
+    - author: 和沐阳学逆向
+      release_time: 2026.11.26 15:05:55
+      title: 2026实测：不用 Root 和 Frida 抓安卓 Flutter 包？拆解 mitmproxy --emudhra 原理、完整步骤与
+        4 个失效边界
+      url: https://blog.csdn.net/qq_41155858/article/details/171433182
+    - author: mb_wdminzwk
+      release_time: 2026.11.26 10:35:18
+      title: '[原创]合成杀伤链落地实践｜Windows 介质投递 + APC 进程注入 + DNS 隧道全套 ATT&CK 仿真与蓝队检测验证'
+      url: https://bbs.kanxue.com/thread-293687.htm
+    - author: AnxiangLemon
+      release_time: 2026.11.24 21:02:32
+      title: SnapTool极简桌面截图小工具
+      url: https://blog.csdn.net/u014431237/article/details/171316139
+    - author: Yozo
+      release_time: 2026.11.24 20:01:06
+      title: VMPMia：经过大量项目验证的原生库虚拟化加固，欢迎免费体验
+      url: https://bbs.kanxue.com/thread-293662.htm
+    - author: Solar安全
+      release_time: 2026.11.23 15:00:40
+      title: '[原创]【热点新闻】Samsung（韩国三星集团）被勒索'
+      url: https://bbs.kanxue.com/thread-293644.htm
+    - author: New对象处
+      release_time: 2026.11.23 14:59:40
+      title: '[原创]二次元手游某神之魔改il2cpp分析'
+      url: https://bbs.kanxue.com/thread-293642.htm
+    - author: QGR3S2
+      release_time: 2026.11.23 00:16:54
+      title: '[原创]完全不懂代码的小白，玩了AI3个月的成果，不知道咋表达。大白话说明，某厂的模拟器逆向，某交友APP的重打包。'
+      url: https://bbs.kanxue.com/thread-293637.htm
+    - author: mb_tkndfqkv
+      release_time: 2026.11.22 23:28:16
+      title: 【硬核实战】无内核源码攻破 Android 14 现代生产内核：纯二进制 LKM 绕过 Clang-CFI 与 ARM64 3级只读页表实录
+      url: https://bbs.kanxue.com/thread-293636.htm
+    - author: SInnon
+      release_time: 2026.11.22 20:17:35
+      title: '[推荐]全民进入xdec大时代  还原libtiny.so VMP 实战！！'
+      url: https://bbs.kanxue.com/thread-293633.htm
+    - author: mb_lxotxkix
+      release_time: 2026.11.20 18:41:54
+      title: '[原创]Soapp：真机内目标 SO 重实现模拟器'
+      url: https://bbs.kanxue.com/thread-293621.htm
+    - author: zhuzhu_biu
+      release_time: 2026.11.20 18:28:51
+      title: '[原创]xdec：为去 VMP 而生的可编程反编译引擎(ai文)'
+      url: https://bbs.kanxue.com/thread-293620.htm
+    - author: Ivory0
+      release_time: 2026.11.20 11:17:50
+      title: '[原创]TikTok 算法离线模拟跑通！Gemini 4 Neon 真是核弹爆炸？Codex 二次被封后顺手搓了个 Rust 版 unidbg'
+      url: https://bbs.kanxue.com/thread-293615.htm
     - author: Solar安全
       release_time: 2026.11.19 13:14:30
       title: '[原创]【热点新闻】NVIDIA（英伟达）被勒索'
@@ -406,90 +491,6 @@
       release_time: 2026.11.15 11:06:19
       title: '[原创]MIUI 锁屏 MAML 的反射执行面'
       url: https://bbs.kanxue.com/thread-293548.htm
-    - author: 安卓逆向test
-      release_time: 2026.11.14 22:12:57
-      title: '[原创]安卓用户层代码段内存读取欺诈方案——UROV-Z'
-      url: https://bbs.kanxue.com/thread-293544.htm
-    - author: mb_lxotxkix
-      release_time: 2026.11.14 15:04:51
-      title: '[原创]根据unidbg的灵感，开发了一个安卓的so库运行容器。'
-      url: https://bbs.kanxue.com/thread-293537.htm
-    - author: smousef
-      release_time: 2026.11.13 15:18:15
-      title: '[原创]联通APP登录加密请求内容逆向分析'
-      url: https://bbs.kanxue.com/thread-293526.htm
-    - author: Lynnette
-      release_time: 2026.11.13 09:21:34
-      title: '[原创]iOS 免越狱砸壳、调试工具：Unfairplayed 一站式砸壳注入重签名和调试'
-      url: https://bbs.kanxue.com/thread-293520.htm
-    - author: LuckyJ
-      release_time: 2026.11.12 23:45:37
-      title: '[原创]从一个 JS 文件到整站沦陷：SQL注入、任意上传与任意读取挖掘实录'
-      url: https://bbs.kanxue.com/thread-293518.htm
-    - author: fu11p7r
-      release_time: 2026.11.12 19:52:15
-      title: '[原创] 某手游客户端 RPC 洪泛拒绝服务漏洞分析'
-      url: https://bbs.kanxue.com/thread-293516.htm
-    - author: smousef
-      release_time: 2026.11.12 15:43:49
-      title: '[原创]中某APP客户端登录请求参数和加密内容逆向分析生成'
-      url: https://bbs.kanxue.com/thread-293510.htm
-    - author: w2sfot
-      release_time: 2026.11.12 14:11:24
-      title: ByteJS，让重要的 JavaScript 以字节码运行。
-      url: https://blog.csdn.net/w2sft/article/details/170610786
-    - author: 小黄鸭爱学习
-      release_time: 2026.11.11 14:06:14
-      title: 逆向已死，AI当立！！！逆向工程师该何去何从
-      url: https://bbs.kanxue.com/thread-293502.htm
-    - author: mb_hfjfruhl
-      release_time: 2026.11.10 22:43:41
-      title: '[原创] # 1+ACE5竞速版 GhostLock提权'
-      url: https://bbs.kanxue.com/thread-293493.htm
-    - author: clestor
-      release_time: 2026.11.10 17:53:14
-      title: Of data from any target and +65
-      url: https://bbs.kanxue.com/thread-293488.htm
-    - author: starscc
-      release_time: 2026.11.10 13:34:48
-      title: '[原创]Android 逆向与安全分析：从入门到专家的完全指南（应用篇 + 游戏篇）'
-      url: https://bbs.kanxue.com/thread-293483.htm
-    - author: kangr
-      release_time: 2026.11.10 11:42:37
-      title: '[原创]drozer 扩展模块'
-      url: https://bbs.kanxue.com/thread-293482.htm
-    - author: wx_kx68010
-      release_time: 2026.11.09 22:25:23
-      title: '[原创]APP常见加固识别小工具（pc）'
-      url: https://bbs.kanxue.com/thread-293479.htm
-    - author: 弄死o
-      release_time: 2026.11.09 21:52:20
-      title: '[原创]某安卓FPS外挂逆向:自解压ELF脱壳到内核硬件断点(下)'
-      url: https://bbs.kanxue.com/thread-293478.htm
-    - author: CAlbert_hub
-      release_time: 2026.11.09 21:18:15
-      title: '[原创]某回合制游戏安全加固分析'
-      url: https://bbs.kanxue.com/thread-293477.htm
-    - author: Yangser
-      release_time: 2026.11.09 16:58:45
-      title: '[原创] 无痕 hook 检测方案'
-      url: https://bbs.kanxue.com/thread-293473.htm
-    - author: 巷口的那只猫
-      release_time: 2026.11.09 15:58:38
-      title: '[原创]海外企业壳DexProtector静态解密还原dex'
-      url: https://bbs.kanxue.com/thread-293472.htm
-    - author: wx_ThreeBoy
-      release_time: 2026.11.09 15:41:38
-      title: '[讨论]之前爬过的论坛升级了, id全部被hashids加密了,有啥办法逆出吗'
-      url: https://bbs.kanxue.com/thread-293471.htm
-    - author: smousef
-      release_time: 2026.11.09 11:07:11
-      title: '[原创]调用activity组件修改用户密码登录'
-      url: https://bbs.kanxue.com/thread-293465.htm
-    - author: 弄死o
-      release_time: 2026.11.08 03:58:37
-      title: '[原创]某安卓FPS外挂逆向:自解压ELF脱壳到内核硬件断点(上)'
-      url: https://bbs.kanxue.com/thread-293457.htm
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
