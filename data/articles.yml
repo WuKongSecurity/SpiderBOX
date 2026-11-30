@@ -1,6 +1,10 @@
 - icon: fas fa-list
   list:
   - links:
+    - author: 逆向狗都不学
+      release_time: 2026.11.30 15:55:47
+      title: Root环境基础
+      url: https://www.bilibili.com/video/BV1uM1QzZEWU
     - author: 只记得当时月色溶溶
       release_time: 2026.11.29 15:16:29
       title: win11液体玻璃材质dock栏与系统组件
@@ -117,13 +121,17 @@
       release_time: 2026.10.28 10:16:52
       title: UPX解压缩
       url: https://www.bilibili.com/video/BV1pAxL62EyU
-    - author: EithanSolace
-      release_time: 2026.10.27 00:27:54
-      title: 密码学补完计划[第四十九期] Schnorr
-      url: https://www.bilibili.com/video/BV1qbno6GEUh
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: 布鲁的Python之旅
+      release_time: 2026.11.30 16:44:09
+      title: 28 个 MCP 工具，一键备份，TaskPyro v2.4.0 发布
+      url: https://mp.weixin.qq.com/s?__biz=MzkwMDY3OTg0Mw==&mid=2247486656&idx=1&sn=006bc37c678fb5fe565441595832786f
+    - author: 个人信息与数据保护实务评论
+      release_time: 2026.11.30 16:30:00
+      title: 原创 | 欧盟《量子法案》提案Q&A：量子技术发展新框架与企业合规新挑战
+      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521238&idx=1&sn=7b0f88186726c6539715fd6b9454edc0
     - author: 逆向有你
       release_time: 2026.11.30 09:14:24
       title: 安卓逆向 -- 某健身APP会员破解分析
@@ -232,21 +240,25 @@
       release_time: 2026.11.23 21:39:23
       title: 刚刚，GLM-5.4端上桌了，实测视频效果非常惊艳！
       url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507156&idx=1&sn=ee5f06607ae4f4193607e1065575a35f
-    - author: 零基础爬虫第一天
-      release_time: 2026.11.23 20:42:35
-      title: art相关2-简略版dexdump和fix
-      url: https://mp.weixin.qq.com/s?__biz=Mzg4OTgxOTI3Mg==&mid=2247484833&idx=1&sn=99fcc37186c740f4e23317d6919f7b12
     - author: 菜鸟学Python编程
       release_time: 2026.11.23 09:03:10
       title: 优秀开源项目系列 Vol.05 | UnTwist
       url: https://mp.weixin.qq.com/s?__biz=MzAwNTY1OTg0MQ==&mid=2647566785&idx=1&sn=ee503ed188eeea76fcb41e99df8865da
-    - author: Coder小Q
-      release_time: 2026.11.23 08:30:00
-      title: 【杂谈】AI 生成的文字，水印藏在哪儿？
-      url: https://mp.weixin.qq.com/s?__biz=MzUwOTc3MTQyNg==&mid=2247498309&idx=1&sn=c5fc00a2c35f68b624322e0c41a93bfb
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
+    - author: zhuchkkll
+      release_time: 2026.11.29 15:09:00
+      title: 逆向某咔APP二次元图片下载
+      url: https://www.52pojie.cn/thread-2140244-1-1.html
+    - author: haojiguang
+      release_time: 2026.11.29 13:59:00
+      title: 代理全灭、Frida 被秒、改包被咬——最后用 Linux 内核自带的 uprobe 把 Flutter ...
+      url: https://www.52pojie.cn/thread-2140233-1-1.html
+    - author: lwxl
+      release_time: 2026.11.28 07:18:00
+      title: Felicity 音乐播放器破解链路分析与修复建议
+      url: https://www.52pojie.cn/thread-2140078-1-1.html
     - author: hoshu
       release_time: 2026.11.26 17:42:00
       title: 转转逆向分享git项目缓发
@@ -355,21 +367,13 @@
       release_time: 2026.11.02 20:10:00
       title: '[AI-generated]某企业加固加载Frida流程'
       url: https://www.52pojie.cn/thread-2135420-1-1.html
-    - author: HackXK
-      release_time: 2026.11.02 11:38:00
-      title: iOS Flutter应用会员逻辑分析与静态补丁
-      url: https://www.52pojie.cn/thread-2135331-1-1.html
-    - author: buluo533
-      release_time: 2026.10.31 15:56:00
-      title: 一套结合ai快速分析安卓算法的半通用流程
-      url: https://www.52pojie.cn/thread-2135124-1-1.html
-    - author: xingtuyu01
-      release_time: 2026.10.29 19:46:00
-      title: 某乖逻辑分析签名逆向与开发云查询设备情况系统
-      url: https://www.52pojie.cn/thread-2134854-1-1.html
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: mb_vgbqomxc
+      release_time: 2026.11.30 16:24:34
+      title: '[原创]'
+      url: https://bbs.kanxue.com/thread-293736.htm
     - author: lingyi223
       release_time: 2026.11.29 21:03:21
       title: '[原创]番薯 shield  魔改md5'
@@ -487,10 +491,6 @@
       release_time: 2026.11.16 15:51:37
       title: '[原创]Andorid编译自定义内核'
       url: https://bbs.kanxue.com/thread-293564.htm
-    - author: iskoishi
-      release_time: 2026.11.15 11:06:19
-      title: '[原创]MIUI 锁屏 MAML 的反射执行面'
-      url: https://bbs.kanxue.com/thread-293548.htm
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
