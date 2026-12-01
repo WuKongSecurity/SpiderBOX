@@ -124,6 +124,22 @@
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: 个人信息与数据保护实务评论
+      release_time: 2026.12.01 18:55:13
+      title: 上海市通管局下架15款未按要求落实整改的APP
+      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521252&idx=1&sn=ba7d0725e3b113b0c23f0612867cd343
+    - author: 个人信息与数据保护实务评论
+      release_time: 2026.12.01 18:55:13
+      title: 天津通过并公布《天津市数据条例》
+      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521252&idx=2&sn=da5da91c5aa482b62ac8cc7615a9ef65
+    - author: LK安全
+      release_time: 2026.12.01 15:41:55
+      title: 网安考证一年一次窗口期！谷安双 12 大促来袭，最高可省万元
+      url: https://mp.weixin.qq.com/s?__biz=MzkxMzQyMzUwMg==&mid=2247486904&idx=1&sn=5efaee3d84d52d2096b2740e4d006e66
+    - author: 菜鸟学Python编程
+      release_time: 2026.12.01 11:30:00
+      title: 优秀开源项目系列 Vol.08 | Antidetect-Sandbox
+      url: https://mp.weixin.qq.com/s?__biz=MzAwNTY1OTg0MQ==&mid=2647566808&idx=1&sn=ca5b7d66e5631e7b985e807af74aac76
     - author: Coder小Q
       release_time: 2026.12.01 08:30:00
       title: 【杂谈】RSA 真的被破解了吗？聊聊 AI 破解 RSA-2048 的那条传闻
@@ -228,22 +244,6 @@
       release_time: 2026.11.24 16:48:46
       title: 使用敏感对话数据训练AI模型，比利时数据保护局责令某聊天机器人应用限期整改。
       url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521205&idx=2&sn=022572531a59716c9d9da0aa7634b4a6
-    - author: 毫不犹豫使用AI逆向
-      release_time: 2026.11.24 15:54:41
-      title: 企微纯协议接收图片与文件：从长连接解密到 CDN AES 还原
-      url: https://mp.weixin.qq.com/s?__biz=Mzg4NDU4MDY3Nw==&mid=2247484006&idx=1&sn=e0bb8e4efb90f38ac3d72b1765d43f45
-    - author: 哆啦安全
-      release_time: 2026.11.24 15:39:11
-      title: Android iOS HarmonyOS | 移动设备取证系统V3.0
-      url: https://mp.weixin.qq.com/s?__biz=Mzg2NzUzNzk1Mw==&mid=2247501592&idx=1&sn=77b37f7d95b57addf19a2c99c0eb5553
-    - author: 影17
-      release_time: 2026.11.24 14:37:21
-      title: 一周新羊毛！ HungerG – Qoder匿名编程！
-      url: https://mp.weixin.qq.com/s?__biz=MzkxNzU4OTE4OA==&mid=2247490895&idx=1&sn=6eb9a16e548410fcad5c178ed3c8febf
-    - author: 菜鸟学Python编程
-      release_time: 2026.11.24 08:59:00
-      title: 优秀开源项目系列 Vol.05 | UnTwist
-      url: https://mp.weixin.qq.com/s?__biz=MzAwNTY1OTg0MQ==&mid=2647566789&idx=1&sn=06226729c4401c5a075276e80b06a944
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
@@ -370,6 +370,15 @@
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: Ivory0
+      release_time: 2026.12.01 14:59:49
+      title: '[原创] 某海外风控 SDK 拆解分析：基于 `runidbg` 与 Gemini Neon High (Ultra x20) 的 AI
+        协同 + 4 秒全量 Trace 实战'
+      url: https://bbs.kanxue.com/thread-293745.htm
+    - author: 和沐阳学逆向
+      release_time: 2026.11.30 21:25:41
+      title: 安卓/iOS逆向怎么接AI？实测30+逆向MCP避坑与开源Agent Skills工具箱
+      url: https://blog.csdn.net/qq_41155858/article/details/171668623
     - author: mb_vgbqomxc
       release_time: 2026.11.30 16:24:34
       title: '[原创]'
@@ -378,6 +387,10 @@
       release_time: 2026.11.29 21:03:21
       title: '[原创]番薯 shield  魔改md5'
       url: https://bbs.kanxue.com/thread-293730.htm
+    - author: 择势
+      release_time: 2026.11.29 15:58:53
+      title: 与"数字壳"的 28ms 生死窗口：从一秒被杀到反杀链永久免疫
+      url: https://bbs.kanxue.com/thread-293723.htm
     - author: 狗都不学爬虫_
       release_time: 2026.11.28 11:26:09
       title: App逆向 - 希音 - 无感与图标验证码纯算
@@ -479,18 +492,6 @@
       release_time: 2026.11.17 19:20:20
       title: '[原创]某热门手游作弊样本技术分析报告'
       url: https://bbs.kanxue.com/thread-293580.htm
-    - author: pedies
-      release_time: 2026.11.16 22:31:18
-      title: '[原创]vFrida  一个app就够了'
-      url: https://bbs.kanxue.com/thread-293568.htm
-    - author: Solar安全
-      release_time: 2026.11.16 17:30:45
-      title: '[原创]【工具分享】2026年应急响应取证工具下载，附Windows与Linux手把手教程'
-      url: https://bbs.kanxue.com/thread-293565.htm
-    - author: Wangdang
-      release_time: 2026.11.16 15:51:37
-      title: '[原创]Andorid编译自定义内核'
-      url: https://bbs.kanxue.com/thread-293564.htm
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
