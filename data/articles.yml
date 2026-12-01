@@ -124,6 +124,10 @@
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: Coder小Q
+      release_time: 2026.12.01 08:30:00
+      title: 【杂谈】RSA 真的被破解了吗？聊聊 AI 破解 RSA-2048 的那条传闻
+      url: https://mp.weixin.qq.com/s?__biz=MzUwOTc3MTQyNg==&mid=2247498319&idx=1&sn=5ecb1e220bc51205b26cfd0514274c5b
     - author: 布鲁的Python之旅
       release_time: 2026.11.30 16:44:09
       title: 28 个 MCP 工具，一键备份，TaskPyro v2.4.0 发布
@@ -236,14 +240,10 @@
       release_time: 2026.11.24 14:37:21
       title: 一周新羊毛！ HungerG – Qoder匿名编程！
       url: https://mp.weixin.qq.com/s?__biz=MzkxNzU4OTE4OA==&mid=2247490895&idx=1&sn=6eb9a16e548410fcad5c178ed3c8febf
-    - author: 轩辕的编程宇宙
-      release_time: 2026.11.23 21:39:23
-      title: 刚刚，GLM-5.4端上桌了，实测视频效果非常惊艳！
-      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507156&idx=1&sn=ee5f06607ae4f4193607e1065575a35f
     - author: 菜鸟学Python编程
-      release_time: 2026.11.23 09:03:10
+      release_time: 2026.11.24 08:59:00
       title: 优秀开源项目系列 Vol.05 | UnTwist
-      url: https://mp.weixin.qq.com/s?__biz=MzAwNTY1OTg0MQ==&mid=2647566785&idx=1&sn=ee503ed188eeea76fcb41e99df8865da
+      url: https://mp.weixin.qq.com/s?__biz=MzAwNTY1OTg0MQ==&mid=2647566789&idx=1&sn=06226729c4401c5a075276e80b06a944
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
