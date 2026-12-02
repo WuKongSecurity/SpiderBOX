@@ -1,6 +1,10 @@
 - icon: fas fa-list
   list:
   - links:
+    - author: Breeze_122134
+      release_time: 2026.12.02 18:23:32
+      title: 下载器(含去广告帧)_在线播放_
+      url: https://www.bilibili.com/video/BV14E1kzFE73
     - author: 逆向狗都不学
       release_time: 2026.11.30 15:55:47
       title: Root环境基础
@@ -117,13 +121,37 @@
       release_time: 2026.10.29 13:04:39
       title: 【AI渗透实战】01.为什么要挖海外漏洞？国内外SRC对比
       url: https://www.bilibili.com/video/BV1stsZ6iEXc
-    - author: AngelToms
-      release_time: 2026.10.28 10:16:52
-      title: UPX解压缩
-      url: https://www.bilibili.com/video/BV1pAxL62EyU
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: Py学习日记
+      release_time: 2026.12.02 20:11:46
+      title: rustv8-俩年修炼及感悟-补环境协议
+      url: https://mp.weixin.qq.com/s?__biz=MzkzODE5NTEyNg==&mid=2247485758&idx=1&sn=1bc77333c1630657d0a2661ea3aead0c
+    - author: 轩辕的编程宇宙
+      release_time: 2026.12.02 18:50:32
+      title: 各种skill泛滥，AI视频同质化太多了，露脸做口播结合开拍简直是王炸!
+      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507249&idx=1&sn=bce5c435461c17210304d8e33205b87b
+    - author: 个人信息与数据保护实务评论
+      release_time: 2026.12.02 16:54:22
+      title: 北京三中院发布涉隐私权、个人信息保护纠纷典型案例
+      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521287&idx=1&sn=679361cbb87aac8b3f85670eb178e840
+    - author: 个人信息与数据保护实务评论
+      release_time: 2026.12.02 16:54:22
+      title: 全国首部地级市AI地方性法规于12月1日起施行
+      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521287&idx=2&sn=cbe0fb95ada075416ff22dddc5e9290c
+    - author: wangyu223
+      release_time: 2026.12.02 13:39:17
+      title: tls-profile requests的tls补丁库
+      url: https://mp.weixin.qq.com/s?__biz=MzY4ODI4MzQwNQ==&mid=2247483992&idx=1&sn=de0b63b3c164725859391e57797038df
+    - author: Frida and So
+      release_time: 2026.12.02 12:00:00
+      title: Frida检测(新)
+      url: https://mp.weixin.qq.com/s?__biz=MzkxNjcyNTU3OA==&mid=2247485133&idx=1&sn=6c00b3ef8f415a58e9651303d030f218
+    - author: 菜鸟学Python编程
+      release_time: 2026.12.02 11:30:00
+      title: 优秀开源项目系列 Vol.10 | ff-ruyijs
+      url: https://mp.weixin.qq.com/s?__biz=MzAwNTY1OTg0MQ==&mid=2647566813&idx=1&sn=8564600fbc6e6752d677e59577355798
     - author: 个人信息与数据保护实务评论
       release_time: 2026.12.01 18:55:13
       title: 上海市通管局下架15款未按要求落实整改的APP
@@ -216,37 +244,13 @@
       release_time: 2026.11.25 18:14:29
       title: 某多多小球验证码纯协议+识别分析
       url: https://mp.weixin.qq.com/s?__biz=Mzg4NDU4MDY3Nw==&mid=2247484017&idx=1&sn=b1e1068807697027bb7a7a0367f3c2c9
-    - author: 菜鸟学Python编程
-      release_time: 2026.11.25 17:25:00
-      title: 优秀开源项目系列 Vol.06 | Pyv8c
-      url: https://mp.weixin.qq.com/s?__biz=MzAwNTY1OTg0MQ==&mid=2647566794&idx=1&sn=ae86126295282ad5e47f7d6d27d9e5f6
-    - author: 个人信息与数据保护实务评论
-      release_time: 2026.11.25 16:38:25
-      title: 因未履行安全保护义务，福建两家公司被行政处罚
-      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521211&idx=1&sn=358517bf67fc6d0323447b75e96876bc
-    - author: 个人信息与数据保护实务评论
-      release_time: 2026.11.25 16:38:25
-      title: 国家网络安全通报中心通报86款违法违规收集使用个人信息的移动应用
-      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521211&idx=2&sn=89c1472e500b0f8b4257ca15ff700c39
-    - author: 逆向有你
-      release_time: 2026.11.25 11:17:53
-      title: 安卓逆向 -- root后可以做什么-使用np管理器跳过程序验证界面
-      url: https://mp.weixin.qq.com/s?__biz=MzA4MzgzNTU5MA==&mid=2652042246&idx=1&sn=b5703b733f8693b948d744b821c4968c
-    - author: ai辅助逆向手记
-      release_time: 2026.11.24 19:07:50
-      title: 逆向排查的四个思维坑
-      url: https://mp.weixin.qq.com/s?__biz=MzkxMzMxMjM0Ng==&mid=2247483923&idx=1&sn=97bcfb3ff09e4781cdb31683bb3a8acf
-    - author: 个人信息与数据保护实务评论
-      release_time: 2026.11.24 16:48:46
-      title: 工信部通报23款侵害用户权益App及SDK：信息窗口乱跳转、无法关闭，YY、虎扑、懂球帝、快看漫画等在列
-      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521205&idx=1&sn=0e26a5fca7f94b202a2f79bcf193026b
-    - author: 个人信息与数据保护实务评论
-      release_time: 2026.11.24 16:48:46
-      title: 使用敏感对话数据训练AI模型，比利时数据保护局责令某聊天机器人应用限期整改。
-      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521205&idx=2&sn=022572531a59716c9d9da0aa7634b4a6
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
+    - author: zhuchkkll
+      release_time: 2026.12.02 13:20:00
+      title: 逆向 WebView类型  某COS APP
+      url: https://www.52pojie.cn/thread-2140750-1-1.html
     - author: zhuchkkll
       release_time: 2026.11.29 15:09:00
       title: 逆向某咔APP二次元图片下载
@@ -363,13 +367,13 @@
       release_time: 2026.11.04 11:16:00
       title: 【系列文章】阿里sgmian第一篇:补环境
       url: https://www.52pojie.cn/thread-2135697-1-1.html
-    - author: Pueritia
-      release_time: 2026.11.02 20:10:00
-      title: '[AI-generated]某企业加固加载Frida流程'
-      url: https://www.52pojie.cn/thread-2135420-1-1.html
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: babyfox
+      release_time: 2026.12.02 16:38:13
+      title: '[分享]黑客是否真的安全'
+      url: https://bbs.kanxue.com/thread-293763.htm
     - author: Ivory0
       release_time: 2026.12.01 14:59:49
       title: '[原创] 某海外风控 SDK 拆解分析：基于 `runidbg` 与 Gemini Neon High (Ultra x20) 的 AI
@@ -488,10 +492,6 @@
       release_time: 2026.11.17 21:35:35
       title: '[原创]MIUI 锁屏主题 MAML 反射执行面能力简谈'
       url: https://bbs.kanxue.com/thread-293583.htm
-    - author: mb_nkjfyhkg
-      release_time: 2026.11.17 19:20:20
-      title: '[原创]某热门手游作弊样本技术分析报告'
-      url: https://bbs.kanxue.com/thread-293580.htm
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
