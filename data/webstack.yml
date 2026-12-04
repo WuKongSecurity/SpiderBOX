@@ -3772,6 +3772,11 @@
           # url: https://www.flaship.net/
           url: https://www.flaship.com/share/spiderbox01
           description: Explore FlashIP residential, mobile, ISP and datacenter proxies for web scraping, local market research and account management. Compare locations, IP options and pricing
+        - title: LzProxy
+          logo: lzproxy.jpg
+          no_referral: true
+          url: https://www.lzproxy.com/?visitorCode=vkuks6
+          description: LzProxy 提供 1GBps 高带宽静态住宅 IP，极具性价比的动态住宅代理，起价为 3 元/GB 起售，拥有 9000 万的住宅代理池，ISP 静态住宅 10 元/条 起，IDC 数据中心代理 8 元/条 起，业务覆盖数据采集、广告投放、社媒运营、跨境电商等场景
 
 #        - title: IPIDEA
 #          logo: ipidea.jpg
