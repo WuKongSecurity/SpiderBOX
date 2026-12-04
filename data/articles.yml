@@ -124,6 +124,54 @@
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: 轩辕的编程宇宙
+      release_time: 2026.12.04 09:02:55
+      title: DeepSeek最新开源的DeepInfer到底是什么？能撬动英伟达CUDA生态吗？
+      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507268&idx=1&sn=8ab61287f46066a353e0c798d961c668
+    - author: 吾爱破解论坛
+      release_time: 2026.12.04 07:56:00
+      title: 为一款galgame补全汉化并分析隐藏水印的加密算法
+      url: https://mp.weixin.qq.com/s?__biz=MjM5Mjc3MDM2Mw==&mid=2651144998&idx=1&sn=fd125a0c58450d3b1ddbb9b2dabeee34
+    - author: Coder小Q
+      release_time: 2026.12.04 00:00:00
+      title: 【杂谈】再次反转，密码学真的要迎来变天了吗？抗量子迁移按下加速键
+      url: https://mp.weixin.qq.com/s?__biz=MzUwOTc3MTQyNg==&mid=2247498337&idx=1&sn=018dc85718e94c9fd1137df356f00e7a
+    - author: 哆啦安全
+      release_time: 2026.12.03 20:45:39
+      title: 云手机安全检测平台(Android系统定制)
+      url: https://mp.weixin.qq.com/s?__biz=Mzg2NzUzNzk1Mw==&mid=2247501607&idx=1&sn=5f4fd2112fbd1a2441b5b1f8293eaf7c
+    - author: 哆啦安全
+      release_time: 2026.12.03 20:45:39
+      title: 五大平台协同，构建移动应用全生命周期安全防线
+      url: https://mp.weixin.qq.com/s?__biz=Mzg2NzUzNzk1Mw==&mid=2247501607&idx=2&sn=9dbcd64894bef945008d654b1fa6581b
+    - author: 菜鸟学Python编程
+      release_time: 2026.12.03 17:30:00
+      title: 优秀开源项目系列 Vol.11 | Awesome AI Reverse Engineering
+      url: https://mp.weixin.qq.com/s?__biz=MzAwNTY1OTg0MQ==&mid=2647566817&idx=1&sn=e5a694da9fde2622fe3cbdc489d8cdbd
+    - author: 吾爱破解论坛
+      release_time: 2026.12.03 17:24:20
+      title: 钓鱼网站样本分析
+      url: https://mp.weixin.qq.com/s?__biz=MjM5Mjc3MDM2Mw==&mid=2651144947&idx=1&sn=7c45f60f0a9122c2820edcd941658f1a
+    - author: 个人信息与数据保护实务评论
+      release_time: 2026.12.03 16:30:36
+      title: 上海检察院履职中发现违法处理个人信息线索，发布公益诉讼诉前公告
+      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521296&idx=1&sn=bdc9ba9bbefd58be09bcf83bf06c5535
+    - author: 个人信息与数据保护实务评论
+      release_time: 2026.12.03 16:30:36
+      title: 英国ICO要求OpenAI接受自愿监督，关注AI Agent的个人信息保护
+      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521296&idx=2&sn=b35df9ce4e8158d319b7c0a0cd8ce0f1
+    - author: 极验
+      release_time: 2026.12.03 16:03:00
+      title: 短剧“爆款”可以被刷出来吗？
+      url: https://mp.weixin.qq.com/s?__biz=MzI2MDE5MTQxNg==&mid=2649724919&idx=1&sn=683ca8a9a547a2518479f873e0d88b9e
+    - author: Frida and So
+      release_time: 2026.12.03 11:20:06
+      title: Frida检测(一剑封喉)
+      url: https://mp.weixin.qq.com/s?__biz=MzkxNjcyNTU3OA==&mid=2247485139&idx=1&sn=090262a57f135e9bf6c558ac4b2c4467
+    - author: Coder小Q
+      release_time: 2026.12.03 08:30:00
+      title: 【杂谈】RSA实际上还安全，虚惊一场，原来是格密码有了新的突破
+      url: https://mp.weixin.qq.com/s?__biz=MzUwOTc3MTQyNg==&mid=2247498328&idx=1&sn=77f890ee9b51032cb289753c79c52a45
     - author: Py学习日记
       release_time: 2026.12.02 20:11:46
       title: rustv8-俩年修炼及感悟-补环境协议
@@ -196,54 +244,6 @@
       release_time: 2026.11.27 15:56:25
       title: kasada 反解
       url: https://mp.weixin.qq.com/s?__biz=MzIzMDEwOTY4MA==&mid=2247483782&idx=1&sn=5a368e289f63ca80a8f2003bbf02a6db
-    - author: 菜鸟学Python编程
-      release_time: 2026.11.27 14:00:00
-      title: 优秀开源项目系列 Vol.08 | never_jscore
-      url: https://mp.weixin.qq.com/s?__biz=MzAwNTY1OTg0MQ==&mid=2647566804&idx=1&sn=72741149d48553cf6e0a92029a0fe758
-    - author: 轩辕的编程宇宙
-      release_time: 2026.11.27 11:01:30
-      title: AI冲击太猛，已经没人在Stack Overflow提问了···
-      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507202&idx=1&sn=615e3c89fade0141ed0ee3302b0710b8
-    - author: 菜鸟学Python编程
-      release_time: 2026.11.26 17:32:00
-      title: 优秀开源项目系列 Vol.07 | iv8
-      url: https://mp.weixin.qq.com/s?__biz=MzAwNTY1OTg0MQ==&mid=2647566800&idx=1&sn=52f0b96da09a1f1c7b9e58e0db943849
-    - author: 轩辕的编程宇宙
-      release_time: 2026.11.26 16:42:27
-      title: 疑似Opus5.6作品，如果今天只能说一次卧槽，那一定是它！
-      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507187&idx=1&sn=7a5f50c792daa35fae80606550d1f39c
-    - author: jqiu爬虫分析日记
-      release_time: 2026.11.26 16:19:41
-      title: Shopee SG Android 设备注册拆解：300 多项设备信息，究竟上报了什么？
-      url: https://mp.weixin.qq.com/s?__biz=Mzk0ODMwNzg4MA==&mid=2247483918&idx=1&sn=674a5dba42570fd8dc5bb99a90360164
-    - author: 极验
-      release_time: 2026.11.26 16:00:00
-      title: 稀缺资源被抢空，可能只是风险开始
-      url: https://mp.weixin.qq.com/s?__biz=MzI2MDE5MTQxNg==&mid=2649724902&idx=1&sn=8364f9f4aeda2ae77c0780574dda44d3
-    - author: 不落的逆向手札
-      release_time: 2026.11.26 14:51:01
-      title: 某皮请求头参数纯算分析
-      url: https://mp.weixin.qq.com/s?__biz=MzYzNTAzOTIxMw==&mid=2247484031&idx=1&sn=3de3ee91cbc0399a7c8d71565deb2432
-    - author: 轩辕的编程宇宙
-      release_time: 2026.11.26 12:49:26
-      title: 吃个瓜，T3 Code掀起了中推圈和英推圈大骂战，咋回事
-      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507171&idx=1&sn=96e3da27a719e20559f28b001456af22
-    - author: 软件安全与逆向分析
-      release_time: 2026.11.26 10:56:43
-      title: 2026年看过的那个爽剧，附推荐指数
-      url: https://mp.weixin.qq.com/s?__biz=MzU3MTY5MzQxMA==&mid=2247485526&idx=1&sn=a80d9c413b720c9207ba7d6a27e370d0
-    - author: 榫卯江湖
-      release_time: 2026.11.26 08:15:00
-      title: AI 加速攻击之后，防御如何跟上
-      url: https://mp.weixin.qq.com/s?__biz=MzUyMDM0OTY5NA==&mid=2247485382&idx=1&sn=5ad6c3b0a7ae027214bc402b7ef227fb
-    - author: 季东ooo
-      release_time: 2026.11.25 20:27:56
-      title: 某音App风控参数分析
-      url: https://mp.weixin.qq.com/s?__biz=MzkxNjczODUwMw==&mid=2247484942&idx=1&sn=3385ed001056c0ab6fb1384de51e30ec
-    - author: 毫不犹豫使用AI逆向
-      release_time: 2026.11.25 18:14:29
-      title: 某多多小球验证码纯协议+识别分析
-      url: https://mp.weixin.qq.com/s?__biz=Mzg4NDU4MDY3Nw==&mid=2247484017&idx=1&sn=b1e1068807697027bb7a7a0367f3c2c9
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
