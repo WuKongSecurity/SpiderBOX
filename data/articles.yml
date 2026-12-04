@@ -124,6 +124,10 @@
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: 毫不犹豫使用AI逆向
+      release_time: 2026.12.04 17:13:22
+      title: ali v3滑块协议流程
+      url: https://mp.weixin.qq.com/s?__biz=Mzg4NDU4MDY3Nw==&mid=2247484024&idx=1&sn=1650d794175dd42584a97dd921b2c6a5
     - author: 轩辕的编程宇宙
       release_time: 2026.12.04 09:02:55
       title: DeepSeek最新开源的DeepInfer到底是什么？能撬动英伟达CUDA生态吗？
@@ -240,10 +244,6 @@
       release_time: 2026.11.27 16:09:50
       title: 简单分析下酷航app
       url: https://mp.weixin.qq.com/s?__biz=MzkxNzU4OTE4OA==&mid=2247490921&idx=1&sn=a6458ca365670ddfa684d0626a57fd7c
-    - author: 柳絮的学习杂记
-      release_time: 2026.11.27 15:56:25
-      title: kasada 反解
-      url: https://mp.weixin.qq.com/s?__biz=MzIzMDEwOTY4MA==&mid=2247483782&idx=1&sn=5a368e289f63ca80a8f2003bbf02a6db
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
