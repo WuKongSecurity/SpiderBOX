@@ -247,6 +247,10 @@
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
+    - author: lrj2025kernel
+      release_time: 2026.12.05 16:26:00
+      title: 安卓apk手动插桩
+      url: https://www.52pojie.cn/thread-2141251-1-1.html
     - author: zhuchkkll
       release_time: 2026.12.02 13:20:00
       title: 逆向 WebView类型  某COS APP
@@ -363,10 +367,6 @@
       release_time: 2026.11.04 22:34:00
       title: 【系列文章】阿里 sgmian第二篇:初始化详细分析10102
       url: https://www.52pojie.cn/thread-2135807-1-1.html
-    - author: rsds0duck
-      release_time: 2026.11.04 11:16:00
-      title: 【系列文章】阿里sgmian第一篇:补环境
-      url: https://www.52pojie.cn/thread-2135697-1-1.html
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
