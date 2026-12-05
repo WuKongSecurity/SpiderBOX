@@ -1,6 +1,14 @@
 - icon: fas fa-list
   list:
   - links:
+    - author: 小肩膀-逆向安全培训
+      release_time: 2026.12.05 15:22:32
+      title: AI+iOS逆向skill 自动逆向实战
+      url: https://www.bilibili.com/video/BV1GkkhzPEmD
+    - author: AngelToms
+      release_time: 2026.12.05 14:10:13
+      title: 基于linker的so加固-案例分析1
+      url: https://www.bilibili.com/video/BV1kAkazUEEF
     - author: 冷月不是程序员
       release_time: 2026.12.03 23:48:05
       title: 【教程】5分钟带你使用Claude+DeepSeek做视频
@@ -113,17 +121,17 @@
       release_time: 2026.10.29 13:13:10
       title: 【AI渗透实战】04.注册海外公司拿全额赏金补充内容
       url: https://www.bilibili.com/video/BV18EsZ6kEPg
-    - author: 小肩膀-逆向安全培训
-      release_time: 2026.10.29 13:09:03
-      title: 【AI渗透实战】03.海外平台如何实现几乎零税收获取全额漏洞赏金
-      url: https://www.bilibili.com/video/BV1bnsZ63ECz
-    - author: 小肩膀-逆向安全培训
-      release_time: 2026.10.29 13:08:02
-      title: 【AI渗透实战】02.绕过海外平台机制直达private项目拿钱
-      url: https://www.bilibili.com/video/BV1SnsZ63Egh
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: 故意滴随便记录
+      release_time: 2026.12.05 15:14:39
+      title: 招聘 招聘
+      url: https://mp.weixin.qq.com/s?__biz=MzIzOTM0ODE2MA==&mid=2247483722&idx=1&sn=f210a23d9d975544fbb0f0a6ceaf46e6
+    - author: Coder小Q
+      release_time: 2026.12.05 11:00:00
+      title: 【杂谈】P-256 不安全了？Chrome 拟停止信任 P-256 CA
+      url: https://mp.weixin.qq.com/s?__biz=MzUwOTc3MTQyNg==&mid=2247498352&idx=1&sn=f17f940bb512a0525e42d6c27379c948
     - author: Spade sec
       release_time: 2026.12.04 19:05:16
       title: 我希望
@@ -236,14 +244,6 @@
       release_time: 2026.11.30 16:30:00
       title: 原创 | 欧盟《量子法案》提案Q&A：量子技术发展新框架与企业合规新挑战
       url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521238&idx=1&sn=7b0f88186726c6539715fd6b9454edc0
-    - author: 逆向有你
-      release_time: 2026.11.30 09:14:24
-      title: 安卓逆向 -- 某健身APP会员破解分析
-      url: https://mp.weixin.qq.com/s?__biz=MzA4MzgzNTU5MA==&mid=2652042254&idx=1&sn=e326d32913d95e269e6270177a43749f
-    - author: 爬虫逆向技术栈
-      release_time: 2026.11.30 08:30:00
-      title: JSVMP 虚拟机原理（一）：架构基础
-      url: https://mp.weixin.qq.com/s?__biz=Mzk0MjM5MTU3Ng==&mid=2247484019&idx=1&sn=e26f57574108470ad78fbb16cdbfa03f
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
