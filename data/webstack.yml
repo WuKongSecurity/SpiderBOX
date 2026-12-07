@@ -1311,6 +1311,10 @@
           url: https://www.bitbrowser.cn/?code=Nxxnh5
           # url: https://www.bitbrowser.cn/?code=5df4f4ec
           description: BitBrowser — 专业级防检测浏览器 集成云手机和云电脑。轻松管理 1,000 多个账户。利用 RPA 实现任务自动化，通过 LCP 构建自定义工作流，并借助 MCP 连接 AI 代理，实现更智能的账户管理。 BitBrowser 已获得 300 多万用户的信赖，支持跨网页、移动端和桌面端的多账户管理，涵盖加密货币、广告、电子商务、SEO 及隐私保护等领域。立即试用 BitBrowser —— 永久免费提供 10 个浏览器配置文件
+        - title: 青果浏览器
+          logo: qg.jpg
+          url: https://www.qg.net/product/fb-intro.html?website=spiderbox&type=c&pp=%E6%94%B6%E5%BD%95
+          description: 【限时免费试用】专为数据采集工程师打造的“隐身工作台”。真IP+真指纹双重伪装
         - title: BrightData Scraping Browser
           logo: brightdata.png
           no_referral: true
@@ -3172,8 +3176,13 @@
         - title: 青果网络
           logo: qg.jpg
           no_referral: true
-          url: https://www.qg.net/product/proxyip.html?website=spiderbox
-          description: 【需实名】青果网络提供香港、美国、韩国云主机，同时携手腾讯云、天翼云助力企业上云；云电脑、拨号VPS和动态代理IP为大数据赋能；高防服务器租用与托管为企业安全保驾护航；大带宽与机柜业务加速网络访问
+          url: https://www.qg.net/product/proxyip.html/?website=spiderbox&type=c&pp=%E6%94%B6%E5%BD%95
+          description: 【需实名】11 年老牌，国内领先的企业级代理 IP 服务商，千万级 IP 资源覆盖 500+ 城市，双线国内外住宅代理，满足企业公开数据采集需求。支持免费试用
+        - title: 极安代理
+          logo: ja.jpg
+          no_referral: true
+          url: https://www.ja.cn/?website=spiderbox&type=c&pp=%E6%94%B6%E5%BD%95
+          description: 【需实名】免费试用8小时，企业级代理 IP云服务提供商，产品覆盖国内与海外两大网络。全球500+城市，2000万+IP资源，面向数据采集、舆情分析、AI 与电商团队，让数据采集更稳更快
 #        - title: IPIPD
 #          logo: ipipd.jpg
 #          no_referral: true
@@ -3360,6 +3369,11 @@
 #          no_referral: true
 #          url: https://netnut.cn/?utm_medium=partner&utm_source=spiderbox
 #          description: 覆盖全球 195 个国家，8500 万优质 IP，全方位满足网页数据抓取。NetNut 提供四种代理 IP 服务：动态住宅，静态ISP，移动代理，数据中心代理。NetNut 网站解锁代理服务器可以绕过验证码，安全地从全球网站中提取数据。轻松解决访问受限网站的问题
+        - title: Gleam
+          logo: ipgleam.jpg
+          no_referral: true
+          url: https://www.ipgleam.net?website=spiderbox&type=p&pp=%E6%94%B6%E5%BD%95
+          description: 全球 6000万+ 动态住宅 IP，100M 免费试用。无论你是抓取搜索引擎、监控价格、验证广告，还是在开放网络上训练 AI，Gleam 都能为你提供带宽、覆盖与成功率，让你充满信心地交付
         - title: RapidProxy
           logo: rapidproxy.png
           no_referral: true
@@ -3910,6 +3924,10 @@
           logo: ip-api.png
           url: https://api.incolumitas.com/
           description: IP 地址查询 API
+        - title: IP-find
+          logo: ip-find.jpg
+          url: https://ip-find.com/
+          description: 打开页面即自动检测：公网 IP、归属地、运营商与 ASN，还能识别代理 / VPN 与机房 IP，并检查 WebRTC 与 DNS 泄露
 
     - name: 数据/工具供应商
       links:

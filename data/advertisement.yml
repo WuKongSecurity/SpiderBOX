@@ -1,12 +1,18 @@
 - taxonomy: 广告赞助
   icon: far fa-star
   links:
-    - title: 青果云
+    - title: 极安代理
       ads: true
-      url: https://www.qg.net/product/proxyip.html?website=spiderbox
-      image: images/ads/qgy_1200x150_4.gif
-      description: 国内领先的企业级代理 IP 服务商，覆盖国内 200 多个城市，畅享 600+ 万纯净 IP 资源池，同时提供覆盖全球 200+ 个热门国家地区的千万级优质代理 IP
-      track: gg_qgy
+      url: https://www.ja.cn/?website=spiderbox&type=p
+      image: images/ads/ja_960x120.gif
+      description: 免费试用 8 小时，企业级代理 IP 云服务提供商，产品覆盖国内与海外两大网络。全球 500+ 城市，2000万+ IP 资源，面向数据采集、舆情分析、AI 与电商团队，让数据采集更稳更快
+      track: gg_ja
+#    - title: 青果云
+#      ads: true
+#      url: https://www.qg.net/product/proxyip.html/?website=spiderbox&type=c&pp=%E6%94%B6%E5%BD%95
+#      image: images/ads/qgy_1200x150_4.gif
+#      description: 11 年老牌，国内领先的企业级代理 IP 服务商，千万级 IP 资源覆盖 500+ 城市，双线国内外住宅代理，满足企业公开数据采集需求。支持免费试用
+#      track: gg_qgy
 #    - title: ThorData
 #      ads: true
 #      url: https://www.thordata.com/?ls=dhz&lk=02-spid
