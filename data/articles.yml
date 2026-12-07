@@ -124,6 +124,30 @@
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: 轩辕的编程宇宙
+      release_time: 2026.12.07 10:23:47
+      title: 密码学到底出啥事儿了？AI真的破解加密算法了吗？
+      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507285&idx=1&sn=33d5cbe91b9beccfb4d214927d4f9d18
+    - author: 测试工程师成长之路
+      release_time: 2026.12.07 08:30:00
+      title: 每次提 Bug 都要折腾半天，这次我把证据链全自动了
+      url: https://mp.weixin.qq.com/s?__biz=MzUyNzQ3MTUxMw==&mid=2247579569&idx=1&sn=d2f2d7b7764d7228d43b2f0684b16bc9
+    - author: 哆啦安全
+      release_time: 2026.12.06 21:20:42
+      title: 工具列表(安全分析工具)
+      url: https://mp.weixin.qq.com/s?__biz=Mzg2NzUzNzk1Mw==&mid=2247501612&idx=1&sn=b1f510dd8b25ea2a6952273c341280f6
+    - author: 未闻Code
+      release_time: 2026.12.06 17:00:00
+      title: 百度微软腾讯同台，AI智能体大会同期Coding Agent研讨会来了，拆解长期协作、验证与工程落地
+      url: https://mp.weixin.qq.com/s?__biz=MzI2MzEwNTY3OQ==&mid=2648991786&idx=1&sn=6b3bec9350e7273e78cabc4fca489f43
+    - author: Py学习日记
+      release_time: 2026.12.06 16:47:45
+      title: rustv8 你侬我侬 - 小小思考 - datadome 补环境协议
+      url: https://mp.weixin.qq.com/s?__biz=MzkzODE5NTEyNg==&mid=2247485788&idx=1&sn=12ca9d26ca2260ac556f3b8ff79a7357
+    - author: Coder小Q
+      release_time: 2026.12.06 11:00:00
+      title: 【杂谈】尘埃落定，OpenAI 和 Anthropic 未发布模型发现部分密码体系固有弱点
+      url: https://mp.weixin.qq.com/s?__biz=MzUwOTc3MTQyNg==&mid=2247498359&idx=1&sn=a2ba9f18f5c8f85141f40e4df02e018d
     - author: 故意滴随便记录
       release_time: 2026.12.05 15:14:39
       title: 招聘 招聘
@@ -220,30 +244,6 @@
       release_time: 2026.12.01 18:55:13
       title: 上海市通管局下架15款未按要求落实整改的APP
       url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521252&idx=1&sn=ba7d0725e3b113b0c23f0612867cd343
-    - author: 个人信息与数据保护实务评论
-      release_time: 2026.12.01 18:55:13
-      title: 天津通过并公布《天津市数据条例》
-      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521252&idx=2&sn=da5da91c5aa482b62ac8cc7615a9ef65
-    - author: LK安全
-      release_time: 2026.12.01 15:41:55
-      title: 网安考证一年一次窗口期！谷安双 12 大促来袭，最高可省万元
-      url: https://mp.weixin.qq.com/s?__biz=MzkxMzQyMzUwMg==&mid=2247486904&idx=1&sn=5efaee3d84d52d2096b2740e4d006e66
-    - author: 菜鸟学Python编程
-      release_time: 2026.12.01 11:30:00
-      title: 优秀开源项目系列 Vol.08 | Antidetect-Sandbox
-      url: https://mp.weixin.qq.com/s?__biz=MzAwNTY1OTg0MQ==&mid=2647566808&idx=1&sn=ca5b7d66e5631e7b985e807af74aac76
-    - author: Coder小Q
-      release_time: 2026.12.01 08:30:00
-      title: 【杂谈】RSA 真的被破解了吗？聊聊 AI 破解 RSA-2048 的那条传闻
-      url: https://mp.weixin.qq.com/s?__biz=MzUwOTc3MTQyNg==&mid=2247498319&idx=1&sn=5ecb1e220bc51205b26cfd0514274c5b
-    - author: 布鲁的Python之旅
-      release_time: 2026.11.30 16:44:09
-      title: 28 个 MCP 工具，一键备份，TaskPyro v2.4.0 发布
-      url: https://mp.weixin.qq.com/s?__biz=MzkwMDY3OTg0Mw==&mid=2247486656&idx=1&sn=006bc37c678fb5fe565441595832786f
-    - author: 个人信息与数据保护实务评论
-      release_time: 2026.11.30 16:30:00
-      title: 原创 | 欧盟《量子法案》提案Q&A：量子技术发展新框架与企业合规新挑战
-      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521238&idx=1&sn=7b0f88186726c6539715fd6b9454edc0
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
