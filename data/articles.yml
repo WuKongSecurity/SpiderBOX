@@ -1,6 +1,10 @@
 - icon: fas fa-list
   list:
   - links:
+    - author: 珍惜Any
+      release_time: 2026.12.07 18:33:21
+      title: 【珍惜Any】最新视频来袭，快来看看吧！
+      url: https://www.bilibili.com/video/BV12YkXzUESn
     - author: 小肩膀-逆向安全培训
       release_time: 2026.12.05 15:22:32
       title: AI+iOS逆向skill 自动逆向实战
@@ -117,13 +121,17 @@
       release_time: 2026.10.29 13:16:15
       title: 【AI渗透实战】05.课程内容核心精华提炼
       url: https://www.bilibili.com/video/BV1tWsZ6uEEq
-    - author: 小肩膀-逆向安全培训
-      release_time: 2026.10.29 13:13:10
-      title: 【AI渗透实战】04.注册海外公司拿全额赏金补充内容
-      url: https://www.bilibili.com/video/BV18EsZ6kEPg
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: 柳絮的学习杂记
+      release_time: 2026.12.07 17:21:51
+      title: 基于safari的tls
+      url: https://mp.weixin.qq.com/s?__biz=MzIzMDEwOTY4MA==&mid=2247483787&idx=1&sn=76f1e1fef749b15ddbc1199254aed7df
+    - author: 逆向有你
+      release_time: 2026.12.07 11:28:11
+      title: 安卓逆向 -- TS到视频HLS加密简单逆向实录
+      url: https://mp.weixin.qq.com/s?__biz=MzA4MzgzNTU5MA==&mid=2652042288&idx=1&sn=0dafda4f5eda5134e6566b3d99445715
     - author: 轩辕的编程宇宙
       release_time: 2026.12.07 10:23:47
       title: 密码学到底出啥事儿了？AI真的破解加密算法了吗？
@@ -236,17 +244,13 @@
       release_time: 2026.12.02 12:00:00
       title: Frida检测(新)
       url: https://mp.weixin.qq.com/s?__biz=MzkxNjcyNTU3OA==&mid=2247485133&idx=1&sn=6c00b3ef8f415a58e9651303d030f218
-    - author: 菜鸟学Python编程
-      release_time: 2026.12.02 11:30:00
-      title: 优秀开源项目系列 Vol.10 | ff-ruyijs
-      url: https://mp.weixin.qq.com/s?__biz=MzAwNTY1OTg0MQ==&mid=2647566813&idx=1&sn=8564600fbc6e6752d677e59577355798
-    - author: 个人信息与数据保护实务评论
-      release_time: 2026.12.01 18:55:13
-      title: 上海市通管局下架15款未按要求落实整改的APP
-      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521252&idx=1&sn=ba7d0725e3b113b0c23f0612867cd343
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
+    - author: lrj2025kernel
+      release_time: 2026.12.06 20:38:00
+      title: 从0构造apk,不依赖 IDE 和 Gradle
+      url: https://www.52pojie.cn/thread-2141404-1-1.html
     - author: lrj2025kernel
       release_time: 2026.12.05 16:26:00
       title: 安卓apk手动插桩
@@ -363,13 +367,13 @@
       release_time: 2026.11.05 11:55:00
       title: 【系列文章】阿里 sgmian 番外篇:阿里花指令与数据类型规范
       url: https://www.52pojie.cn/thread-2135887-1-1.html
-    - author: rsds0duck
-      release_time: 2026.11.04 22:34:00
-      title: 【系列文章】阿里 sgmian第二篇:初始化详细分析10102
-      url: https://www.52pojie.cn/thread-2135807-1-1.html
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: angelToms
+      release_time: 2026.12.07 18:12:23
+      title: '[原创]UPX原理概述与爱加密so加固 (20年样本)'
+      url: https://bbs.kanxue.com/thread-293817.htm
     - author: inverx
       release_time: 2026.12.06 21:05:24
       title: '[分享]Gemini 4 Neon 逆向能力-30分钟脱壳盾'
@@ -488,10 +492,6 @@
       release_time: 2026.11.24 20:01:06
       title: VMPMia：经过大量项目验证的原生库虚拟化加固，欢迎免费体验
       url: https://bbs.kanxue.com/thread-293662.htm
-    - author: Solar安全
-      release_time: 2026.11.23 15:00:40
-      title: '[原创]【热点新闻】Samsung（韩国三星集团）被勒索'
-      url: https://bbs.kanxue.com/thread-293644.htm
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
