@@ -124,6 +124,10 @@
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: Coder小Q
+      release_time: 2026.12.08 08:30:00
+      title: 【杂谈】AI 时代的密码学研究，公开还是保密？聊聊我的个人看法
+      url: https://mp.weixin.qq.com/s?__biz=MzUwOTc3MTQyNg==&mid=2247498365&idx=1&sn=0683775632091bda7b39f3e24233e7a6
     - author: 柳絮的学习杂记
       release_time: 2026.12.07 17:21:51
       title: 基于safari的tls
@@ -240,10 +244,6 @@
       release_time: 2026.12.02 13:39:17
       title: tls-profile requests的tls补丁库
       url: https://mp.weixin.qq.com/s?__biz=MzY4ODI4MzQwNQ==&mid=2247483992&idx=1&sn=de0b63b3c164725859391e57797038df
-    - author: Frida and So
-      release_time: 2026.12.02 12:00:00
-      title: Frida检测(新)
-      url: https://mp.weixin.qq.com/s?__biz=MzkxNjcyNTU3OA==&mid=2247485133&idx=1&sn=6c00b3ef8f415a58e9651303d030f218
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
@@ -370,10 +370,30 @@
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: babyfox
+      release_time: 2026.12.08 07:54:00
+      title: '[分享]四步自查：消除身份证被他人绑定风险'
+      url: https://bbs.kanxue.com/thread-293822.htm
+    - author: mb_cfjwplfo
+      release_time: 2026.12.07 20:27:39
+      title: '[原创]无痕 Hook 检测：权限扰动与代码绑定解密'
+      url: https://bbs.kanxue.com/thread-293819.htm
     - author: angelToms
       release_time: 2026.12.07 18:12:23
       title: '[原创]UPX原理概述与爱加密so加固 (20年样本)'
       url: https://bbs.kanxue.com/thread-293817.htm
+    - author: Sping__
+      release_time: 2026.12.07 14:25:37
+      title: TikTok 评论爬取实战：告别签名地狱，一个 class 全搞定
+      url: https://blog.csdn.net/weixin_46874932/article/details/171984334
+    - author: Sping__
+      release_time: 2026.12.07 14:22:53
+      title: 抖音用户数据怎么拿？搞定 sec_uid，一个 GET 请求全出来
+      url: https://blog.csdn.net/weixin_46874932/article/details/171983937
+    - author: Sping__
+      release_time: 2026.12.07 14:18:21
+      title: 别再逆向 B 站签名了：30 行 Python 抓视频信息和评论数据
+      url: https://blog.csdn.net/weixin_46874932/article/details/171983450
     - author: inverx
       release_time: 2026.12.06 21:05:24
       title: '[分享]Gemini 4 Neon 逆向能力-30分钟脱壳盾'
@@ -471,27 +491,6 @@
       release_time: 2026.11.26 16:17:48
       title: Shopee SG Android 设备注册拆解：300 多项设备信息，究竟上报了什么？
       url: https://blog.csdn.net/weixin_44691004/article/details/171433385
-    - author: Solar安全
-      release_time: 2026.11.26 16:13:58
-      title: 【勒索预警】勒索组织已盯上使用飞塔防火墙和域控的企业
-      url: https://bbs.kanxue.com/thread-293689.htm
-    - author: 和沐阳学逆向
-      release_time: 2026.11.26 15:05:55
-      title: 2026实测：不用 Root 和 Frida 抓安卓 Flutter 包？拆解 mitmproxy --emudhra 原理、完整步骤与
-        4 个失效边界
-      url: https://blog.csdn.net/qq_41155858/article/details/171433182
-    - author: mb_wdminzwk
-      release_time: 2026.11.26 10:35:18
-      title: '[原创]合成杀伤链落地实践｜Windows 介质投递 + APC 进程注入 + DNS 隧道全套 ATT&CK 仿真与蓝队检测验证'
-      url: https://bbs.kanxue.com/thread-293687.htm
-    - author: AnxiangLemon
-      release_time: 2026.11.24 21:02:32
-      title: SnapTool极简桌面截图小工具
-      url: https://blog.csdn.net/u014431237/article/details/171316139
-    - author: Yozo
-      release_time: 2026.11.24 20:01:06
-      title: VMPMia：经过大量项目验证的原生库虚拟化加固，欢迎免费体验
-      url: https://bbs.kanxue.com/thread-293662.htm
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
