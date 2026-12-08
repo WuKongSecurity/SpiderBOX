@@ -124,6 +124,22 @@
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: 个人信息与数据保护实务评论
+      release_time: 2026.12.08 18:10:01
+      title: 招聘启事 | 大成数据保护团队招募2-3年级律师
+      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521311&idx=1&sn=388157089eac3f955beb9ac61d471136
+    - author: 个人信息与数据保护实务评论
+      release_time: 2026.12.08 16:03:15
+      title: 山东省网信办通报4起网络执法典型案例，含数据违法出境案
+      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521307&idx=1&sn=e6094a23864790e158d9feb8b1742834
+    - author: 个人信息与数据保护实务评论
+      release_time: 2026.12.08 16:03:15
+      title: 湖南省通信管理局通报24款App未按期完成个人信息整改
+      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521307&idx=2&sn=34e02eb122b1ad94c6f89ca6e5f6fa37
+    - author: 极验
+      release_time: 2026.12.08 16:00:00
+      title: 极验入选《The COI Journal》身份安全板块，RBA 与人机验证能力获双类别收录
+      url: https://mp.weixin.qq.com/s?__biz=MzI2MDE5MTQxNg==&mid=2649724934&idx=1&sn=cf70c0d24b4d8f419d2e46fe16b13630
     - author: Coder小Q
       release_time: 2026.12.08 08:30:00
       title: 【杂谈】AI 时代的密码学研究，公开还是保密？聊聊我的个人看法
@@ -228,22 +244,6 @@
       release_time: 2026.12.02 20:11:46
       title: rustv8-俩年修炼及感悟-补环境协议
       url: https://mp.weixin.qq.com/s?__biz=MzkzODE5NTEyNg==&mid=2247485758&idx=1&sn=1bc77333c1630657d0a2661ea3aead0c
-    - author: 轩辕的编程宇宙
-      release_time: 2026.12.02 18:50:32
-      title: 各种skill泛滥，AI视频同质化太多了，露脸做口播结合开拍简直是王炸!
-      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507249&idx=1&sn=bce5c435461c17210304d8e33205b87b
-    - author: 个人信息与数据保护实务评论
-      release_time: 2026.12.02 16:54:22
-      title: 北京三中院发布涉隐私权、个人信息保护纠纷典型案例
-      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521287&idx=1&sn=679361cbb87aac8b3f85670eb178e840
-    - author: 个人信息与数据保护实务评论
-      release_time: 2026.12.02 16:54:22
-      title: 全国首部地级市AI地方性法规于12月1日起施行
-      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521287&idx=2&sn=cbe0fb95ada075416ff22dddc5e9290c
-    - author: wangyu223
-      release_time: 2026.12.02 13:39:17
-      title: tls-profile requests的tls补丁库
-      url: https://mp.weixin.qq.com/s?__biz=MzY4ODI4MzQwNQ==&mid=2247483992&idx=1&sn=de0b63b3c164725859391e57797038df
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
