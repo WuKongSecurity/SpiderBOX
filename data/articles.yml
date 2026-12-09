@@ -370,6 +370,18 @@
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: Sping__
+      release_time: 2026.12.08 10:10:57
+      title: 知乎问答数据采集指南：不碰验证码，requests 拿到结构化答案
+      url: https://blog.csdn.net/weixin_46874932/article/details/172036678
+    - author: Sping__
+      release_time: 2026.12.08 10:08:35
+      title: 想做微博热搜监控？数据源和轮询脚本这一篇讲清楚
+      url: https://blog.csdn.net/weixin_46874932/article/details/172036394
+    - author: Sping__
+      release_time: 2026.12.08 10:05:30
+      title: 小红书的 x-s 签名劝退了多少人？换个思路，3 分钟拿到笔记评论数据
+      url: https://blog.csdn.net/weixin_46874932/article/details/172036092
     - author: babyfox
       release_time: 2026.12.08 07:54:00
       title: '[分享]四步自查：消除身份证被他人绑定风险'
@@ -479,18 +491,6 @@
       release_time: 2026.11.27 16:43:08
       title: 和爱豆更近一步(2)——某爱豆聊天App重新打包并绕过签名检查
       url: https://bbs.kanxue.com/thread-293701.htm
-    - author: smousef
-      release_time: 2026.11.27 16:18:06
-      title: '[原创]中国某信运营app的登录加密请求分析'
-      url: https://bbs.kanxue.com/thread-293700.htm
-    - author: alds
-      release_time: 2026.11.26 23:49:40
-      title: '[原创] MobiKwik root检测以及绕过方案'
-      url: https://bbs.kanxue.com/thread-293694.htm
-    - author: A九三
-      release_time: 2026.11.26 16:17:48
-      title: Shopee SG Android 设备注册拆解：300 多项设备信息，究竟上报了什么？
-      url: https://blog.csdn.net/weixin_44691004/article/details/171433385
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
