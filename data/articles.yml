@@ -124,6 +124,10 @@
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: Coder小Q
+      release_time: 2026.12.10 08:30:00
+      title: 【杂谈】密码学的风声快要结束了吗？Anthropic 禁止用户利用 Claude 进行密码分析研究
+      url: https://mp.weixin.qq.com/s?__biz=MzUwOTc3MTQyNg==&mid=2247498390&idx=1&sn=605102dab2c2ad1fef7c5dc722d584d2
     - author: 尖端对抗
       release_time: 2026.12.09 18:00:00
       title: 使用mtk的芯片漏洞进行Note11 pro+ 伪回锁--fenrir项目
@@ -240,10 +244,6 @@
       release_time: 2026.12.03 17:24:20
       title: 钓鱼网站样本分析
       url: https://mp.weixin.qq.com/s?__biz=MjM5Mjc3MDM2Mw==&mid=2651144947&idx=1&sn=7c45f60f0a9122c2820edcd941658f1a
-    - author: 个人信息与数据保护实务评论
-      release_time: 2026.12.03 16:30:36
-      title: 上海检察院履职中发现违法处理个人信息线索，发布公益诉讼诉前公告
-      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521296&idx=1&sn=bdc9ba9bbefd58be09bcf83bf06c5535
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
@@ -370,6 +370,14 @@
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: 我是七叔
+      release_time: 2026.12.10 08:59:24
+      title: '[原创]DeviceCheck 的原理和终极之解'
+      url: https://bbs.kanxue.com/thread-293841.htm
+    - author: Arsylk
+      release_time: 2026.12.09 22:12:09
+      title: '[原创] dexrs 开源：纯 Rust 编写的 Android 反编译器（支持重降级语义校验、R8 协程还原与去混淆插件）(AI翻译)'
+      url: https://bbs.kanxue.com/thread-293839.htm
     - author: Thehepta
       release_time: 2026.12.09 18:05:34
       title: '[原创]使用mtk的芯片漏洞进行Note11 pro+ 伪回锁--fenrir项目'
@@ -390,6 +398,10 @@
       release_time: 2026.12.08 15:18:51
       title: DeerFlow QA
       url: https://blog.csdn.net/qq_29402011/article/details/172054318
+    - author: 八月欢喜
+      release_time: 2026.12.08 11:12:37
+      title: xhs 网页版签名逆向完整指南
+      url: https://blog.csdn.net/weixin_52283613/article/details/172042401
     - author: Sping__
       release_time: 2026.12.08 10:10:57
       title: 知乎问答数据采集指南：不碰验证码，requests 拿到结构化答案
@@ -479,18 +491,6 @@
       title: '[原创] 某海外风控 SDK 拆解分析：基于 `runidbg` 与 Gemini Neon High (Ultra x20) 的 AI
         协同 + 4 秒全量 Trace 实战'
       url: https://bbs.kanxue.com/thread-293745.htm
-    - author: 和沐阳学逆向
-      release_time: 2026.11.30 21:25:41
-      title: 安卓/iOS逆向怎么接AI？实测30+逆向MCP避坑与开源Agent Skills工具箱
-      url: https://blog.csdn.net/qq_41155858/article/details/171668623
-    - author: mb_vgbqomxc
-      release_time: 2026.11.30 16:24:34
-      title: '[原创]'
-      url: https://bbs.kanxue.com/thread-293736.htm
-    - author: lingyi223
-      release_time: 2026.11.29 21:03:21
-      title: '[原创]番薯 shield  魔改md5'
-      url: https://bbs.kanxue.com/thread-293730.htm
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
