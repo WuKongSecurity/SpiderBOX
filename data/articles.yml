@@ -1,6 +1,10 @@
 - icon: fas fa-list
   list:
   - links:
+    - author: AngelToms
+      release_time: 2026.12.10 11:37:05
+      title: 基于linker的so加固-案例分析2
+      url: https://www.bilibili.com/video/BV1q9CLzeEaP
     - author: 珍惜Any
       release_time: 2026.12.07 18:33:21
       title: 【珍惜Any】最新视频来袭，快来看看吧！
@@ -117,13 +121,33 @@
       release_time: 2026.10.29 21:58:22
       title: 代码都变成数字了，为什么还能运行？看懂 JSVMP 虚拟机保护
       url: https://www.bilibili.com/video/BV1Ukxc6XEZP
-    - author: 小肩膀-逆向安全培训
-      release_time: 2026.10.29 13:16:15
-      title: 【AI渗透实战】05.课程内容核心精华提炼
-      url: https://www.bilibili.com/video/BV1tWsZ6uEEq
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: 个人信息与数据保护实务评论
+      release_time: 2026.12.10 16:40:42
+      title: 同方威视诉欧盟被驳回：检查决定获欧盟法院支持，判决披露部分邮箱文件因属重要数据未获中国出境批准、协商后未移交
+      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521365&idx=1&sn=9408415a377464da1e0d28b094641fe4
+    - author: 个人信息与数据保护实务评论
+      release_time: 2026.12.10 16:40:42
+      title: 四川公安公布10起侵犯公民个人信息典型案例
+      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521365&idx=2&sn=713b4bf29c4729caa72af3ad7e6dd652
+    - author: 轩辕的编程宇宙
+      release_time: 2026.12.10 16:10:17
+      title: GPU被卡脖子，MiniMax甩出的这个开源项目杀疯了！
+      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507290&idx=1&sn=a915f69b4977f5157b7bf5c9ab87c79f
+    - author: 极验
+      release_time: 2026.12.10 16:00:00
+      title: 被轰炸的是用户，买单的是企业
+      url: https://mp.weixin.qq.com/s?__biz=MzI2MDE5MTQxNg==&mid=2649724944&idx=1&sn=5556b971c7a382f66c4fb8216a8d3720
+    - author: 逆向有你
+      release_time: 2026.12.10 14:43:23
+      title: 安卓逆向 -- libtprt.so 反 Frida 机制分析与绕过
+      url: https://mp.weixin.qq.com/s?__biz=MzA4MzgzNTU5MA==&mid=2652042301&idx=1&sn=3a66d629be02485dcd792190e6fb35ee
+    - author: 哆啦安全
+      release_time: 2026.12.10 14:26:37
+      title: iDroid：在Android上原生运行iOS用户空间的系统架构与实现
+      url: https://mp.weixin.qq.com/s?__biz=Mzg2NzUzNzk1Mw==&mid=2247501617&idx=1&sn=7db38b9027e477e909fe4a8db0a4a15c
     - author: Coder小Q
       release_time: 2026.12.10 08:30:00
       title: 【杂谈】密码学的风声快要结束了吗？Anthropic 禁止用户利用 Claude 进行密码分析研究
@@ -220,33 +244,13 @@
       release_time: 2026.12.04 09:02:55
       title: DeepSeek最新开源的DeepInfer到底是什么？能撬动英伟达CUDA生态吗？
       url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507268&idx=1&sn=8ab61287f46066a353e0c798d961c668
-    - author: 吾爱破解论坛
-      release_time: 2026.12.04 07:56:00
-      title: 为一款galgame补全汉化并分析隐藏水印的加密算法
-      url: https://mp.weixin.qq.com/s?__biz=MjM5Mjc3MDM2Mw==&mid=2651144998&idx=1&sn=fd125a0c58450d3b1ddbb9b2dabeee34
-    - author: Coder小Q
-      release_time: 2026.12.04 00:00:00
-      title: 【杂谈】再次反转，密码学真的要迎来变天了吗？抗量子迁移按下加速键
-      url: https://mp.weixin.qq.com/s?__biz=MzUwOTc3MTQyNg==&mid=2247498337&idx=1&sn=018dc85718e94c9fd1137df356f00e7a
-    - author: 哆啦安全
-      release_time: 2026.12.03 20:45:39
-      title: 云手机安全检测平台(Android系统定制)
-      url: https://mp.weixin.qq.com/s?__biz=Mzg2NzUzNzk1Mw==&mid=2247501607&idx=1&sn=5f4fd2112fbd1a2441b5b1f8293eaf7c
-    - author: 哆啦安全
-      release_time: 2026.12.03 20:45:39
-      title: 五大平台协同，构建移动应用全生命周期安全防线
-      url: https://mp.weixin.qq.com/s?__biz=Mzg2NzUzNzk1Mw==&mid=2247501607&idx=2&sn=9dbcd64894bef945008d654b1fa6581b
-    - author: 菜鸟学Python编程
-      release_time: 2026.12.03 17:30:00
-      title: 优秀开源项目系列 Vol.11 | Awesome AI Reverse Engineering
-      url: https://mp.weixin.qq.com/s?__biz=MzAwNTY1OTg0MQ==&mid=2647566817&idx=1&sn=e5a694da9fde2622fe3cbdc489d8cdbd
-    - author: 吾爱破解论坛
-      release_time: 2026.12.03 17:24:20
-      title: 钓鱼网站样本分析
-      url: https://mp.weixin.qq.com/s?__biz=MjM5Mjc3MDM2Mw==&mid=2651144947&idx=1&sn=7c45f60f0a9122c2820edcd941658f1a
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
+    - author: DryHeyyy
+      release_time: 2026.12.10 15:00:00
+      title: 数美滑块验证码协议级绕过
+      url: https://www.52pojie.cn/thread-2142043-1-1.html
     - author: lrj2025kernel
       release_time: 2026.12.06 20:38:00
       title: 从0构造apk,不依赖 IDE 和 Gradle
@@ -363,13 +367,21 @@
       release_time: 2026.11.05 11:57:00
       title: 【系列文章】阿里 sgmian 番外篇:阿里花指令与数据类型规范
       url: https://www.52pojie.cn/thread-2135889-1-1.html
-    - author: rsds0duck
-      release_time: 2026.11.05 11:55:00
-      title: 【系列文章】阿里 sgmian 番外篇:阿里花指令与数据类型规范
-      url: https://www.52pojie.cn/thread-2135887-1-1.html
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: wx_嗨
+      release_time: 2026.12.11 12:20:26
+      title: '[原创] DopaDroid 与 FakerAndroid libtool.a 后门分析'
+      url: https://bbs.kanxue.com/thread-293854.htm
+    - author: babyfox
+      release_time: 2026.12.11 10:32:16
+      title: '[分享]windows信息采集助手'
+      url: https://bbs.kanxue.com/thread-293853.htm
+    - author: Kassa
+      release_time: 2026.12.10 11:36:39
+      title: '[原创]最新新项目DopaDroid,将Apk转换为可二次开发的Android工程'
+      url: https://bbs.kanxue.com/thread-293843.htm
     - author: 我是七叔
       release_time: 2026.12.10 08:59:24
       title: '[原创]DeviceCheck 的原理和终极之解'
@@ -478,19 +490,6 @@
       release_time: 2026.12.03 05:51:43
       title: '[分享]网络安全防未病'
       url: https://bbs.kanxue.com/thread-293766.htm
-    - author: babyfox
-      release_time: 2026.12.03 04:09:33
-      title: '[分享]截止11.25安全漏洞和互联网报告列表'
-      url: https://bbs.kanxue.com/thread-293765.htm
-    - author: babyfox
-      release_time: 2026.12.02 16:38:13
-      title: '[分享]黑客是否真的安全'
-      url: https://bbs.kanxue.com/thread-293763.htm
-    - author: Ivory0
-      release_time: 2026.12.01 14:59:49
-      title: '[原创] 某海外风控 SDK 拆解分析：基于 `runidbg` 与 Gemini Neon High (Ultra x20) 的 AI
-        协同 + 4 秒全量 Trace 实战'
-      url: https://bbs.kanxue.com/thread-293745.htm
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
