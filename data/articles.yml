@@ -124,6 +124,10 @@
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: 二进制磨剑
+      release_time: 2026.12.11 18:45:06
+      title: MiniMax 内部前沿模型(MIM)逆向工程能力实测——重塑国模荣光！
+      url: https://mp.weixin.qq.com/s?__biz=MzI1Mjk2MTM1OQ==&mid=2247486191&idx=1&sn=9b6e40d2fc962a4a9b1c03d64b00f0e1
     - author: 个人信息与数据保护实务评论
       release_time: 2026.12.10 16:40:42
       title: 同方威视诉欧盟被驳回：检查决定获欧盟法院支持，判决披露部分邮箱文件因属重要数据未获中国出境批准、协商后未移交
@@ -240,10 +244,6 @@
       release_time: 2026.12.04 17:13:22
       title: ali v3滑块协议流程
       url: https://mp.weixin.qq.com/s?__biz=Mzg4NDU4MDY3Nw==&mid=2247484024&idx=1&sn=1650d794175dd42584a97dd921b2c6a5
-    - author: 轩辕的编程宇宙
-      release_time: 2026.12.04 09:02:55
-      title: DeepSeek最新开源的DeepInfer到底是什么？能撬动英伟达CUDA生态吗？
-      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507268&idx=1&sn=8ab61287f46066a353e0c798d961c668
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
@@ -370,6 +370,22 @@
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: babyfox
+      release_time: 2026.12.12 07:18:24
+      title: '[原创]筑牢数字时代的隐私防线'
+      url: https://bbs.kanxue.com/thread-293866.htm
+    - author: babyfox
+      release_time: 2026.12.12 05:41:16
+      title: '[原创]数字时代的隐私困境'
+      url: https://bbs.kanxue.com/thread-293865.htm
+    - author: r8e8cd8
+      release_time: 2026.12.11 22:24:35
+      title: '[原创]一次 unidbg 的 Dart 运行研究记录'
+      url: https://bbs.kanxue.com/thread-293863.htm
+    - author: mb_kbkqyusp
+      release_time: 2026.12.11 17:34:58
+      title: '[分享]Android 应用读取自身签名：全路径详解'
+      url: https://bbs.kanxue.com/thread-293859.htm
     - author: wx_嗨
       release_time: 2026.12.11 12:20:26
       title: '[原创] DopaDroid 与 FakerAndroid libtool.a 后门分析'
@@ -378,10 +394,34 @@
       release_time: 2026.12.11 10:32:16
       title: '[分享]windows信息采集助手'
       url: https://bbs.kanxue.com/thread-293853.htm
+    - author: Sping__
+      release_time: 2026.12.11 10:21:20
+      title: Python 数据采集技术选型全景：requests/Playwright/第三方 API 怎么组合
+      url: https://blog.csdn.net/weixin_46874932/article/details/172232743
+    - author: Sping__
+      release_time: 2026.12.11 10:19:58
+      title: 自建爬虫 vs 第三方数据 API：2026 年了该怎么选
+      url: https://blog.csdn.net/weixin_46874932/article/details/172232626
+    - author: Sping__
+      release_time: 2026.12.11 10:18:45
+      title: 主流数据采集 API 服务对比：5 款横向评测
+      url: https://blog.csdn.net/weixin_46874932/article/details/172232484
     - author: Kassa
       release_time: 2026.12.10 11:36:39
       title: '[原创]最新新项目DopaDroid,将Apk转换为可二次开发的Android工程'
       url: https://bbs.kanxue.com/thread-293843.htm
+    - author: Sping__
+      release_time: 2026.12.10 10:26:08
+      title: 竞品数据监控怎么做？定时采集 + 去重 + 敏感词告警的四个工程坑
+      url: https://blog.csdn.net/weixin_46874932/article/details/172166569
+    - author: Sping__
+      release_time: 2026.12.10 10:24:21
+      title: 品牌方达人筛选自动化：批量拉抖音达人数据 + 加权评分模型，10 分钟出短名单
+      url: https://blog.csdn.net/weixin_46874932/article/details/172166370
+    - author: Sping__
+      release_time: 2026.12.10 10:22:16
+      title: 电商选品别再拍脑袋：用小红书/抖音评论数据建一套“需求信号”打分模型
+      url: https://blog.csdn.net/weixin_46874932/article/details/172166140
     - author: 我是七叔
       release_time: 2026.12.10 08:59:24
       title: '[原创]DeviceCheck 的原理和终极之解'
@@ -450,46 +490,6 @@
       release_time: 2026.12.07 14:18:21
       title: 别再逆向 B 站签名了：30 行 Python 抓视频信息和评论数据
       url: https://blog.csdn.net/weixin_46874932/article/details/171983450
-    - author: inverx
-      release_time: 2026.12.06 21:05:24
-      title: '[分享]Gemini 4 Neon 逆向能力-30分钟脱壳盾'
-      url: https://bbs.kanxue.com/thread-293813.htm
-    - author: iskoishi
-      release_time: 2026.12.06 12:02:08
-      title: '[原创]小米 18 UEFI 信任链分析：一个可写分区如何变成启动入口'
-      url: https://bbs.kanxue.com/thread-293809.htm
-    - author: iskoishi
-      release_time: 2026.12.06 12:02:08
-      title: '[原创]693 个函数：一次高通 ABL 的全量审计，与七条被推翻的线索'
-      url: https://bbs.kanxue.com/thread-293811.htm
-    - author: alds
-      release_time: 2026.12.04 23:47:28
-      title: '[原创] GhostLock临时root对抗企业级检测方案'
-      url: https://bbs.kanxue.com/thread-293793.htm
-    - author: inverx
-      release_time: 2026.12.04 01:14:50
-      title: '[分享]分享平时用国外模型做逆向工作降低 AI 拒绝率的一个工作流（'
-      url: https://bbs.kanxue.com/thread-293780.htm
-    - author: Solar安全
-      release_time: 2026.12.03 14:51:49
-      title: '[原创]【应急案例】某企业被AI盗走数百万元人民币'
-      url: https://bbs.kanxue.com/thread-293773.htm
-    - author: babyfox
-      release_time: 2026.12.03 13:43:43
-      title: '[分享]筑牢个人信息的安全防线'
-      url: https://bbs.kanxue.com/thread-293770.htm
-    - author: Ivory0
-      release_time: 2026.12.03 11:47:31
-      title: '[原创]TT 四神算法与风控分析 —— VMP 混淆 SO 的 trace 分析方法：liboecsec_ov.so 与 libmetasec_ov.so'
-      url: https://bbs.kanxue.com/thread-293769.htm
-    - author: babyfox
-      release_time: 2026.12.03 09:16:00
-      title: '[分享]个人信息泄露的危害'
-      url: https://bbs.kanxue.com/thread-293767.htm
-    - author: babyfox
-      release_time: 2026.12.03 05:51:43
-      title: '[分享]网络安全防未病'
-      url: https://bbs.kanxue.com/thread-293766.htm
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
