@@ -247,6 +247,10 @@
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
+    - author: '13955925361'
+      release_time: 2026.12.12 21:28:00
+      title: 阿里V3大疆官网登录短信滑动验证码
+      url: https://www.52pojie.cn/thread-2142385-1-1.html
     - author: DryHeyyy
       release_time: 2026.12.10 15:00:00
       title: 数美滑块验证码协议级绕过
@@ -363,10 +367,6 @@
       release_time: 2026.11.07 14:51:00
       title: 【含AIGC】逆向/学习墨西哥国家选举委员会身份证认证App
       url: https://www.52pojie.cn/thread-2136248-1-1.html
-    - author: rsds0duck
-      release_time: 2026.11.05 11:57:00
-      title: 【系列文章】阿里 sgmian 番外篇:阿里花指令与数据类型规范
-      url: https://www.52pojie.cn/thread-2135889-1-1.html
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
