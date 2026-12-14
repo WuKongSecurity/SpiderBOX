@@ -124,6 +124,10 @@
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: 轩辕的编程宇宙
+      release_time: 2026.12.14 14:08:16
+      title: 发现了一个薅羊毛的Bug：7折用上MiniMax-M4和GLM-5.4
+      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507326&idx=1&sn=60efa158e882acb2ad635508288d0d21
     - author: 上海电特安隐私安全运营技术
       release_time: 2026.12.13 22:00:00
       title: 深圳线下闭门《海外高级隐私安全环境模拟课》开始报名
@@ -240,10 +244,6 @@
       release_time: 2026.12.06 17:00:00
       title: 百度微软腾讯同台，AI智能体大会同期Coding Agent研讨会来了，拆解长期协作、验证与工程落地
       url: https://mp.weixin.qq.com/s?__biz=MzI2MzEwNTY3OQ==&mid=2648991786&idx=1&sn=6b3bec9350e7273e78cabc4fca489f43
-    - author: Py学习日记
-      release_time: 2026.12.06 16:47:45
-      title: rustv8 你侬我侬 - 小小思考 - datadome 补环境协议
-      url: https://mp.weixin.qq.com/s?__biz=MzkzODE5NTEyNg==&mid=2247485788&idx=1&sn=12ca9d26ca2260ac556f3b8ff79a7357
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
