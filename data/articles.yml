@@ -124,6 +124,26 @@
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: 上海电特安隐私安全运营技术
+      release_time: 2026.12.13 22:00:00
+      title: 深圳线下闭门《海外高级隐私安全环境模拟课》开始报名
+      url: https://mp.weixin.qq.com/s?__biz=Mzg3NTYyMDcwNw==&mid=2247486361&idx=1&sn=d431baa47456e90983e88a1824ecf41e
+    - author: 上海电特安隐私安全运营技术
+      release_time: 2026.12.13 22:00:00
+      title: “R0Browser太强了，我以前用其他的，登网站，过了几天都掉线了。r0用了，一周了，还稳稳的”
+      url: https://mp.weixin.qq.com/s?__biz=Mzg3NTYyMDcwNw==&mid=2247486361&idx=2&sn=4ed473b18113a3787a6b915f3a77e5f3
+    - author: 上海电特安隐私安全运营技术
+      release_time: 2026.12.13 22:00:00
+      title: AI逆向：08.AI祈福系列⑤：Agent军团r0army过最新hunter
+      url: https://mp.weixin.qq.com/s?__biz=Mzg3NTYyMDcwNw==&mid=2247486361&idx=3&sn=80497856823a9dacf7a7e83cfbcb720b
+    - author: 上海电特安隐私安全运营技术
+      release_time: 2026.12.13 22:00:00
+      title: FHV8：《05.Akamai风控逆向全流程实战：sensor_data 采集还原与_abck Cookie协议化获取》
+      url: https://mp.weixin.qq.com/s?__biz=Mzg3NTYyMDcwNw==&mid=2247486361&idx=4&sn=9538cce667a3ec29790a07d1d5e8eca9
+    - author: 轩辕的编程宇宙
+      release_time: 2026.12.13 10:38:23
+      title: “Kung Fu Santa”空降视频模型榜第一名，我好像猜出来是谁了···
+      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507299&idx=1&sn=ac2912ec83c3ed70be87f1f8f7d5ff87
     - author: 二进制磨剑
       release_time: 2026.12.11 18:45:06
       title: MiniMax 内部前沿模型(MIM)逆向工程能力实测——重塑国模荣光！
@@ -224,26 +244,6 @@
       release_time: 2026.12.06 16:47:45
       title: rustv8 你侬我侬 - 小小思考 - datadome 补环境协议
       url: https://mp.weixin.qq.com/s?__biz=MzkzODE5NTEyNg==&mid=2247485788&idx=1&sn=12ca9d26ca2260ac556f3b8ff79a7357
-    - author: Coder小Q
-      release_time: 2026.12.06 11:00:00
-      title: 【杂谈】尘埃落定，OpenAI 和 Anthropic 未发布模型发现部分密码体系固有弱点
-      url: https://mp.weixin.qq.com/s?__biz=MzUwOTc3MTQyNg==&mid=2247498359&idx=1&sn=a2ba9f18f5c8f85141f40e4df02e018d
-    - author: 故意滴随便记录
-      release_time: 2026.12.05 15:14:39
-      title: 招聘 招聘
-      url: https://mp.weixin.qq.com/s?__biz=MzIzOTM0ODE2MA==&mid=2247483722&idx=1&sn=f210a23d9d975544fbb0f0a6ceaf46e6
-    - author: Coder小Q
-      release_time: 2026.12.05 11:00:00
-      title: 【杂谈】P-256 不安全了？Chrome 拟停止信任 P-256 CA
-      url: https://mp.weixin.qq.com/s?__biz=MzUwOTc3MTQyNg==&mid=2247498352&idx=1&sn=f17f940bb512a0525e42d6c27379c948
-    - author: Spade sec
-      release_time: 2026.12.04 19:05:16
-      title: 我希望
-      url: https://mp.weixin.qq.com/s?__biz=MzkzNTcwOTgxMQ==&mid=2247487013&idx=1&sn=a65d7c0e52217ab793dec686ecc2ca2a
-    - author: 毫不犹豫使用AI逆向
-      release_time: 2026.12.04 17:13:22
-      title: ali v3滑块协议流程
-      url: https://mp.weixin.qq.com/s?__biz=Mzg4NDU4MDY3Nw==&mid=2247484024&idx=1&sn=1650d794175dd42584a97dd921b2c6a5
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
