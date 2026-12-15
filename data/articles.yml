@@ -125,6 +125,26 @@
     term: 哔哩哔哩
   - links:
     - author: 轩辕的编程宇宙
+      release_time: 2026.12.15 10:38:21
+      title: 视频生成模型极有可能点错了科技树
+      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507334&idx=1&sn=2e1b6d2d93a9ad248042d0188a1ed920
+    - author: Coder小Q
+      release_time: 2026.12.15 08:30:00
+      title: 【杂谈】没了公钥密码，两个素不相识的人还能在众目睽睽之下说悄悄话吗？
+      url: https://mp.weixin.qq.com/s?__biz=MzUwOTc3MTQyNg==&mid=2247498397&idx=1&sn=5594a89f1fa8406bf7adfec0896532ce
+    - author: 如意私塾
+      release_time: 2026.12.14 21:43:16
+      title: DeepSeek V4.1-Flash-1214 无敌自动化！吊打MiniMax和Kimi，满血七折。
+      url: https://mp.weixin.qq.com/s?__biz=MzkzMjY5MjY3NQ==&mid=2247485202&idx=1&sn=0ca9ee3e955b7db50dd3d370bf306363
+    - author: 软件安全与逆向分析
+      release_time: 2026.12.14 19:32:46
+      title: 安卓云手机2026-12镜像更新已发布，以下是更新日志
+      url: https://mp.weixin.qq.com/s?__biz=MzU3MTY5MzQxMA==&mid=2247485535&idx=1&sn=37f70555b99f8ffeaf58f99e29f89bc5
+    - author: 逆向有你
+      release_time: 2026.12.14 19:00:00
+      title: 永别了，豆包！
+      url: https://mp.weixin.qq.com/s?__biz=MzA4MzgzNTU5MA==&mid=2652042329&idx=1&sn=55eef586230644711afed885732ccbf3
+    - author: 轩辕的编程宇宙
       release_time: 2026.12.14 14:08:16
       title: 发现了一个薅羊毛的Bug：7折用上MiniMax-M4和GLM-5.4
       url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507326&idx=1&sn=60efa158e882acb2ad635508288d0d21
@@ -224,29 +244,13 @@
       release_time: 2026.12.07 17:21:51
       title: 基于safari的tls
       url: https://mp.weixin.qq.com/s?__biz=MzIzMDEwOTY4MA==&mid=2247483787&idx=1&sn=76f1e1fef749b15ddbc1199254aed7df
-    - author: 逆向有你
-      release_time: 2026.12.07 11:28:11
-      title: 安卓逆向 -- TS到视频HLS加密简单逆向实录
-      url: https://mp.weixin.qq.com/s?__biz=MzA4MzgzNTU5MA==&mid=2652042288&idx=1&sn=0dafda4f5eda5134e6566b3d99445715
-    - author: 轩辕的编程宇宙
-      release_time: 2026.12.07 10:23:47
-      title: 密码学到底出啥事儿了？AI真的破解加密算法了吗？
-      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507285&idx=1&sn=33d5cbe91b9beccfb4d214927d4f9d18
-    - author: 测试工程师成长之路
-      release_time: 2026.12.07 08:30:00
-      title: 每次提 Bug 都要折腾半天，这次我把证据链全自动了
-      url: https://mp.weixin.qq.com/s?__biz=MzUyNzQ3MTUxMw==&mid=2247579569&idx=1&sn=d2f2d7b7764d7228d43b2f0684b16bc9
-    - author: 哆啦安全
-      release_time: 2026.12.06 21:20:42
-      title: 工具列表(安全分析工具)
-      url: https://mp.weixin.qq.com/s?__biz=Mzg2NzUzNzk1Mw==&mid=2247501612&idx=1&sn=b1f510dd8b25ea2a6952273c341280f6
-    - author: 未闻Code
-      release_time: 2026.12.06 17:00:00
-      title: 百度微软腾讯同台，AI智能体大会同期Coding Agent研讨会来了，拆解长期协作、验证与工程落地
-      url: https://mp.weixin.qq.com/s?__biz=MzI2MzEwNTY3OQ==&mid=2648991786&idx=1&sn=6b3bec9350e7273e78cabc4fca489f43
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
+    - author: lrj2025kernel
+      release_time: 2026.12.14 15:34:00
+      title: c语言实现Dex文件解析器
+      url: https://www.52pojie.cn/thread-2142577-1-1.html
     - author: '13955925361'
       release_time: 2026.12.12 21:28:00
       title: 阿里V3大疆官网登录短信滑动验证码
@@ -363,13 +367,26 @@
       release_time: 2026.11.07 23:09:00
       title: 某酷 CKEY逆向
       url: https://www.52pojie.cn/thread-2136301-1-1.html
-    - author: 看等非军事
-      release_time: 2026.11.07 14:51:00
-      title: 【含AIGC】逆向/学习墨西哥国家选举委员会身份证认证App
-      url: https://www.52pojie.cn/thread-2136248-1-1.html
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: dream的梦
+      release_time: 2026.12.15 14:18:03
+      title: '[原创]GhostLock（CVE-2026-43499）栈 UAF 深度剖析与真机实战'
+      url: https://bbs.kanxue.com/thread-293902.htm
+    - author: BaoMaoCat
+      release_time: 2026.12.15 12:26:52
+      title: '[原创]IsolView（下）：Android 6.1 内核 VFS 排错实录（dcache 死锁 / uprobe 抓 18ms 崩溃
+        / 性能 12.5x→1.48x）'
+      url: https://bbs.kanxue.com/thread-293900.htm
+    - author: BaoMaoCat
+      release_time: 2026.12.14 19:54:16
+      title: '[原创]IsolView（上）：从零实现 Android 6.1 内核 VFS 文件系统视图与写层隔离'
+      url: https://bbs.kanxue.com/thread-293891.htm
+    - author: yunjiao20
+      release_time: 2026.12.14 19:24:11
+      title: '[WP]  sqli-labs  Less-1 通过简单的题目理解MySQL注入的基本知识和完整流程'
+      url: https://bbs.kanxue.com/thread-293890.htm
     - author: mb_vgbqomxc
       release_time: 2026.12.13 16:49:44
       title: '[原创][羊城杯 2020]easycon'
@@ -474,22 +491,6 @@
       release_time: 2026.12.08 10:05:30
       title: 小红书的 x-s 签名劝退了多少人？换个思路，3 分钟拿到笔记评论数据
       url: https://blog.csdn.net/weixin_46874932/article/details/172036092
-    - author: babyfox
-      release_time: 2026.12.08 07:54:00
-      title: '[分享]四步自查：消除身份证被他人绑定风险'
-      url: https://bbs.kanxue.com/thread-293822.htm
-    - author: mb_cfjwplfo
-      release_time: 2026.12.07 20:27:39
-      title: '[原创]无痕 Hook 检测：权限扰动与代码绑定解密'
-      url: https://bbs.kanxue.com/thread-293819.htm
-    - author: angelToms
-      release_time: 2026.12.07 18:12:23
-      title: '[原创]UPX原理概述与爱加密so加固 (20年样本)'
-      url: https://bbs.kanxue.com/thread-293817.htm
-    - author: Sping__
-      release_time: 2026.12.07 14:25:37
-      title: TikTok 评论爬取实战：告别签名地狱，一个 class 全搞定
-      url: https://blog.csdn.net/weixin_46874932/article/details/171984334
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
