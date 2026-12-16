@@ -125,6 +125,10 @@
     term: 哔哩哔哩
   - links:
     - author: 个人信息与数据保护实务评论
+      release_time: 2026.12.16 15:54:27
+      title: 香港证监会针对资料外泄事件急剧上升发布通函，要求持牌机构加强管控
+      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521401&idx=1&sn=4415c6e7b8a16439e90ef52612af8f4d
+    - author: 个人信息与数据保护实务评论
       release_time: 2026.12.15 16:46:50
       title: 网安标委发布个人信息识别指南
       url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521391&idx=1&sn=7b1e48d87cd5bd6f3691991e4a341c52
@@ -240,13 +244,17 @@
       release_time: 2026.12.08 18:10:01
       title: 招聘启事 | 大成数据保护团队招募2-3年级律师
       url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521311&idx=1&sn=388157089eac3f955beb9ac61d471136
-    - author: 个人信息与数据保护实务评论
-      release_time: 2026.12.08 16:03:15
-      title: 山东省网信办通报4起网络执法典型案例，含数据违法出境案
-      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521307&idx=1&sn=e6094a23864790e158d9feb8b1742834
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
+    - author: syuhui
+      release_time: 2026.12.15 21:25:00
+      title: 汽水音乐移动端取流机制解析
+      url: https://www.52pojie.cn/thread-2142811-1-1.html
+    - author: '13955925361'
+      release_time: 2026.12.15 20:06:00
+      title: 阿里v3大疆滑动验证码解决换代的问题
+      url: https://www.52pojie.cn/thread-2142798-1-1.html
     - author: lrj2025kernel
       release_time: 2026.12.14 15:34:00
       title: c语言实现Dex文件解析器
@@ -359,17 +367,17 @@
       release_time: 2026.11.08 12:40:00
       title: 某酷 x-sign  x-mini-wua  x-umt 算法逆向分析
       url: https://www.52pojie.cn/thread-2136348-1-1.html
-    - author: rsds0duck
-      release_time: 2026.11.08 02:08:00
-      title: 【系列文章】阿里 sgmian 第二篇:签名命令分析 70102 之 VMP 分析
-      url: https://www.52pojie.cn/thread-2136312-1-1.html
-    - author: 我是不会改名的
-      release_time: 2026.11.07 23:09:00
-      title: 某酷 CKEY逆向
-      url: https://www.52pojie.cn/thread-2136301-1-1.html
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: Yangser
+      release_time: 2026.12.16 16:45:16
+      title: '[分享]内核trace开源'
+      url: https://bbs.kanxue.com/thread-293912.htm
+    - author: 我是七叔
+      release_time: 2026.12.16 15:49:11
+      title: '[原创]App Attest 底层原理分析（一）功能实现与调用链路'
+      url: https://bbs.kanxue.com/thread-293911.htm
     - author: alds
       release_time: 2026.12.15 21:04:45
       title: '[原创]GhostLock临时root第二弹 ：轻松对抗企业级hook检测'
@@ -483,14 +491,6 @@
       release_time: 2026.12.09 10:10:51
       title: 公众号文章采集的正确姿势：认准 V2 路径，别再踩旧接口的坑
       url: https://blog.csdn.net/weixin_46874932/article/details/172100299
-    - author: 吃苹果的牛顿顿
-      release_time: 2026.12.08 15:18:51
-      title: DeerFlow QA
-      url: https://blog.csdn.net/qq_29402011/article/details/172054318
-    - author: 八月欢喜
-      release_time: 2026.12.08 11:12:37
-      title: xhs 网页版签名逆向完整指南
-      url: https://blog.csdn.net/weixin_52283613/article/details/172042401
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
