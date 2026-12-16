@@ -1,6 +1,10 @@
 - icon: fas fa-list
   list:
   - links:
+    - author: 冷月不是程序员
+      release_time: 2026.12.16 23:02:23
+      title: 【教程】5分钟教会你给大模型破甲
+      url: https://www.bilibili.com/video/BV18nmSzfE2c
     - author: 一只勇敢的小佳
       release_time: 2026.12.14 01:37:34
       title: 一个能够用在临时root上，可以完美替代lsposed、zygisk、frida的完美工具
@@ -117,10 +121,6 @@
       release_time: 2026.10.31 15:32:38
       title: 【鱼神插件V1.2】-自动AI翻译+自动截图+斜杠命令。
       url: https://www.bilibili.com/video/BV1dmxC6JEai
-    - author: 如意-AI浏览器开发
-      release_time: 2026.10.30 11:37:15
-      title: ruyijs内置60套TLS指纹随便过akamai
-      url: https://www.bilibili.com/video/BV1mmxY6zEV7
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
@@ -247,6 +247,10 @@
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
+    - author: hjl7uqz3mx
+      release_time: 2026.12.16 21:58:00
+      title: 第三方验证码脚本拆解：hash 派生 id、token 换票与 speedtest
+      url: https://www.52pojie.cn/thread-2142977-1-1.html
     - author: syuhui
       release_time: 2026.12.15 21:25:00
       title: 汽水音乐移动端取流机制解析
@@ -363,13 +367,13 @@
       release_time: 2026.11.09 19:25:00
       title: Ubtuntu多版本Frida环境搭建
       url: https://www.52pojie.cn/thread-2136548-1-1.html
-    - author: 我是不会改名的
-      release_time: 2026.11.08 12:40:00
-      title: 某酷 x-sign  x-mini-wua  x-umt 算法逆向分析
-      url: https://www.52pojie.cn/thread-2136348-1-1.html
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: 90岁糖果超甜
+      release_time: 2026.12.16 22:29:19
+      title: '[原创] 基于支配关系和DFS对有环JS状态机控制流的还原'
+      url: https://bbs.kanxue.com/thread-293917.htm
     - author: frankheat
       release_time: 2026.12.16 18:58:48
       title: '[原创]给 Android 组件通信“抓包改包”：基于 Frida 的 Intent / ContentProvider 运行时拦截与重放'
@@ -382,6 +386,18 @@
       release_time: 2026.12.16 15:49:11
       title: '[原创]App Attest 底层原理分析（一）功能实现与调用链路'
       url: https://bbs.kanxue.com/thread-293911.htm
+    - author: Sping__
+      release_time: 2026.12.16 11:09:38
+      title: 调用数据 API 的工程实践：重试、限流、缓存与余额对账
+      url: https://blog.csdn.net/weixin_46874932/article/details/172550698
+    - author: Sping__
+      release_time: 2026.12.16 11:08:38
+      title: 评论数据别直接用：水军过滤与 LLM 批量打标的完整管道
+      url: https://blog.csdn.net/weixin_46874932/article/details/172550634
+    - author: Sping__
+      release_time: 2026.12.16 11:07:33
+      title: 一份数据日报脚本：聚合抖音/小红书/TikTok 多平台动态自动推送
+      url: https://blog.csdn.net/weixin_46874932/article/details/172550564
     - author: alds
       release_time: 2026.12.15 21:04:45
       title: '[原创]GhostLock临时root第二弹 ：轻松对抗企业级hook检测'
@@ -475,22 +491,6 @@
       release_time: 2026.12.10 08:59:24
       title: '[原创]DeviceCheck 的原理和终极之解'
       url: https://bbs.kanxue.com/thread-293841.htm
-    - author: Arsylk
-      release_time: 2026.12.09 22:12:09
-      title: '[原创] dexrs 开源：纯 Rust 编写的 Android 反编译器（支持重降级语义校验、R8 协程还原与去混淆插件）(AI翻译)'
-      url: https://bbs.kanxue.com/thread-293839.htm
-    - author: Thehepta
-      release_time: 2026.12.09 18:05:34
-      title: '[原创]使用mtk的芯片漏洞进行Note11 pro+ 伪回锁--fenrir项目'
-      url: https://bbs.kanxue.com/thread-293836.htm
-    - author: Sping__
-      release_time: 2026.12.09 10:18:06
-      title: 用 Python + 大模型搭一套 AI 舆情监测系统：让 LLM 替你盯住全网评论区
-      url: https://blog.csdn.net/weixin_46874932/article/details/172101291
-    - author: Sping__
-      release_time: 2026.12.09 10:16:14
-      title: 快手视频数据怎么抓？一个脚本从单视频信息跑到达人监控
-      url: https://blog.csdn.net/weixin_46874932/article/details/172100848
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
