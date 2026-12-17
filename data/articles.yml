@@ -124,6 +124,38 @@
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: 吴见午
+      release_time: 2026.12.17 18:39:12
+      title: Android 加固壳的时间博弈：从运行时自毁到内存生命周期分析
+      url: https://mp.weixin.qq.com/s?__biz=MzI5NDkwNTAyOQ==&mid=2247484931&idx=1&sn=94bcb94ca40422688e173b4f3bd02bfd
+    - author: 哆啦安全
+      release_time: 2026.12.17 17:29:11
+      title: Plus & Pro AI充值服务 | Python逆向分析工具V3.1
+      url: https://mp.weixin.qq.com/s?__biz=Mzg2NzUzNzk1Mw==&mid=2247501632&idx=1&sn=a22cf732747efe6db04151d782480389
+    - author: 哆啦安全
+      release_time: 2026.12.17 17:29:11
+      title: 企业必读｜APP与小程序隐私合规自查清单（附整改优先级）-合作通道
+      url: https://mp.weixin.qq.com/s?__biz=Mzg2NzUzNzk1Mw==&mid=2247501632&idx=2&sn=e1b89335c059b2d2b8a30a1c9e8a29ed
+    - author: 个人信息与数据保护实务评论
+      release_time: 2026.12.17 16:01:56
+      title: 最高检发布未成年人保护公益诉讼典型案例，涉及幼儿园网络直播中的个人信息保护问题
+      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521409&idx=1&sn=182407e5fd2030ae249674cd0320df42
+    - author: 个人信息与数据保护实务评论
+      release_time: 2026.12.17 16:01:56
+      title: 美国FTC就Gemini儿童隐私问题与谷歌达成10亿美元拟议和解
+      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521409&idx=2&sn=af57946af5e69fb96d60d2564c70f4a6
+    - author: 极验
+      release_time: 2026.12.17 16:00:00
+      title: 简历保护，不能止于脱敏——一次招聘账号矩阵的链路拆解
+      url: https://mp.weixin.qq.com/s?__biz=MzI2MDE5MTQxNg==&mid=2649724966&idx=1&sn=6ff0a5b6859a13dce908c9a178092869
+    - author: 毫不犹豫使用AI逆向
+      release_time: 2026.12.17 14:57:48
+      title: 抖音滑块captchaBody 纯协议分析
+      url: https://mp.weixin.qq.com/s?__biz=Mzg4NDU4MDY3Nw==&mid=2247484047&idx=1&sn=4b934ff135f75eab14c065a52026b7b7
+    - author: Coder小Q
+      release_time: 2026.12.17 08:30:00
+      title: 【杂谈】面对量子计算机的威胁，除了 PQC 还能有什么方案?
+      url: https://mp.weixin.qq.com/s?__biz=MzUwOTc3MTQyNg==&mid=2247498404&idx=1&sn=85130041bd261bfa0ddd89290131b052
     - author: 搞窜窜学逆向
       release_time: 2026.12.16 21:26:05
       title: 谷歌搜索sgss参数|逆向全链路
@@ -212,38 +244,6 @@
       release_time: 2026.12.10 16:10:17
       title: GPU被卡脖子，MiniMax甩出的这个开源项目杀疯了！
       url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507290&idx=1&sn=a915f69b4977f5157b7bf5c9ab87c79f
-    - author: 极验
-      release_time: 2026.12.10 16:00:00
-      title: 被轰炸的是用户，买单的是企业
-      url: https://mp.weixin.qq.com/s?__biz=MzI2MDE5MTQxNg==&mid=2649724944&idx=1&sn=5556b971c7a382f66c4fb8216a8d3720
-    - author: 逆向有你
-      release_time: 2026.12.10 14:43:23
-      title: 安卓逆向 -- libtprt.so 反 Frida 机制分析与绕过
-      url: https://mp.weixin.qq.com/s?__biz=MzA4MzgzNTU5MA==&mid=2652042301&idx=1&sn=3a66d629be02485dcd792190e6fb35ee
-    - author: 哆啦安全
-      release_time: 2026.12.10 14:26:37
-      title: iDroid：在Android上原生运行iOS用户空间的系统架构与实现
-      url: https://mp.weixin.qq.com/s?__biz=Mzg2NzUzNzk1Mw==&mid=2247501617&idx=1&sn=7db38b9027e477e909fe4a8db0a4a15c
-    - author: Coder小Q
-      release_time: 2026.12.10 08:30:00
-      title: 【杂谈】密码学的风声快要结束了吗？Anthropic 禁止用户利用 Claude 进行密码分析研究
-      url: https://mp.weixin.qq.com/s?__biz=MzUwOTc3MTQyNg==&mid=2247498390&idx=1&sn=605102dab2c2ad1fef7c5dc722d584d2
-    - author: 尖端对抗
-      release_time: 2026.12.09 18:00:00
-      title: 使用mtk的芯片漏洞进行Note11 pro+ 伪回锁--fenrir项目
-      url: https://mp.weixin.qq.com/s?__biz=MzkxMTY1OTAwMQ==&mid=2247483748&idx=1&sn=7de93d82f87e6ef4a9ad89e9405ead2d
-    - author: 个人信息与数据保护实务评论
-      release_time: 2026.12.09 17:07:48
-      title: 《大英百科全书》起诉Anthropic侵犯知识产权（附导读、起诉状）
-      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521362&idx=1&sn=98b02d555cb592453ce419aa919e8a39
-    - author: 毫不犹豫使用AI逆向
-      release_time: 2026.12.09 14:09:20
-      title: 京东发布旋转验证码 识别、轨迹、协议分析
-      url: https://mp.weixin.qq.com/s?__biz=Mzg4NDU4MDY3Nw==&mid=2247484033&idx=1&sn=511b057a963cef6b7988f357eef97c80
-    - author: 零基础爬虫第一天
-      release_time: 2026.12.09 11:05:04
-      title: revdemo更新v0.1
-      url: https://mp.weixin.qq.com/s?__biz=Mzg4OTgxOTI3Mg==&mid=2247484845&idx=1&sn=6b5d0990e733415d9b7549cba037c00d
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
