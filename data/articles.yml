@@ -247,6 +247,10 @@
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
+    - author: BigFatdog
+      release_time: 2026.12.17 22:46:00
+      title: 小白第一次实战 某瓣app 过frida检测
+      url: https://www.52pojie.cn/thread-2143161-1-1.html
     - author: gfy1129
       release_time: 2026.12.17 09:31:00
       title: 基于支配关系和DFS对有环JS状态机控制流的还原
@@ -363,13 +367,13 @@
       release_time: 2026.11.13 08:08:00
       title: 从「自动扣费」到「逐章确认」：一款阅读 APP 听书模式的订阅逻辑逆向与改造
       url: https://www.52pojie.cn/thread-2137309-1-1.html
-    - author: wonhurry
-      release_time: 2026.11.13 00:45:00
-      title: 某邻开门逆向改成独立应用的探索过程--小白初体验
-      url: https://www.52pojie.cn/thread-2137300-1-1.html
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: angelToms
+      release_time: 2026.12.18 10:44:01
+      title: '[原创]基于Android Linker的so加固'
+      url: https://bbs.kanxue.com/thread-293931.htm
     - author: 大胖狗
       release_time: 2026.12.17 22:30:54
       title: '[原创]记一次小白的首次实战 某瓣APP过frida检测'
@@ -487,10 +491,6 @@
       release_time: 2026.12.10 11:36:39
       title: '[原创]最新新项目DopaDroid,将Apk转换为可二次开发的Android工程'
       url: https://bbs.kanxue.com/thread-293843.htm
-    - author: Sping__
-      release_time: 2026.12.10 10:26:08
-      title: 竞品数据监控怎么做？定时采集 + 去重 + 敏感词告警的四个工程坑
-      url: https://blog.csdn.net/weixin_46874932/article/details/172166569
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
