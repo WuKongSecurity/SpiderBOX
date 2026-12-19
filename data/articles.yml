@@ -1,6 +1,18 @@
 - icon: fas fa-list
   list:
   - links:
+    - author: 冷月不是程序员
+      release_time: 2026.12.19 19:05:49
+      title: 【教程】Pi Agent 从安装到配置保姆级教程
+      url: https://www.bilibili.com/video/BV1oQU5zCEdP
+    - author: 小肩膀-逆向安全培训
+      release_time: 2026.12.19 18:30:06
+      title: 头一次遇上还有无故停机的，联通？
+      url: https://www.bilibili.com/video/BV16bULzEESZ
+    - author: 那个昵称已经有人用过
+      release_time: 2026.12.19 17:51:31
+      title: eCapture V2 有界面了：追踪 Android H果应用的 HTTPS 请求
+      url: https://www.bilibili.com/video/BV1kxULznE7x
     - author: Breeze_122134
       release_time: 2026.12.19 11:46:26
       title: 某元航空
@@ -109,18 +121,6 @@
       release_time: 2026.11.04 05:58:43
       title: 密码学补完计划[第四十九期] Schnorr签名
       url: https://www.bilibili.com/video/BV1erxU6fEed
-    - author: EithanSolace
-      release_time: 2026.11.04 05:31:46
-      title: 密码学补完计划[第四十九期] Schnorr
-      url: https://www.bilibili.com/video/BV1BexU6eEM7
-    - author: AngelToms
-      release_time: 2026.11.02 14:42:56
-      title: UPX逆向+案例分析
-      url: https://www.bilibili.com/video/BV1hu4F6nEHR
-    - author: 漠染千舟
-      release_time: 2026.11.02 03:15:55
-      title: 某里V3解混淆
-      url: https://www.bilibili.com/video/BV1Mcxh6PEyM
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
@@ -362,6 +362,14 @@
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: Elenia
+      release_time: 2026.12.19 19:41:32
+      title: Android 12–16 非 Root 多通道同源虚拟定位实现记录
+      url: https://bbs.kanxue.com/thread-293949.htm
+    - author: ODcat
+      release_time: 2026.12.19 18:59:27
+      title: '[原创]某洲游戏辅助八宝洲详细原理剖析'
+      url: https://bbs.kanxue.com/thread-293948.htm
     - author: mb_adiebzjv
       release_time: 2026.12.19 10:16:17
       title: '[讨论]大家ai都用到什么程度了？'
@@ -475,14 +483,6 @@
       release_time: 2026.12.11 10:32:16
       title: '[分享]windows信息采集助手'
       url: https://bbs.kanxue.com/thread-293853.htm
-    - author: Sping__
-      release_time: 2026.12.11 10:21:20
-      title: Python 数据采集技术选型全景：requests/Playwright/第三方 API 怎么组合
-      url: https://blog.csdn.net/weixin_46874932/article/details/172232743
-    - author: Sping__
-      release_time: 2026.12.11 10:19:58
-      title: 自建爬虫 vs 第三方数据 API：2026 年了该怎么选
-      url: https://blog.csdn.net/weixin_46874932/article/details/172232626
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
