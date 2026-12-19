@@ -1,6 +1,10 @@
 - icon: fas fa-list
   list:
   - links:
+    - author: 只记得当时月色溶溶
+      release_time: 2026.12.19 23:28:13
+      title: 安卓内核层免CA证书免代理无痕抓包
+      url: https://www.bilibili.com/video/BV1mvUjzPE1v
     - author: 冷月不是程序员
       release_time: 2026.12.19 19:05:49
       title: 【教程】Pi Agent 从安装到配置保姆级教程
@@ -117,10 +121,6 @@
       release_time: 2026.11.05 23:51:02
       title: Android hook原理 手写hook 过crc检测
       url: https://www.bilibili.com/video/BV1FA4h6dE2E
-    - author: EithanSolace
-      release_time: 2026.11.04 05:58:43
-      title: 密码学补完计划[第四十九期] Schnorr签名
-      url: https://www.bilibili.com/video/BV1erxU6fEed
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
