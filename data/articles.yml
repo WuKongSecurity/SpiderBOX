@@ -362,6 +362,14 @@
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: 太岁又沐风
+      release_time: 2026.12.20 14:16:18
+      title: '[原创]AOSP 云手机五套检测实现：身份一致性、渲染环境与 KeyBox 证书链'
+      url: https://bbs.kanxue.com/thread-293954.htm
+    - author: iskoishi
+      release_time: 2026.12.20 12:28:19
+      title: '[原创]HyperOS 4.0.36 的 AOD：第二个 MAML，和一条不走主题的投递'
+      url: https://bbs.kanxue.com/thread-293953.htm
     - author: mb_dqmjfdvn
       release_time: 2026.12.20 03:47:49
       title: Android ARM64 原生 ELF64 防逆向与 4KB 对齐工程笔记（附 ZeroDomain-ARM64.elf 公开样本交流）
@@ -475,14 +483,6 @@
       release_time: 2026.12.11 21:40:15
       title: '[原创]从 DXE 阶段到内核执行前一刻的钩子链设计、踩坑与调试记录'
       url: https://bbs.kanxue.com/thread-293862.htm
-    - author: mb_kbkqyusp
-      release_time: 2026.12.11 17:34:58
-      title: '[分享]Android 应用读取自身签名：全路径详解'
-      url: https://bbs.kanxue.com/thread-293859.htm
-    - author: wx_嗨
-      release_time: 2026.12.11 12:20:26
-      title: '[原创] DopaDroid 与 FakerAndroid libtool.a 后门分析'
-      url: https://bbs.kanxue.com/thread-293854.htm
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
