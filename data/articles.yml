@@ -239,6 +239,14 @@
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
+    - author: hoshu
+      release_time: 2026.12.20 17:37:00
+      title: 某环逆向(终章,汇总)
+      url: https://www.52pojie.cn/thread-2143554-1-1.html
+    - author: '13955925361'
+      release_time: 2026.12.20 17:12:00
+      title: 校验不严的Akamai卡塔尔航空协议获取每日航线及票价
+      url: https://www.52pojie.cn/thread-2143550-1-1.html
     - author: '13955925361'
       release_time: 2026.12.20 00:52:00
       title: 英航BA hCaptcha 无感过点击验证码
@@ -351,14 +359,6 @@
       release_time: 2026.11.17 12:08:00
       title: 【技术向吐槽】加固个屁：BLA v9 逆向吐槽及逆向过程
       url: https://www.52pojie.cn/thread-2138186-1-1.html
-    - author: imgjx
-      release_time: 2026.11.16 16:38:00
-      title: 【逆向分析】动手拆解BLA的JS WASM加固(V6)
-      url: https://www.52pojie.cn/thread-2138044-1-1.html
-    - author: shigc
-      release_time: 2026.11.16 11:32:00
-      title: 某物业社区App手机开门接口逆向分析：从设备模型到双通道竞速
-      url: https://www.52pojie.cn/thread-2137961-1-1.html
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
