@@ -124,6 +124,26 @@
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: 测试工程师成长之路
+      release_time: 2026.12.21 08:30:00
+      title: 给自研平台接 AI 渗透测试：从 ARTEX 抄回 3 个设计
+      url: https://mp.weixin.qq.com/s?__biz=MzUyNzQ3MTUxMw==&mid=2247579589&idx=1&sn=34e4232abf321e3f4f1c2de780f8cb44
+    - author: 上海电特安隐私安全运营技术
+      release_time: 2026.12.20 23:19:04
+      title: AI逆向：09.大结果时代：用AI拿到结果才是硬道理
+      url: https://mp.weixin.qq.com/s?__biz=Mzg3NTYyMDcwNw==&mid=2247486364&idx=2&sn=df2fb78982d87a1fa856368137c2139e
+    - author: 上海电特安隐私安全运营技术
+      release_time: 2026.12.20 23:19:04
+      title: 奋斗者计划，助你升职加薪|阿里云、米哈游、阿里巴巴直推
+      url: https://mp.weixin.qq.com/s?__biz=Mzg3NTYyMDcwNw==&mid=2247486364&idx=5&sn=606e7de2d3b0590934f6a595266773a6
+    - author: ai辅助逆向手记
+      release_time: 2026.12.20 17:38:48
+      title: 01｜一个 captchaBody，四种出口
+      url: https://mp.weixin.qq.com/s?__biz=MzkxMzMxMjM0Ng==&mid=2247483932&idx=1&sn=c3ae206bc7ad5fddac23f2fa29a282cd
+    - author: R逆向
+      release_time: 2026.12.20 12:53:00
+      title: AOSP 云手机五套检测实现：身份一致性、渲染环境与 KeyBox 证书链
+      url: https://mp.weixin.qq.com/s?__biz=Mzg4MjY3NjA3Mw==&mid=2247483922&idx=1&sn=18d7f5ce303c739ef50fa6b72c518c4c
     - author: 吴见午
       release_time: 2026.12.17 18:39:12
       title: Android 加固壳的时间博弈：从运行时自毁到内存生命周期分析
@@ -214,28 +234,16 @@
       url: https://mp.weixin.qq.com/s?__biz=Mzg3NTYyMDcwNw==&mid=2247486361&idx=1&sn=d431baa47456e90983e88a1824ecf41e
     - author: 上海电特安隐私安全运营技术
       release_time: 2026.12.13 22:00:00
+      title: FHV8：《05.Akamai风控逆向全流程实战：sensor_data 采集还原与_abck Cookie协议化获取》
+      url: https://mp.weixin.qq.com/s?__biz=Mzg3NTYyMDcwNw==&mid=2247486361&idx=4&sn=9538cce667a3ec29790a07d1d5e8eca9
+    - author: 上海电特安隐私安全运营技术
+      release_time: 2026.12.13 22:00:00
       title: “R0Browser太强了，我以前用其他的，登网站，过了几天都掉线了。r0用了，一周了，还稳稳的”
       url: https://mp.weixin.qq.com/s?__biz=Mzg3NTYyMDcwNw==&mid=2247486361&idx=2&sn=4ed473b18113a3787a6b915f3a77e5f3
     - author: 上海电特安隐私安全运营技术
       release_time: 2026.12.13 22:00:00
       title: AI逆向：08.AI祈福系列⑤：Agent军团r0army过最新hunter
       url: https://mp.weixin.qq.com/s?__biz=Mzg3NTYyMDcwNw==&mid=2247486361&idx=3&sn=80497856823a9dacf7a7e83cfbcb720b
-    - author: 上海电特安隐私安全运营技术
-      release_time: 2026.12.13 22:00:00
-      title: FHV8：《05.Akamai风控逆向全流程实战：sensor_data 采集还原与_abck Cookie协议化获取》
-      url: https://mp.weixin.qq.com/s?__biz=Mzg3NTYyMDcwNw==&mid=2247486361&idx=4&sn=9538cce667a3ec29790a07d1d5e8eca9
-    - author: 轩辕的编程宇宙
-      release_time: 2026.12.13 10:38:23
-      title: “Kung Fu Santa”空降视频模型榜第一名，我好像猜出来是谁了···
-      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507299&idx=1&sn=ac2912ec83c3ed70be87f1f8f7d5ff87
-    - author: 二进制磨剑
-      release_time: 2026.12.11 18:45:06
-      title: MiniMax 内部前沿模型(MIM)逆向工程能力实测——重塑国模荣光！
-      url: https://mp.weixin.qq.com/s?__biz=MzI1Mjk2MTM1OQ==&mid=2247486191&idx=1&sn=9b6e40d2fc962a4a9b1c03d64b00f0e1
-    - author: 个人信息与数据保护实务评论
-      release_time: 2026.12.10 16:40:42
-      title: 同方威视诉欧盟被驳回：检查决定获欧盟法院支持，判决披露部分邮箱文件因属重要数据未获中国出境批准、协商后未移交
-      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521365&idx=1&sn=9408415a377464da1e0d28b094641fe4
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
