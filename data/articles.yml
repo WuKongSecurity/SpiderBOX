@@ -1,6 +1,10 @@
 - icon: fas fa-list
   list:
   - links:
+    - author: Breeze_122134
+      release_time: 2026.12.21 11:27:02
+      title: 瑞幸_q_sign值逆向
+      url: https://www.bilibili.com/video/BV1gpUZzWEmr
     - author: 只记得当时月色溶溶
       release_time: 2026.12.19 23:28:13
       title: 安卓内核层免CA证书免代理无痕抓包
@@ -117,13 +121,17 @@
       release_time: 2026.11.06 15:02:17
       title: Android逆向之SO文件加载与执行
       url: https://www.bilibili.com/video/BV1C14v6kEGk
-    - author: 一只勇敢的小佳
-      release_time: 2026.11.05 23:51:02
-      title: Android hook原理 手写hook 过crc检测
-      url: https://www.bilibili.com/video/BV1FA4h6dE2E
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: 软件安全与逆向分析
+      release_time: 2026.12.21 13:55:51
+      title: 做了个大香蕉-一款跨平台的AIToken用量实时监控工具
+      url: https://mp.weixin.qq.com/s?__biz=MzU3MTY5MzQxMA==&mid=2247485552&idx=1&sn=2af7e5112f28adc65e804a2ae415ee31
+    - author: ai辅助逆向手记
+      release_time: 2026.12.21 13:00:56
+      title: 02｜tk 对不上，不一定是哈希算错了
+      url: https://mp.weixin.qq.com/s?__biz=MzkxMzMxMjM0Ng==&mid=2247483937&idx=1&sn=6506f668f358bb7335ef83928dd53b72
     - author: 测试工程师成长之路
       release_time: 2026.12.21 08:30:00
       title: 给自研平台接 AI 渗透测试：从 ARTEX 抄回 3 个设计
@@ -224,10 +232,6 @@
       release_time: 2026.12.14 19:00:00
       title: 永别了，豆包！
       url: https://mp.weixin.qq.com/s?__biz=MzA4MzgzNTU5MA==&mid=2652042329&idx=1&sn=55eef586230644711afed885732ccbf3
-    - author: 轩辕的编程宇宙
-      release_time: 2026.12.14 14:08:16
-      title: 发现了一个薅羊毛的Bug：7折用上MiniMax-M4和GLM-5.4
-      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507326&idx=1&sn=60efa158e882acb2ad635508288d0d21
     - author: 上海电特安隐私安全运营技术
       release_time: 2026.12.13 22:00:00
       title: 深圳线下闭门《海外高级隐私安全环境模拟课》开始报名
@@ -240,10 +244,6 @@
       release_time: 2026.12.13 22:00:00
       title: “R0Browser太强了，我以前用其他的，登网站，过了几天都掉线了。r0用了，一周了，还稳稳的”
       url: https://mp.weixin.qq.com/s?__biz=Mzg3NTYyMDcwNw==&mid=2247486361&idx=2&sn=4ed473b18113a3787a6b915f3a77e5f3
-    - author: 上海电特安隐私安全运营技术
-      release_time: 2026.12.13 22:00:00
-      title: AI逆向：08.AI祈福系列⑤：Agent军团r0army过最新hunter
-      url: https://mp.weixin.qq.com/s?__biz=Mzg3NTYyMDcwNw==&mid=2247486361&idx=3&sn=80497856823a9dacf7a7e83cfbcb720b
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
@@ -370,6 +370,10 @@
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: wx_阿伦_109
+      release_time: 2026.12.21 14:48:36
+      title: 针对app风控keybox设备大佬们是怎么解决的 能不能解决这些
+      url: https://bbs.kanxue.com/thread-293964.htm
     - author: 太岁又沐风
       release_time: 2026.12.20 14:16:18
       title: '[原创]AOSP 云手机五套检测实现：身份一致性、渲染环境与 KeyBox 证书链'
@@ -487,10 +491,6 @@
       release_time: 2026.12.11 22:24:35
       title: '[原创]一次 unidbg 的 Dart 运行研究记录'
       url: https://bbs.kanxue.com/thread-293863.htm
-    - author: wx_。_879
-      release_time: 2026.12.11 21:40:15
-      title: '[原创]从 DXE 阶段到内核执行前一刻的钩子链设计、踩坑与调试记录'
-      url: https://bbs.kanxue.com/thread-293862.htm
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
