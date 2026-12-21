@@ -124,6 +124,22 @@
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: R逆向
+      release_time: 2026.12.21 23:25:25
+      title: AI 逆向分析实战：某购物 App 请求jdgs参数还原
+      url: https://mp.weixin.qq.com/s?__biz=Mzg4MjY3NjA3Mw==&mid=2247483927&idx=1&sn=1aaae3cf0e6161d2b583643ead0f0666
+    - author: 爬虫逆向小林哥
+      release_time: 2026.12.21 18:00:00
+      title: 出一加6/9安卓机，逆向测试用
+      url: https://mp.weixin.qq.com/s?__biz=MzU4MDY4ODU2MA==&mid=2247487449&idx=1&sn=2306d7af08446a42eead8af25651fa0f
+    - author: 轩辕的编程宇宙
+      release_time: 2026.12.21 16:19:34
+      title: Anthropic又恶心人了，开发者开始反击，推出全新的开源协议MITNC，开源但禁止A\使用！
+      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507347&idx=1&sn=d7f39b52994171cae7fe7dce66d2a15d
+    - author: 毫不犹豫使用AI逆向
+      release_time: 2026.12.21 16:11:52
+      title: ali 四宫格旋转还原识别算法
+      url: https://mp.weixin.qq.com/s?__biz=Mzg4NDU4MDY3Nw==&mid=2247484056&idx=1&sn=dd95ec840b234f09fb030169997440bc
     - author: 软件安全与逆向分析
       release_time: 2026.12.21 13:55:51
       title: 做了个大香蕉-一款跨平台的AIToken用量实时监控工具
@@ -138,8 +154,20 @@
       url: https://mp.weixin.qq.com/s?__biz=MzUyNzQ3MTUxMw==&mid=2247579589&idx=1&sn=34e4232abf321e3f4f1c2de780f8cb44
     - author: 上海电特安隐私安全运营技术
       release_time: 2026.12.20 23:19:04
+      title: 深圳线下闭门《海外高级隐私安全环境模拟课》开始报名
+      url: https://mp.weixin.qq.com/s?__biz=Mzg3NTYyMDcwNw==&mid=2247486364&idx=1&sn=5fea451851f40959b97f015be9d2ca7a
+    - author: 上海电特安隐私安全运营技术
+      release_time: 2026.12.20 23:19:04
       title: AI逆向：09.大结果时代：用AI拿到结果才是硬道理
       url: https://mp.weixin.qq.com/s?__biz=Mzg3NTYyMDcwNw==&mid=2247486364&idx=2&sn=df2fb78982d87a1fa856368137c2139e
+    - author: 上海电特安隐私安全运营技术
+      release_time: 2026.12.20 23:19:04
+      title: FHV8：《05.Akamai风控逆向全流程实战：sensor_data 采集还原与_abck Cookie协议化获取》
+      url: https://mp.weixin.qq.com/s?__biz=Mzg3NTYyMDcwNw==&mid=2247486364&idx=3&sn=9cf0d30b39cf2dfed0c77eeb01d1b22d
+    - author: 上海电特安隐私安全运营技术
+      release_time: 2026.12.20 23:19:04
+      title: “R0Browser太强了，我以前用其他的，登网站，过了几天都掉线了。r0用了，一周了，还稳稳的”
+      url: https://mp.weixin.qq.com/s?__biz=Mzg3NTYyMDcwNw==&mid=2247486364&idx=4&sn=72437ba1f02173949c402d21cf6fd001
     - author: 上海电特安隐私安全运营技术
       release_time: 2026.12.20 23:19:04
       title: 奋斗者计划，助你升职加薪|阿里云、米哈游、阿里巴巴直推
@@ -152,6 +180,10 @@
       release_time: 2026.12.20 12:53:00
       title: AOSP 云手机五套检测实现：身份一致性、渲染环境与 KeyBox 证书链
       url: https://mp.weixin.qq.com/s?__biz=Mzg4MjY3NjA3Mw==&mid=2247483922&idx=1&sn=18d7f5ce303c739ef50fa6b72c518c4c
+    - author: R逆向
+      release_time: 2026.12.19 21:47:24
+      title: 搭建了一个网络安全，逆向分析的社区
+      url: https://mp.weixin.qq.com/s?__biz=Mzg4MjY3NjA3Mw==&mid=2247483912&idx=1&sn=086fa4ff312665947a4cd3bc14245cab
     - author: 吴见午
       release_time: 2026.12.17 18:39:12
       title: Android 加固壳的时间博弈：从运行时自毁到内存生命周期分析
@@ -212,41 +244,13 @@
       release_time: 2026.12.15 15:10:08
       title: 从零实现ipad企微协议 图片与大文件发送：加密拆解、CDN 上传 验证
       url: https://mp.weixin.qq.com/s?__biz=Mzg4NDU4MDY3Nw==&mid=2247484038&idx=1&sn=2a2eb241ead22c9b7b52426c71dca44b
-    - author: 轩辕的编程宇宙
-      release_time: 2026.12.15 10:38:21
-      title: 视频生成模型极有可能点错了科技树
-      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507334&idx=1&sn=2e1b6d2d93a9ad248042d0188a1ed920
-    - author: Coder小Q
-      release_time: 2026.12.15 08:30:00
-      title: 【杂谈】没了公钥密码，两个素不相识的人还能在众目睽睽之下说悄悄话吗？
-      url: https://mp.weixin.qq.com/s?__biz=MzUwOTc3MTQyNg==&mid=2247498397&idx=1&sn=5594a89f1fa8406bf7adfec0896532ce
-    - author: 如意私塾
-      release_time: 2026.12.14 21:43:16
-      title: DeepSeek V4.1-Flash-1214 无敌自动化！吊打MiniMax和Kimi，满血七折。
-      url: https://mp.weixin.qq.com/s?__biz=MzkzMjY5MjY3NQ==&mid=2247485202&idx=1&sn=0ca9ee3e955b7db50dd3d370bf306363
-    - author: 软件安全与逆向分析
-      release_time: 2026.12.14 19:32:46
-      title: 安卓云手机2026-12镜像更新已发布，以下是更新日志
-      url: https://mp.weixin.qq.com/s?__biz=MzU3MTY5MzQxMA==&mid=2247485535&idx=1&sn=37f70555b99f8ffeaf58f99e29f89bc5
-    - author: 逆向有你
-      release_time: 2026.12.14 19:00:00
-      title: 永别了，豆包！
-      url: https://mp.weixin.qq.com/s?__biz=MzA4MzgzNTU5MA==&mid=2652042329&idx=1&sn=55eef586230644711afed885732ccbf3
-    - author: 上海电特安隐私安全运营技术
-      release_time: 2026.12.13 22:00:00
-      title: 深圳线下闭门《海外高级隐私安全环境模拟课》开始报名
-      url: https://mp.weixin.qq.com/s?__biz=Mzg3NTYyMDcwNw==&mid=2247486361&idx=1&sn=d431baa47456e90983e88a1824ecf41e
-    - author: 上海电特安隐私安全运营技术
-      release_time: 2026.12.13 22:00:00
-      title: FHV8：《05.Akamai风控逆向全流程实战：sensor_data 采集还原与_abck Cookie协议化获取》
-      url: https://mp.weixin.qq.com/s?__biz=Mzg3NTYyMDcwNw==&mid=2247486361&idx=4&sn=9538cce667a3ec29790a07d1d5e8eca9
-    - author: 上海电特安隐私安全运营技术
-      release_time: 2026.12.13 22:00:00
-      title: “R0Browser太强了，我以前用其他的，登网站，过了几天都掉线了。r0用了，一周了，还稳稳的”
-      url: https://mp.weixin.qq.com/s?__biz=Mzg3NTYyMDcwNw==&mid=2247486361&idx=2&sn=4ed473b18113a3787a6b915f3a77e5f3
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
+    - author: 闪电、犯贱
+      release_time: 2026.12.21 13:44:00
+      title: 荔枝FM 音频直链获取逻辑分析：免费接口 + 付费列表 protobuf 逆向
+      url: https://www.52pojie.cn/thread-2143688-1-1.html
     - author: hoshu
       release_time: 2026.12.20 17:37:00
       title: 某环逆向(终章,汇总)
@@ -363,13 +367,25 @@
       release_time: 2026.11.18 16:32:00
       title: 【逆向分析】拆解一个多品牌车辆钓鱼平台——dxjusjm.com 全链路剖析
       url: https://www.52pojie.cn/thread-2138457-1-1.html
-    - author: imgjx
-      release_time: 2026.11.17 12:08:00
-      title: 【技术向吐槽】加固个屁：BLA v9 逆向吐槽及逆向过程
-      url: https://www.52pojie.cn/thread-2138186-1-1.html
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: 一只鸭子
+      release_time: 2026.12.22 00:39:37
+      title: '[原创]【系列文章】阿里 sgmian 番外篇:阿里花指令与数据类型规范'
+      url: https://bbs.kanxue.com/thread-293976.htm
+    - author: 太岁又沐风
+      release_time: 2026.12.21 23:15:31
+      title: '[原创]AI 逆向分析实战：某购物 App 请求jdgs参数还原'
+      url: https://bbs.kanxue.com/thread-293975.htm
+    - author: 太岁又沐风
+      release_time: 2026.12.21 22:28:26
+      title: '[原创]AI 逆向实战：用 WDH 还原某航司网站 Shape 签名 ee30zvqlwf-*'
+      url: https://bbs.kanxue.com/thread-293972.htm
+    - author: ODcat
+      release_time: 2026.12.21 17:56:53
+      title: '[原创]XPosed的学习'
+      url: https://bbs.kanxue.com/thread-293968.htm
     - author: wx_阿伦_109
       release_time: 2026.12.21 14:48:36
       title: 针对app风控keybox设备大佬们是怎么解决的 能不能解决这些
@@ -475,22 +491,6 @@
       release_time: 2026.12.14 19:24:11
       title: '[WP]  sqli-labs  Less-1 通过简单的题目理解MySQL注入的基本知识和完整流程'
       url: https://bbs.kanxue.com/thread-293890.htm
-    - author: mb_vgbqomxc
-      release_time: 2026.12.13 16:49:44
-      title: '[原创][羊城杯 2020]easycon'
-      url: https://bbs.kanxue.com/thread-293877.htm
-    - author: babyfox
-      release_time: 2026.12.12 07:18:24
-      title: '[原创]筑牢数字时代的隐私防线'
-      url: https://bbs.kanxue.com/thread-293866.htm
-    - author: babyfox
-      release_time: 2026.12.12 05:41:16
-      title: '[原创]数字时代的隐私困境'
-      url: https://bbs.kanxue.com/thread-293865.htm
-    - author: r8e8cd8
-      release_time: 2026.12.11 22:24:35
-      title: '[原创]一次 unidbg 的 Dart 运行研究记录'
-      url: https://bbs.kanxue.com/thread-293863.htm
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
