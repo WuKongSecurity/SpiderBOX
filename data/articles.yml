@@ -247,6 +247,10 @@
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
+    - author: rsds0duck
+      release_time: 2026.12.22 00:38:00
+      title: '# 【系列文章】阿里 sgmian 逆向工程：在实践中寻找答案-设备注册小文'
+      url: https://www.52pojie.cn/thread-2143792-1-1.html
     - author: 闪电、犯贱
       release_time: 2026.12.21 13:44:00
       title: 荔枝FM 音频直链获取逻辑分析：免费接口 + 付费列表 protobuf 逆向
@@ -363,10 +367,6 @@
       release_time: 2026.11.19 16:27:00
       title: 移动支付客户端逆向
       url: https://www.52pojie.cn/thread-2138688-1-1.html
-    - author: ZX0228
-      release_time: 2026.11.18 16:32:00
-      title: 【逆向分析】拆解一个多品牌车辆钓鱼平台——dxjusjm.com 全链路剖析
-      url: https://www.52pojie.cn/thread-2138457-1-1.html
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
