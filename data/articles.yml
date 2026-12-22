@@ -1,6 +1,14 @@
 - icon: fas fa-list
   list:
   - links:
+    - author: 逆向狗都不学
+      release_time: 2026.12.22 17:37:42
+      title: APatch
+      url: https://www.bilibili.com/video/BV1GQUkzEEfC
+    - author: Breeze_122134
+      release_time: 2026.12.22 17:07:24
+      title: 某景者游戏逆向_仿真
+      url: https://www.bilibili.com/video/BV13gU6zzEEK
     - author: Breeze_122134
       release_time: 2026.12.21 11:27:02
       title: 瑞幸_q_sign值逆向
@@ -113,17 +121,25 @@
       release_time: 2026.11.08 12:13:12
       title: 【鱼神插件】-用"嘴"在浏览器里调试和生成微软邮箱注册代码
       url: https://www.bilibili.com/video/BV1qB4s6qEYb
-    - author: 冷月不是程序员
-      release_time: 2026.11.08 11:11:53
-      title: 【教程】如何在Codex上使用DeepSeek一个视频告诉你
-      url: https://www.bilibili.com/video/BV17E4x6gEaA
-    - author: 逆向狗都不学
-      release_time: 2026.11.06 15:02:17
-      title: Android逆向之SO文件加载与执行
-      url: https://www.bilibili.com/video/BV1C14v6kEGk
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: ai辅助逆向手记
+      release_time: 2026.12.22 19:05:11
+      title: 03｜手指在晃，reply.y 为什么没跟着动
+      url: https://mp.weixin.qq.com/s?__biz=MzkxMzMxMjM0Ng==&mid=2247483942&idx=1&sn=62aed37417f191e715ff1aaf92533b67
+    - author: 个人信息与数据保护实务评论
+      release_time: 2026.12.22 16:39:39
+      title: 人工智能法草案拟提请全国人大常委会审议
+      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521415&idx=1&sn=74717a964255a14edd8bb09d4d84b05f
+    - author: 个人信息与数据保护实务评论
+      release_time: 2026.12.22 16:39:39
+      title: 国家网络与信息安全信息通报中心通报87款违法违规收集使用个人信息的移动应用
+      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521415&idx=2&sn=aacd32bf7be66fc759d99782330c49e5
+    - author: 如意私塾
+      release_time: 2026.12.22 14:12:05
+      title: serpapi | Google 搜索 SG_SS 参数逐字节分析解开看谷歌风控逻辑
+      url: https://mp.weixin.qq.com/s?__biz=MzkzMjY5MjY3NQ==&mid=2247485209&idx=1&sn=93e909efd70eacbb62d5627829deb384
     - author: R逆向
       release_time: 2026.12.22 10:53:22
       title: AI逆向分析交流群
@@ -228,22 +244,6 @@
       release_time: 2026.12.17 08:30:00
       title: 【杂谈】面对量子计算机的威胁，除了 PQC 还能有什么方案?
       url: https://mp.weixin.qq.com/s?__biz=MzUwOTc3MTQyNg==&mid=2247498404&idx=1&sn=85130041bd261bfa0ddd89290131b052
-    - author: 搞窜窜学逆向
-      release_time: 2026.12.16 21:26:05
-      title: 谷歌搜索sgss参数|逆向全链路
-      url: https://mp.weixin.qq.com/s?__biz=MzcwNjI5NTQzNw==&mid=2247484315&idx=1&sn=2306163fbabffabc8f06a1d024d5a1b8
-    - author: 测试工程师成长之路
-      release_time: 2026.12.16 20:00:00
-      title: 别只盯着单卡跑分：国产算力的下半场，拼的是系统能力
-      url: https://mp.weixin.qq.com/s?__biz=MzUyNzQ3MTUxMw==&mid=2247579576&idx=1&sn=0ac9602cfc8010d344f601975095a083
-    - author: 个人信息与数据保护实务评论
-      release_time: 2026.12.16 15:54:27
-      title: 香港证监会针对资料外泄事件急剧上升发布通函，要求持牌机构加强管控
-      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521401&idx=1&sn=4415c6e7b8a16439e90ef52612af8f4d
-    - author: 个人信息与数据保护实务评论
-      release_time: 2026.12.15 16:46:50
-      title: 网安标委发布个人信息识别指南
-      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521391&idx=1&sn=7b1e48d87cd5bd6f3691991e4a341c52
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
@@ -370,6 +370,10 @@
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: 一只笨猫
+      release_time: 2026.12.22 14:25:55
+      title: '[分享]GCASH'
+      url: https://bbs.kanxue.com/thread-293979.htm
     - author: 一只鸭子
       release_time: 2026.12.22 00:39:37
       title: '[原创]【系列文章】阿里 sgmian 番外篇:阿里花指令与数据类型规范'
@@ -487,10 +491,6 @@
       release_time: 2026.12.14 19:54:16
       title: '[原创]IsolView（上）：从零实现 Android 6.1 内核 VFS 文件系统视图与写层隔离'
       url: https://bbs.kanxue.com/thread-293891.htm
-    - author: yunjiao20
-      release_time: 2026.12.14 19:24:11
-      title: '[WP]  sqli-labs  Less-1 通过简单的题目理解MySQL注入的基本知识和完整流程'
-      url: https://bbs.kanxue.com/thread-293890.htm
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
