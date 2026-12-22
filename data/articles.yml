@@ -125,6 +125,18 @@
     term: 哔哩哔哩
   - links:
     - author: R逆向
+      release_time: 2026.12.22 10:53:22
+      title: AI逆向分析交流群
+      url: https://mp.weixin.qq.com/s?__biz=Mzg4MjY3NjA3Mw==&mid=2247483936&idx=1&sn=9db66d9ebefde6db485ed8f8e25dadb3
+    - author: 软件安全与逆向分析
+      release_time: 2026.12.22 10:09:28
+      title: 做了个小苹果-红果通跨平台AI爽剧播放软件
+      url: https://mp.weixin.qq.com/s?__biz=MzU3MTY5MzQxMA==&mid=2247485561&idx=1&sn=cd4824e24f73f73cf8f795455333360b
+    - author: 轩辕的编程宇宙
+      release_time: 2026.12.22 09:06:33
+      title: 《复联5》上映了，我用 LibTV 代码给AI大模型做了漫威片头！
+      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507378&idx=1&sn=e3b13429f68b9e816314cc12e43422bb
+    - author: R逆向
       release_time: 2026.12.21 23:25:25
       title: AI 逆向分析实战：某购物 App 请求jdgs参数还原
       url: https://mp.weixin.qq.com/s?__biz=Mzg4MjY3NjA3Mw==&mid=2247483927&idx=1&sn=1aaae3cf0e6161d2b583643ead0f0666
@@ -232,18 +244,6 @@
       release_time: 2026.12.15 16:46:50
       title: 网安标委发布个人信息识别指南
       url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521391&idx=1&sn=7b1e48d87cd5bd6f3691991e4a341c52
-    - author: 个人信息与数据保护实务评论
-      release_time: 2026.12.15 16:46:50
-      title: 网络安全、数据安全双违规 某国有银行及相关责任人被重罚
-      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521391&idx=2&sn=8b6edc1036b0ffdf6901bf6d44f2446d
-    - author: 极验
-      release_time: 2026.12.15 16:00:00
-      title: 极验获评湖北省专精特新中小企业：让黑产对抗跟上AI时代
-      url: https://mp.weixin.qq.com/s?__biz=MzI2MDE5MTQxNg==&mid=2649724957&idx=1&sn=b43a46204fb81b632bc5648d942dbc4e
-    - author: 毫不犹豫使用AI逆向
-      release_time: 2026.12.15 15:10:08
-      title: 从零实现ipad企微协议 图片与大文件发送：加密拆解、CDN 上传 验证
-      url: https://mp.weixin.qq.com/s?__biz=Mzg4NDU4MDY3Nw==&mid=2247484038&idx=1&sn=2a2eb241ead22c9b7b52426c71dca44b
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
