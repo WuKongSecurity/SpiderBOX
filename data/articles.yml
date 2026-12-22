@@ -124,6 +124,14 @@
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: 二进制磨剑
+      release_time: 2026.12.22 21:52:25
+      title: MIM（MiniMax internal model） 在最新 IDA Pro 中发现多个任意代码执行漏洞
+      url: https://mp.weixin.qq.com/s?__biz=MzI1Mjk2MTM1OQ==&mid=2247486210&idx=1&sn=ee9c8c013da753180d29c87a867bd67a
+    - author: Coder小Q
+      release_time: 2026.12.22 20:00:00
+      title: 【杂谈】Claude 继限制密码分析之后，限制数学能力的研究
+      url: https://mp.weixin.qq.com/s?__biz=MzUwOTc3MTQyNg==&mid=2247498424&idx=1&sn=e758b868e6825e72d75b21741b0b31af
     - author: ai辅助逆向手记
       release_time: 2026.12.22 19:05:11
       title: 03｜手指在晃，reply.y 为什么没跟着动
@@ -212,6 +220,14 @@
       release_time: 2026.12.19 21:47:24
       title: 搭建了一个网络安全，逆向分析的社区
       url: https://mp.weixin.qq.com/s?__biz=Mzg4MjY3NjA3Mw==&mid=2247483912&idx=1&sn=086fa4ff312665947a4cd3bc14245cab
+    - author: 二进制磨剑
+      release_time: 2026.12.19 17:15:32
+      title: Lean 证明被混淆了：1458 万行 Lean 代码，机器能验、人读不懂
+      url: https://mp.weixin.qq.com/s?__biz=MzI1Mjk2MTM1OQ==&mid=2247486200&idx=1&sn=6a2741decd997137b2540b2898e7f510
+    - author: Coder小Q
+      release_time: 2026.12.19 08:31:37
+      title: 【杂谈】ECC实现了新的突破？
+      url: https://mp.weixin.qq.com/s?__biz=MzUwOTc3MTQyNg==&mid=2247498411&idx=1&sn=310260a973445c2c5fdac69848ab05cd
     - author: 吴见午
       release_time: 2026.12.17 18:39:12
       title: Android 加固壳的时间博弈：从运行时自毁到内存生命周期分析
@@ -228,25 +244,13 @@
       release_time: 2026.12.17 16:01:56
       title: 最高检发布未成年人保护公益诉讼典型案例，涉及幼儿园网络直播中的个人信息保护问题
       url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521409&idx=1&sn=182407e5fd2030ae249674cd0320df42
-    - author: 个人信息与数据保护实务评论
-      release_time: 2026.12.17 16:01:56
-      title: 美国FTC就Gemini儿童隐私问题与谷歌达成10亿美元拟议和解
-      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521409&idx=2&sn=af57946af5e69fb96d60d2564c70f4a6
-    - author: 极验
-      release_time: 2026.12.17 16:00:00
-      title: 简历保护，不能止于脱敏——一次招聘账号矩阵的链路拆解
-      url: https://mp.weixin.qq.com/s?__biz=MzI2MDE5MTQxNg==&mid=2649724966&idx=1&sn=6ff0a5b6859a13dce908c9a178092869
-    - author: 毫不犹豫使用AI逆向
-      release_time: 2026.12.17 14:57:48
-      title: 抖音滑块captchaBody 纯协议分析
-      url: https://mp.weixin.qq.com/s?__biz=Mzg4NDU4MDY3Nw==&mid=2247484047&idx=1&sn=4b934ff135f75eab14c065a52026b7b7
-    - author: Coder小Q
-      release_time: 2026.12.17 08:30:00
-      title: 【杂谈】面对量子计算机的威胁，除了 PQC 还能有什么方案?
-      url: https://mp.weixin.qq.com/s?__biz=MzUwOTc3MTQyNg==&mid=2247498404&idx=1&sn=85130041bd261bfa0ddd89290131b052
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
+    - author: longhong
+      release_time: 2026.12.23 01:07:00
+      title: 某数字加固静态在线脱壳
+      url: https://www.52pojie.cn/thread-2144003-1-1.html
     - author: rsds0duck
       release_time: 2026.12.22 00:38:00
       title: '# 【系列文章】阿里 sgmian 逆向工程：在实践中寻找答案-设备注册小文'
@@ -363,10 +367,6 @@
       release_time: 2026.11.20 10:33:00
       title: 荔枝微课视频下载 - 逆向分析报告
       url: https://www.52pojie.cn/thread-2138800-1-1.html
-    - author: hoshu
-      release_time: 2026.11.19 16:27:00
-      title: 移动支付客户端逆向
-      url: https://www.52pojie.cn/thread-2138688-1-1.html
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
