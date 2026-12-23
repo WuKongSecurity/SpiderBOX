@@ -746,57 +746,84 @@ footer.main-footer .footer-text a:hover {
     background-color: transparent !important;
 }
 
-/* 广告位（新） */
+/* 横幅广告 */
 .gg-container {
-    display: grid;
-    gap: 10px; /* 更现代的标准间距 */
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    /*padding: 12px;*/
-    /*max-width: 1600px; !* 限制最大宽度避免在大屏幕上过宽 *! */
-    margin: 0 0 15px auto; /* 居中容器 */
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+/* 键盘导航或开启“减少动态效果”时，单组广告可手动横向滚动。 */
+.gg-track {
+    display: flex;
+    overflow-x: auto;
+    scroll-padding-inline: 45%;
+}
+
+.gg-link[aria-hidden] {
+    display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    /* 遮罩固定在可视区域两端，让广告从右侧淡入、左侧淡出。 */
+    .gg-container:not(:has(:focus-visible)) {
+        --gg-fade-width: clamp(20px, 6%, 80px);
+        --gg-mask: linear-gradient(to right,
+            transparent,
+            #000 var(--gg-fade-width),
+            #000 calc(100% - var(--gg-fade-width)),
+            transparent);
+        -webkit-mask-image: var(--gg-mask);
+        mask-image: var(--gg-mask);
+    }
+
+    .gg-track:not(:has(:focus-visible)) {
+        width: max-content;
+        min-width: 200%; /* 每组至少铺满容器，广告较少时也能无缝衔接 */
+        overflow: visible;
+        animation: gg-scroll calc(var(--gg-count) * 8s) linear infinite;
+        pointer-events: none; /* 图片之间的空隙不触发暂停 */
+    }
+
+    .gg-track:not(:has(:focus-visible)) .gg-link[aria-hidden] {
+        display: block;
+    }
+}
+
+@keyframes gg-scroll {
+    to { transform: translateX(-50%); }
+}
+
+@media (hover: hover) {
+    .gg-track:hover {
+        animation-play-state: paused;
+    }
 }
 
 .gg-link {
-    position: relative;
-    display: block;
+    flex: 1 0 auto;
+    width: clamp(320px, 27vw, 500px);
+    margin-right: 10px; /* 组尾也留出相同间距，确保两组等宽 */
     overflow: hidden;
-    border-radius: 8px; /* 添加圆角 */
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); /* 添加柔和阴影 */
-    transition: transform 0.2s ease; /* 悬停动画 */
-}
-
-.gg-link:hover {
-    transform: translateY(-3px); /* 悬停微动效，幅度调小避免与下方 tooltip 间隔过大 */
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    border-radius: 8px;
+    pointer-events: auto;
 }
 
 .gg-image {
+    display: block;
     width: 100%;
     height: auto;
     object-fit: cover;
-    aspect-ratio: 8 / 1; /* 保持宽高比（1200:150 = 8:1） */
+    aspect-ratio: 8 / 1;
 }
 
-/* 移动端优化 */
-@media (max-width: 768px) {
-    .gg-container {
-        grid-template-columns: 1fr;
-        gap: 12px;
-        padding: 8px;
-    }
-
-    /*.gg-image {*/
-    /*    aspect-ratio: 4 / 1; !* 移动端采用更高比例 *!*/
-    /*}*/
+.gg-link:focus-visible {
+    outline: 2px solid #0084ff !important;
+    outline-offset: -2px;
 }
 
-/* 小屏手机优化 */
 @media (max-width: 480px) {
-    .gg-container {
-        gap: 8px;
-    }
-
     .gg-link {
+        width: calc(100vw - 40px);
         border-radius: 4px;
     }
 }

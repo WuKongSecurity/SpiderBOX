@@ -61,17 +61,25 @@
     {{ end }}
 
     {{ range .Site.Data.advertisement }}
-        <div class="gg-container">
-            {{ range .links }}
-                {{ if .ads }}
-                    <a href="{{ .url }}" class="gg-link" target="_blank" rel="noopener" onclick="LA.track('{{ .track }}');"{{ with .description }} data-toggle="tooltip" data-placement="bottom" title="{{ . }}"{{ end }}>
-                        <img src="{{ with $.Site.Params.cdnURL }}{{ . }}{{ end }}{{ .image }}" class="gg-image" alt="{{ .description }}" loading="lazy">
-                    </a>
-                {{ end }}
-            {{ end }}
-        </div>
+        {{ with $ads := where (.links | default slice) "ads" true }}
+            <div class="gg-container">
+                <div class="gg-track" style="--gg-count: {{ len $ads }}">
+                    {{/* 第二组衔接第一组的末尾，不重复参与键盘导航和读屏。 */}}
+                    {{ range $copy := seq 2 }}
+                        {{ range $ads }}
+                            <a href="{{ .url }}" class="gg-link" target="_blank" rel="noopener"
+                               {{ if eq $copy 2 }}aria-hidden="true" tabindex="-1"{{ end }}
+                               {{ with .track }}onclick="LA.track('{{ . }}');"{{ end }}
+                               {{ with .description }}data-toggle="tooltip" data-placement="bottom" title="{{ . }}"{{ end }}>
+                                <img src="{{ with $.Site.Params.cdnURL }}{{ . }}{{ end }}{{ .image }}" class="gg-image" alt="{{ .description | default .title }}" loading="lazy">
+                            </a>
+                        {{ end }}
+                    {{ end }}
+                </div>
+            </div>
+            <br />
+        {{ end }}
     {{ end }}
-    <br />
 
     <!--主站推荐-->
     {{ range .Site.Data.recommend }}

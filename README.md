@@ -52,13 +52,16 @@ SpiderBox（虫盒）是一个爬虫逆向资源导航站，涉及数据采集�
     <a href="https://www.qg.net/product/proxyip.html?website=spiderbox" target="_blank">
         <img src="/themes/webstack/static/ads/qgy_1200x150_3.gif" alt="青果云"  width="80%">
     </a>
+    <a href="https://www.ja.cn/?website=spiderbox&type=p" target="_blank">
+        <img src="/themes/webstack/static/ads/ja_960x120.gif" alt="极安代理"  width="80%">
+    </a>
     <a href="https://get.brightdata.com/proxyb" target="_blank">
         <img src="/themes/webstack/static/ads/brightdata_1200x150.png" alt="BrightData"  width="80%">
     </a>
     <a href="https://www.rapidproxy.io/?ref=spiderbox" target="_blank">
         <img src="/themes/webstack/static/ads/rapidproxy_1200x150.gif" alt="RapidProxy"  width="80%">
     </a>
-    <a href="https://1024proxy.com/?kwd=hyj-sbanner" target="_blank">
-        <img src="/themes/webstack/static/ads/1024proxy_600x75.gif" alt="1024proxy"  width="80%">
+    <a href="https://xfastapi.ai/register?aff=WFBDBY4ZVLUQ" target="_blank">
+        <img src="/themes/webstack/static/ads/xfastapi_960x120.png" alt="XFastApi AI 大模型中转服务"  width="80%">
     </a>
 </div>

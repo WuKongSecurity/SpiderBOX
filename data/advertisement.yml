@@ -1,30 +1,36 @@
 - taxonomy: 广告赞助
   icon: far fa-star
   links:
+    - title: 青果云
+      ads: true  # false 可暂停展示该条
+      url: https://www.qg.net/product/proxyip.html/?website=spiderbox&type=c&pp=%E6%94%B6%E5%BD%95
+      image: images/ads/qgy_1200x150_4.gif
+      description: 11 年老牌，国内领先的企业级代理 IP 服务商，千万级 IP 资源覆盖 500+ 城市，双线国内外住宅代理，满足企业公开数据采集需求。支持免费试用
+      track: gg_qgy
     - title: 极安代理
       ads: true
       url: https://www.ja.cn/?website=spiderbox&type=p
       image: images/ads/ja_960x120.gif
       description: 免费试用 8 小时，企业级代理 IP 云服务提供商，产品覆盖国内与海外两大网络。全球 500+ 城市，2000万+ IP 资源，面向数据采集、舆情分析、AI 与电商团队，让数据采集更稳更快
       track: gg_ja
-#    - title: 青果云
-#      ads: true
-#      url: https://www.qg.net/product/proxyip.html/?website=spiderbox&type=c&pp=%E6%94%B6%E5%BD%95
-#      image: images/ads/qgy_1200x150_4.gif
-#      description: 11 年老牌，国内领先的企业级代理 IP 服务商，千万级 IP 资源覆盖 500+ 城市，双线国内外住宅代理，满足企业公开数据采集需求。支持免费试用
-#      track: gg_qgy
-#    - title: ThorData
-#      ads: true
-#      url: https://www.thordata.com/?ls=dhz&lk=02-spid
-#      image: images/ads/thordata_1200x150.gif
-#      description: ThorData 1亿+纯净 IP 池，出海防关联必备。结账输入折扣码 thor020，首充即享 10% 赠送 + 额外 9 折优惠
-#      track: gg_thordata
     - title: Bright Data
       ads: true
       url: https://get.brightdata.com/proxyb
       image: images/ads/brightdata_1200x150.png
       description: Bright Data 亮数据，使用全球最大的 IP 网络，利用内置的抓取和解锁功能获得访问权，并简化数据提取
       track: gg_brightdata
+    - title: RapidProxy
+      ads: true
+      url: https://www.rapidproxy.io/?ref=spiderbox
+      image: images/ads/rapidproxy_1200x150_2.gif
+      description: 免费代理测试，通过 RapidProxy 访问超 9000 万优质 IP，支持 220+ 地理位置精准定位，实现高效数据采集，轻松规避验证码与 IP 封禁，流量永不过期
+      track: gg_rapidproxy
+    - title: XFastApi
+      ads: true
+      url: https://xfastapi.ai/register?aff=WFBDBY4ZVLUQ
+      image: images/ads/xfastapi_960x120.png
+      description: xfastapi AI 大模型中转服务，服务稳定，信誉第一，绝不掺水，支持 Codex、Claude，最低倍率 0.2x，比官方节省 97%
+      track: gg_xfastapi
 #    - title: 协采云
 #      ads: true
 #      url: https://mp.weixin.qq.com/s/EFQ3rp1EuVWNQPrFCzrdoA
@@ -42,18 +48,18 @@
 #      image: images/ads/netnut_1200x150.gif
 #      description: 覆盖全球 195 个国家，8500 万优质 IP，全方位满足网页数据抓取。NetNut 提供四种代理 IP 服务：动态住宅，静态 ISP，移动代理，数据中心代理
 #      track: gg_netnut
-    - title: RapidProxy
-      ads: true
-      url: https://www.rapidproxy.io/?ref=spiderbox
-      image: images/ads/rapidproxy_1200x150_2.gif
-      description: 免费代理测试，通过 RapidProxy 访问超 9000 万优质 IP，支持 220+ 地理位置精准定位，实现高效数据采集，轻松规避验证码与 IP 封禁，流量永不过期
-      track: gg_rapidproxy
-    - title: 比特浏览器
-      ads: true
-      url: https://www.bitbrowser.cn/?code=Nxxnh5
-      image: images/ads/bitbrowser_600x75.gif
-      description: BitBrowser — 专业级防检测浏览器 集成云手机和云电脑。轻松管理 1,000 多个账户。利用 RPA 实现任务自动化，通过 LCP 构建自定义工作流，并借助 MCP 连接 AI 代理，实现更智能的账户管理。 BitBrowser 已获得 300 多万用户的信赖，支持跨网页、移动端和桌面端的多账户管理，涵盖加密货币、广告、电子商务、SEO 及隐私保护等领域。立即试用 BitBrowser —— 永久免费提供 10 个浏览器配置文件
-      track: gg_bitbrowser
+#    - title: ThorData
+#      ads: true
+#      url: https://www.thordata.com/?ls=dhz&lk=02-spid
+#      image: images/ads/thordata_1200x150.gif
+#      description: ThorData 1亿+纯净 IP 池，出海防关联必备。结账输入折扣码 thor020，首充即享 10% 赠送 + 额外 9 折优惠
+#      track: gg_thordata
+#    - title: 比特浏览器
+#      ads: true
+#      url: https://www.bitbrowser.cn/?code=Nxxnh5
+#      image: images/ads/bitbrowser_600x75.gif
+#      description: BitBrowser — 专业级防检测浏览器 集成云手机和云电脑。轻松管理 1,000 多个账户。利用 RPA 实现任务自动化，通过 LCP 构建自定义工作流，并借助 MCP 连接 AI 代理，实现更智能的账户管理。 BitBrowser 已获得 300 多万用户的信赖，支持跨网页、移动端和桌面端的多账户管理，涵盖加密货币、广告、电子商务、SEO 及隐私保护等领域。立即试用 BitBrowser —— 永久免费提供 10 个浏览器配置文件
+#      track: gg_bitbrowser
 #    - title: 1024Proxy
 #      ads: true
 #      url: https://1024proxy.com/?kwd=hyj-sbanner

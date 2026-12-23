@@ -24,10 +24,10 @@
 #      no_referral: true
 #      url: https://www.ipipgo.com?inviteLink=rd7HwjlR
 #      description: 【需实名】IPIPGO 全球住宅 IP，企业级海外代理IP服务商，汇集全球 245 个国家/地区的 9000 万家庭住宅 IP，涵盖静态、动态、原生跨境专线等方案，提供全面的免费测试，确保满足您的业务需求
-    - title: xfastapi
-      url: https://xfastapi.ai/register?aff=WFBDBY4ZVLUQ
-      logo: xfastapi.png
-      description: xfastapi AI 大模型中转服务，服务稳定，信誉第一，绝不掺水，支持 Codex、Claude，最低倍率 0.2x，比官方节省 97%
+#    - title: xfastapi
+#      url: https://xfastapi.ai/register?aff=WFBDBY4ZVLUQ
+#      logo: xfastapi.png
+#      description: xfastapi AI 大模型中转服务，服务稳定，信誉第一，绝不掺水，支持 Codex、Claude，最低倍率 0.2x，比官方节省 97%
     - title: ChatGPT
       logo: chatgpt.jpg
       url: https://chatgpt.com/
@@ -115,4 +115,3 @@
 #      logo: chromedriver.jpg
 #      url: https://googlechromelabs.github.io/chrome-for-testing/
 #      description: 获取 Chrome 所有版本（113 以后的）的安装包，以及 Chrome Driver 驱动
-
