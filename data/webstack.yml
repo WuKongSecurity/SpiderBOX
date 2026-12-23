@@ -835,7 +835,7 @@
         - title: JS 盾
           logo: jsvmpnet.png
           url: https://jsvmp.net/
-          description: JS 盾制霸 JS 代码加固领域，能有效保护 JS 代码不被反混淆，JS 盾诞生于我们的 WEB 安全研究，他是市场上唯一的 JS 动态混淆加壳器，在发布之前，经过长达一年的测试，迭代 10 个版本，经历了 10 余位在 JS 逆向技术前 10% 的逆向考验，有的甚至连入口都找不到
+          description: JS 盾是国内首个动态混淆+VMP双重防护引擎，能运用在 web，h5，小程序，webview 等场景，专注于解决防抢购、防薅羊毛、防爬虫等问题，具有加载快，用户友好，防自动化，防机器学习等优势，可以运用在电商、游戏、票务、航司、web3 等行业
         - title: OB 在线混淆
           logo: obfuscator.png
           url: https://www.obfuscator.io/
@@ -990,7 +990,7 @@
         - title: BrowserScan
           logo: browserscan.png
           url: https://www.browserscan.net/
-          description: 最佳 BrowserScan 指纹检测工具
+          description: 指纹检测工具，检测浏览器指纹、IP 地址、IP 泄露、DNS 泄露、webrtc、canvas 指纹等
         - title: Browser Leaks
           logo: browserleaks.png
           url: https://browserleaks.com/
@@ -1310,7 +1310,7 @@
           logo: bitbrowser.png
           url: https://www.bitbrowser.cn/?code=Nxxnh5
           # url: https://www.bitbrowser.cn/?code=5df4f4ec
-          description: BitBrowser — 专业级防检测浏览器 集成云手机和云电脑。轻松管理 1,000 多个账户。利用 RPA 实现任务自动化，通过 LCP 构建自定义工作流，并借助 MCP 连接 AI 代理，实现更智能的账户管理。 BitBrowser 已获得 300 多万用户的信赖，支持跨网页、移动端和桌面端的多账户管理，涵盖加密货币、广告、电子商务、SEO 及隐私保护等领域。立即试用 BitBrowser —— 永久免费提供 10 个浏览器配置文件
+          description: BitBrowser — 专业级防检测浏览器 集成云手机和云电脑。轻松管理 1,000 多个账户。利用 RPA 实现任务自动化，通过 LCP 构建自定义工作流，并借助 MCP 连接 AI 代理，实现更智能的账户管理。 BitBrowser 已获得 300 多万用户的信赖，支持跨网页、移动端和桌面端的多账户管理，涵盖加密货币、广告、电子商务、SEO 及隐私保护等领域
         - title: 青果浏览器
           logo: qg.jpg
           url: https://www.qg.net/product/fb-intro.html?website=spiderbox&type=c&pp=%E6%94%B6%E5%BD%95
@@ -1332,7 +1332,7 @@
           logo: gemlogin.png
           no_referral: true
           url: https://app.gemlogin.vn/register?ref=31786
-          description: GemLogin，一个无需代码的平台，可自动执行浏览器和手机反检测，账户管理 & 浏览器自动化，全球领先的拖放式 Antidetect 浏览器自动化平台
+          description: GemLogin 是一款无代码自动浏览器，支持多个帐户、IP 更改和指纹检测。可在浏览器和手机上灵活工作。营销和自动化的最佳解决方案
         # 10% ==========================================
         - title: NstBrowser
           logo: nstbrowser.png
@@ -1369,6 +1369,11 @@
           no_referral: true
           url: https://www.mbbrowser.com/aff/?code=OYX2B8QR
           description: 为多账号防关联而生的指纹浏览器，得益于军用级别的防护技术，保护你免受任何识别的尝试。独特的用户画像预制，刚好帮到您
+        # 加环境额度 =====================================
+        - title: ovobrowser
+          logo: ovobrowser.png
+          url: https://ovobrowser.com/
+          description: 永久免费的指纹浏览器（防关联浏览器），为每个账号创建独立浏览器环境，提供指纹模拟、代理 IP、窗口同步、团队协作与自动化 API，适用于跨境电商、社媒营销和广告投放多账号管理，邀请码：48C63D78B1
         # 不支持推广 =====================================
         - title: VMLogin
           logo: vmlogin.png
@@ -2419,7 +2424,7 @@
         - title: WeFlow
           logo: github.png
           url: https://github.com/hicccc77/WeFlow
-          description: WeFlow 是一个完全本地的微信实时聊天记录查看、分析与导出工具。它可以实时获取你的微信聊天记录并将其导出，还可以根据你的聊天记录为你生成独一无二的分析报告
+          description: WeFlow 是一个完全本地的微信实时聊天记录查看、分析与导出工具。它可以实时获取你的微信聊天记录并将其导出，还可以根据你的聊天记录为你生成专属的分析报告
         - title: CipherTalk
           logo: github.png
           url: https://github.com/ILoveBingLu/CipherTalk
@@ -3442,11 +3447,6 @@
           no_referral: true
           url: https://www.kookeey.com/?aff=85299914
           description: 主营静态 ISP 代理、动态住宅代理、静态数据中心代理 3 大产品
-        - title: NodeMaven
-          logo: nodemaven.png
-          no_referral: true
-          url: https://nodemaven.com/?a_aid=spiderbox
-          description: 首个提供性能保障的代理服务，质量最高、IP 最难被检测到的代理，专为帮助您的业务取得成功而设计
         - title: NovProxy
           logo: novproxy.png
           no_referral: true
@@ -3753,6 +3753,14 @@
           url: https://www.kindproxy.com/auth/register?ref=4xe6q6R5in89
           description: 全球优质住宅 IP 代理提供商，提供高纯净度动态 IP（5GB 套餐仅需 $0.85/GB），独享原生的静态 IP（低至$3.4/IP/30天）
 
+        # 首次返 50% 流量 =======================
+        - title: NodeMaven
+          logo: nodemaven.png
+          no_referral: true
+          # url: https://nodemaven.com/?a_aid=spiderbox
+          url: https://nodemaven.com/?ref_id=de3713a6
+          description: 首个提供性能保障的代理服务，质量最高、IP 最难被检测到的代理，专为帮助您的业务取得成功而设计
+
         # 不支持推广 ============================
         - title: StormProxies
           logo: stormproxiescn.png
@@ -3791,6 +3799,10 @@
           no_referral: true
           url: https://www.lzproxy.com/?visitorCode=vkuks6
           description: LzProxy 提供 1GBps 高带宽静态住宅 IP，极具性价比的动态住宅代理，起价为 3 元/GB 起售，拥有 9000 万的住宅代理池，ISP 静态住宅 10 元/条 起，IDC 数据中心代理 8 元/条 起，业务覆盖数据采集、广告投放、社媒运营、跨境电商等场景
+        - title: FlewIP
+          logo: flewip.jpg
+          url: https://flewip.com/
+          description: 使用 FlewIP 静态 ISP、动态住宅和无限流量代理连接业务工具。比较套餐、了解地区选择，并按配置指南完成第一次代理请求
 
 #        - title: IPIDEA
 #          logo: ipidea.jpg
@@ -3899,7 +3911,7 @@
         - title: IPCheck.ing
           logo: ipcheck.jpg
           url: https://ipcheck.ing/
-          description: 可能是最好用的IP工具箱。轻松检查你的 IP，IP 地理位置，检查DNS泄漏，检查 WebRTC 连接，速度测试，ping 测试，MTR测试，检查网站可用性，查询 Whois 信息等等
+          description: 一个免费的多合一 IP 工具箱，可以帮助你查看自己的 IP 信息，检测网站的可用性，查看 DNS 出口信息，进行网速测试，全球延迟测试，MTR 测试等
         - title: cip.cc
           logo: cip.png
           url: https://www.cip.cc/
@@ -3940,6 +3952,11 @@
           no_referral: true
           url: https://www.dataify.com?utm_source=spiderbox&utm_term=zyx
           description: Dataify 提供网络服务资源和海量数据集，支持自动化网页数据采集与结构化输出，赋能 AI 训练、社交媒体及电商等应用场景
+        - title: EveryInfra 万有引擎
+          logo: everyinfra.jpg
+          no_referral: true
+          url: https://everyinfra.com/
+          description: AI 时代的基础设施平台，145 个平台、1274 项数据能力，以及全网搜索和充值用户免费的 AI 接口。一把 API Key、一个钱包通吃 145 个平台、1274 项能力；API、MCP、SDK 三种接入。Claude、ChatGPT、Cursor 用 MCP 接一次就能用
         - title: BrightData Datasets
           logo: brightdata.png
           no_referral: true
