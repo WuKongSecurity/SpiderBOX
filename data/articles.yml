@@ -124,6 +124,18 @@
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: 小白技术社
+      release_time: 2026.12.23 11:06:05
+      title: 我用AI小改智伴1x机器人
+      url: https://mp.weixin.qq.com/s?__biz=MzI4NTE1NDMwMA==&mid=2247485412&idx=1&sn=b308f054fb8e6bf18560cec011c1a7dd
+    - author: 软件安全与逆向分析
+      release_time: 2026.12.23 10:54:29
+      title: 做了个蓝莓-视窗通把苹果的窗口缩放体验完美带到Windows与安卓
+      url: https://mp.weixin.qq.com/s?__biz=MzU3MTY5MzQxMA==&mid=2247485584&idx=1&sn=481226fd83638c9fd07904f28b21703a
+    - author: Coder小Q
+      release_time: 2026.12.23 08:30:00
+      title: 【杂谈】Claude 禁止密码(数学)研究之后，放出一系列密码研究内容
+      url: https://mp.weixin.qq.com/s?__biz=MzUwOTc3MTQyNg==&mid=2247498432&idx=1&sn=2ac1e26e20c8767e1ebc8b9c25d62c2c
     - author: 二进制磨剑
       release_time: 2026.12.22 21:52:25
       title: MIM（MiniMax internal model） 在最新 IDA Pro 中发现多个任意代码执行漏洞
@@ -232,18 +244,6 @@
       release_time: 2026.12.17 18:39:12
       title: Android 加固壳的时间博弈：从运行时自毁到内存生命周期分析
       url: https://mp.weixin.qq.com/s?__biz=MzI5NDkwNTAyOQ==&mid=2247484931&idx=1&sn=94bcb94ca40422688e173b4f3bd02bfd
-    - author: 哆啦安全
-      release_time: 2026.12.17 17:29:11
-      title: Plus & Pro AI充值服务 | Python逆向分析工具V3.1
-      url: https://mp.weixin.qq.com/s?__biz=Mzg2NzUzNzk1Mw==&mid=2247501632&idx=1&sn=a22cf732747efe6db04151d782480389
-    - author: 哆啦安全
-      release_time: 2026.12.17 17:29:11
-      title: 企业必读｜APP与小程序隐私合规自查清单（附整改优先级）-合作通道
-      url: https://mp.weixin.qq.com/s?__biz=Mzg2NzUzNzk1Mw==&mid=2247501632&idx=2&sn=e1b89335c059b2d2b8a30a1c9e8a29ed
-    - author: 个人信息与数据保护实务评论
-      release_time: 2026.12.17 16:01:56
-      title: 最高检发布未成年人保护公益诉讼典型案例，涉及幼儿园网络直播中的个人信息保护问题
-      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521409&idx=1&sn=182407e5fd2030ae249674cd0320df42
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
