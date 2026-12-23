@@ -124,6 +124,30 @@
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: 吴见午
+      release_time: 2026.12.23 18:31:42
+      title: 拆了 11 个 App 的 WebView：四层攻击面与端到端验证
+      url: https://mp.weixin.qq.com/s?__biz=MzI5NDkwNTAyOQ==&mid=2247484936&idx=1&sn=3ae219a3a38adcd738348aff324a5abb
+    - author: 爬虫逆向小林哥
+      release_time: 2026.12.23 18:27:00
+      title: 腾*防水墙 tdc.js 纯算分析
+      url: https://mp.weixin.qq.com/s?__biz=MzU4MDY4ODU2MA==&mid=2247487457&idx=1&sn=9572e348f2e0702a1de238c67d3eb5cc
+    - author: 个人信息与数据保护实务评论
+      release_time: 2026.12.23 16:29:52
+      title: 非法获取逾6亿条公民个人信息并出售获利，汨罗法院认定构成侵犯公民个人信息罪
+      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521419&idx=1&sn=90a92a12c82a07241d1ef2528ab0a754
+    - author: 当爬虫遇到逆向
+      release_time: 2026.12.23 16:22:12
+      title: 【AI逆向】某薯的shield（没有手搓激情版）
+      url: https://mp.weixin.qq.com/s?__biz=Mzg4MjE4NzA5NA==&mid=2247483953&idx=1&sn=3fb15a4c7221b57dd72c73105e925928
+    - author: 毫不犹豫使用AI逆向
+      release_time: 2026.12.23 14:35:19
+      title: ali 直滑x5sec 逆向协议分析
+      url: https://mp.weixin.qq.com/s?__biz=Mzg4NDU4MDY3Nw==&mid=2247484070&idx=1&sn=897d8b2d9993a897b2742cbfd566003a
+    - author: 逆向有你
+      release_time: 2026.12.23 14:16:16
+      title: 保安三班倒还看不过来，月底水电费又对不上账？延凡科技智慧园区平台，让园区管理一屏统览
+      url: https://mp.weixin.qq.com/s?__biz=MzA4MzgzNTU5MA==&mid=2652042340&idx=1&sn=7556cd7ea8d62381dd95417c0f7b220a
     - author: 小白技术社
       release_time: 2026.12.23 11:06:05
       title: 我用AI小改智伴1x机器人
@@ -220,37 +244,21 @@
       release_time: 2026.12.20 23:19:04
       title: 奋斗者计划，助你升职加薪|阿里云、米哈游、阿里巴巴直推
       url: https://mp.weixin.qq.com/s?__biz=Mzg3NTYyMDcwNw==&mid=2247486364&idx=5&sn=606e7de2d3b0590934f6a595266773a6
-    - author: ai辅助逆向手记
-      release_time: 2026.12.20 17:38:48
-      title: 01｜一个 captchaBody，四种出口
-      url: https://mp.weixin.qq.com/s?__biz=MzkxMzMxMjM0Ng==&mid=2247483932&idx=1&sn=c3ae206bc7ad5fddac23f2fa29a282cd
-    - author: R逆向
-      release_time: 2026.12.20 12:53:00
-      title: AOSP 云手机五套检测实现：身份一致性、渲染环境与 KeyBox 证书链
-      url: https://mp.weixin.qq.com/s?__biz=Mzg4MjY3NjA3Mw==&mid=2247483922&idx=1&sn=18d7f5ce303c739ef50fa6b72c518c4c
-    - author: R逆向
-      release_time: 2026.12.19 21:47:24
-      title: 搭建了一个网络安全，逆向分析的社区
-      url: https://mp.weixin.qq.com/s?__biz=Mzg4MjY3NjA3Mw==&mid=2247483912&idx=1&sn=086fa4ff312665947a4cd3bc14245cab
-    - author: 二进制磨剑
-      release_time: 2026.12.19 17:15:32
-      title: Lean 证明被混淆了：1458 万行 Lean 代码，机器能验、人读不懂
-      url: https://mp.weixin.qq.com/s?__biz=MzI1Mjk2MTM1OQ==&mid=2247486200&idx=1&sn=6a2741decd997137b2540b2898e7f510
-    - author: Coder小Q
-      release_time: 2026.12.19 08:31:37
-      title: 【杂谈】ECC实现了新的突破？
-      url: https://mp.weixin.qq.com/s?__biz=MzUwOTc3MTQyNg==&mid=2247498411&idx=1&sn=310260a973445c2c5fdac69848ab05cd
-    - author: 吴见午
-      release_time: 2026.12.17 18:39:12
-      title: Android 加固壳的时间博弈：从运行时自毁到内存生命周期分析
-      url: https://mp.weixin.qq.com/s?__biz=MzI5NDkwNTAyOQ==&mid=2247484931&idx=1&sn=94bcb94ca40422688e173b4f3bd02bfd
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
+    - author: cxs808
+      release_time: 2026.12.23 10:52:00
+      title: 比亚迪车机装手机版高德总闪退，smali 裁剪、重叠打包与手写 v2 签名全记录
+      url: https://www.52pojie.cn/thread-2144047-1-1.html
     - author: longhong
       release_time: 2026.12.23 01:07:00
       title: 某数字加固静态在线脱壳
       url: https://www.52pojie.cn/thread-2144003-1-1.html
+    - author: NkBe
+      release_time: 2026.12.23 00:40:00
+      title: ZygiskDetector 1.3.7 与春秋 4.6.8 静态分析笔记
+      url: https://www.52pojie.cn/thread-2144002-1-1.html
     - author: rsds0duck
       release_time: 2026.12.22 00:38:00
       title: '# 【系列文章】阿里 sgmian 逆向工程：在实践中寻找答案-设备注册小文'
@@ -359,17 +367,13 @@
       release_time: 2026.11.23 12:37:00
       title: 某银行apk分享
       url: https://www.52pojie.cn/thread-2139247-1-1.html
-    - author: Delov
-      release_time: 2026.11.22 17:19:00
-      title: 记一次协议逆向
-      url: https://www.52pojie.cn/thread-2139118-1-1.html
-    - author: taixiang
-      release_time: 2026.11.20 10:33:00
-      title: 荔枝微课视频下载 - 逆向分析报告
-      url: https://www.52pojie.cn/thread-2138800-1-1.html
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: xiao_qi_lin
+      release_time: 2026.12.23 13:53:07
+      title: '[原创] 某东南亚银行设备检测绕过实战：从「一注入就崩」到「拿到服务端 1007」的完整排查记录'
+      url: https://bbs.kanxue.com/thread-293991.htm
     - author: 一只笨猫
       release_time: 2026.12.22 14:25:55
       title: '[分享]GCASH'
@@ -487,10 +491,6 @@
       title: '[原创]IsolView（下）：Android 6.1 内核 VFS 排错实录（dcache 死锁 / uprobe 抓 18ms 崩溃
         / 性能 12.5x→1.48x）'
       url: https://bbs.kanxue.com/thread-293900.htm
-    - author: BaoMaoCat
-      release_time: 2026.12.14 19:54:16
-      title: '[原创]IsolView（上）：从零实现 Android 6.1 内核 VFS 文件系统视图与写层隔离'
-      url: https://bbs.kanxue.com/thread-293891.htm
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
