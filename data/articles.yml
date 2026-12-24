@@ -124,6 +124,14 @@
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: R逆向
+      release_time: 2026.12.24 20:50:25
+      title: AI 逆向实战：某本地生活 App mtgsig 签名与 DFP 指纹全链路还原
+      url: https://mp.weixin.qq.com/s?__biz=Mzg4MjY3NjA3Mw==&mid=2247483961&idx=1&sn=25e10b57453b3d4ba3d53b244c4afa89
+    - author: 吴见午
+      release_time: 2026.12.24 18:08:34
+      title: 把银行 H5 离线包协议搬到 PC 上跑通：屹通信封五步复现
+      url: https://mp.weixin.qq.com/s?__biz=MzI5NDkwNTAyOQ==&mid=2247484941&idx=1&sn=1fbf2d5cd247b6cfcbf1bbc60750e95c
     - author: 个人信息与数据保护实务评论
       release_time: 2026.12.24 16:29:49
       title: 劳力士向中国用户发出数据泄露通知，涉及姓名、身份证号码、婚姻状况
@@ -156,6 +164,10 @@
       release_time: 2026.12.24 01:04:00
       title: 做了个猕猴桃-专为本地文件浏览与终端访问而生的访达通
       url: https://mp.weixin.qq.com/s?__biz=MzU3MTY5MzQxMA==&mid=2247485581&idx=1&sn=e24043d41e498749530719f74a0ef4b0
+    - author: R逆向
+      release_time: 2026.12.23 22:43:15
+      title: ios27.3.1以下老设备一键抓包 凭据可被窃取
+      url: https://mp.weixin.qq.com/s?__biz=Mzg4MjY3NjA3Mw==&mid=2247483948&idx=1&sn=5450c6756932d34679ecd02e868bf9ae
     - author: R逆向
       release_time: 2026.12.23 21:36:06
       title: AI 逆向实战：某短视频 App sig、__NS_sig3 与 __NS_xfalcon 签名还原
@@ -232,18 +244,6 @@
       release_time: 2026.12.22 10:53:22
       title: AI逆向分析交流群
       url: https://mp.weixin.qq.com/s?__biz=Mzg4MjY3NjA3Mw==&mid=2247483936&idx=1&sn=9db66d9ebefde6db485ed8f8e25dadb3
-    - author: 软件安全与逆向分析
-      release_time: 2026.12.22 10:09:28
-      title: 做了个小苹果-红果通跨平台AI爽剧播放软件
-      url: https://mp.weixin.qq.com/s?__biz=MzU3MTY5MzQxMA==&mid=2247485561&idx=1&sn=cd4824e24f73f73cf8f795455333360b
-    - author: 轩辕的编程宇宙
-      release_time: 2026.12.22 09:06:33
-      title: 《复联5》上映了，我用 LibTV 代码给AI大模型做了漫威片头！
-      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507378&idx=1&sn=e3b13429f68b9e816314cc12e43422bb
-    - author: R逆向
-      release_time: 2026.12.21 23:25:25
-      title: AI 逆向分析实战：某购物 App 请求jdgs参数还原
-      url: https://mp.weixin.qq.com/s?__biz=Mzg4MjY3NjA3Mw==&mid=2247483927&idx=1&sn=1aaae3cf0e6161d2b583643ead0f0666
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
@@ -370,6 +370,10 @@
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: 太岁又沐风
+      release_time: 2026.12.24 20:48:00
+      title: '[原创]AI 逆向实战：某本地生活 App mtgsig 签名与 DFP 指纹全链路还原'
+      url: https://bbs.kanxue.com/thread-294002.htm
     - author: scllqk
       release_time: 2026.12.23 21:38:53
       title: '[原创]古法逆向：使用ebpf追踪和kpm模块绕过ijm企业壳的frida检测'
@@ -486,10 +490,6 @@
       release_time: 2026.12.15 21:04:45
       title: '[原创]GhostLock临时root第二弹 ：轻松对抗企业级hook检测'
       url: https://bbs.kanxue.com/thread-293905.htm
-    - author: Sping__
-      release_time: 2026.12.15 15:25:32
-      title: 微信生态数据补全：视频号与搜一搜的 V2 接口实操
-      url: https://blog.csdn.net/weixin_46874932/article/details/172500106
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
