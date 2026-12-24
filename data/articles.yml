@@ -124,6 +124,34 @@
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: 个人信息与数据保护实务评论
+      release_time: 2026.12.24 16:29:49
+      title: 劳力士向中国用户发出数据泄露通知，涉及姓名、身份证号码、婚姻状况
+      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521423&idx=1&sn=6e0541b93ac2c0e9c0438d93a93dec11
+    - author: 个人信息与数据保护实务评论
+      release_time: 2026.12.24 16:29:49
+      title: 戴尔在韩因泄漏1.6万名客户个人信息被罚约318万元
+      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521423&idx=2&sn=10065bc1dd6c5fab091424269a98d7fd
+    - author: 极验
+      release_time: 2026.12.24 16:00:00
+      title: 几十元收购的账号，如何为黑产带来近百万非法收益？
+      url: https://mp.weixin.qq.com/s?__biz=MzI2MDE5MTQxNg==&mid=2649724975&idx=1&sn=6d160a51e2f917e3ca83d069160e9d64
+    - author: 沐阳逆向与AI学习
+      release_time: 2026.12.24 11:47:45
+      title: 建议尽快升级！苹果全系紧急修复高危漏洞 CVE-2026-114015，普通用户必看指南
+      url: https://mp.weixin.qq.com/s?__biz=MzI2Mzk4MjczMQ==&mid=2247484753&idx=1&sn=1f149152c2d3515ac35e36b7913320c1
+    - author: ai辅助逆向手记
+      release_time: 2026.12.24 11:40:25
+      title: 05｜请求体对上了，验证还是返回 500
+      url: https://mp.weixin.qq.com/s?__biz=MzkxMzMxMjM0Ng==&mid=2247483952&idx=1&sn=af089da30ca42de33c7db8fc3421f49d
+    - author: 轩辕的编程宇宙
+      release_time: 2026.12.24 11:17:17
+      title: iPhone爆重大安全漏洞，赶紧升级！AI冲击网络安全的故事还在上演
+      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507394&idx=1&sn=30c24789b531025edd1c45f0f088c8bb
+    - author: wangyu223
+      release_time: 2026.12.24 11:12:00
+      title: 新版0.3.1 tls-profile requests补丁库 支持免编译自定义TLS 指纹
+      url: https://mp.weixin.qq.com/s?__biz=MzY4ODI4MzQwNQ==&mid=2247483997&idx=1&sn=871b7e2925d93ce97db4a3a888949c9e
     - author: 软件安全与逆向分析
       release_time: 2026.12.24 01:04:00
       title: 做了个猕猴桃-专为本地文件浏览与终端访问而生的访达通
@@ -192,6 +220,10 @@
       release_time: 2026.12.22 16:39:39
       title: 国家网络与信息安全信息通报中心通报87款违法违规收集使用个人信息的移动应用
       url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521415&idx=2&sn=aacd32bf7be66fc759d99782330c49e5
+    - author: 轩辕的编程宇宙
+      release_time: 2026.12.22 16:37:42
+      title: 2027年的AI写给2026年底的年轻人的一封信
+      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507383&idx=1&sn=ca7add72ff744f3c3ebcf84960c4eb1a
     - author: 如意私塾
       release_time: 2026.12.22 14:12:05
       title: serpapi | Google 搜索 SG_SS 参数逐字节分析解开看谷歌风控逻辑
@@ -212,38 +244,6 @@
       release_time: 2026.12.21 23:25:25
       title: AI 逆向分析实战：某购物 App 请求jdgs参数还原
       url: https://mp.weixin.qq.com/s?__biz=Mzg4MjY3NjA3Mw==&mid=2247483927&idx=1&sn=1aaae3cf0e6161d2b583643ead0f0666
-    - author: 爬虫逆向小林哥
-      release_time: 2026.12.21 18:00:00
-      title: 出一加6/9安卓机，逆向测试用
-      url: https://mp.weixin.qq.com/s?__biz=MzU4MDY4ODU2MA==&mid=2247487449&idx=1&sn=2306d7af08446a42eead8af25651fa0f
-    - author: 轩辕的编程宇宙
-      release_time: 2026.12.21 16:19:34
-      title: Anthropic又恶心人了，开发者开始反击，推出全新的开源协议MITNC，开源但禁止A\使用！
-      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507347&idx=1&sn=d7f39b52994171cae7fe7dce66d2a15d
-    - author: 毫不犹豫使用AI逆向
-      release_time: 2026.12.21 16:11:52
-      title: ali 四宫格旋转还原识别算法
-      url: https://mp.weixin.qq.com/s?__biz=Mzg4NDU4MDY3Nw==&mid=2247484056&idx=1&sn=dd95ec840b234f09fb030169997440bc
-    - author: 软件安全与逆向分析
-      release_time: 2026.12.21 13:55:51
-      title: 做了个大香蕉-一款跨平台的AIToken用量实时监控工具
-      url: https://mp.weixin.qq.com/s?__biz=MzU3MTY5MzQxMA==&mid=2247485552&idx=1&sn=2af7e5112f28adc65e804a2ae415ee31
-    - author: ai辅助逆向手记
-      release_time: 2026.12.21 13:00:56
-      title: 02｜tk 对不上，不一定是哈希算错了
-      url: https://mp.weixin.qq.com/s?__biz=MzkxMzMxMjM0Ng==&mid=2247483937&idx=1&sn=6506f668f358bb7335ef83928dd53b72
-    - author: 测试工程师成长之路
-      release_time: 2026.12.21 08:30:00
-      title: 给自研平台接 AI 渗透测试：从 ARTEX 抄回 3 个设计
-      url: https://mp.weixin.qq.com/s?__biz=MzUyNzQ3MTUxMw==&mid=2247579589&idx=1&sn=34e4232abf321e3f4f1c2de780f8cb44
-    - author: 上海电特安隐私安全运营技术
-      release_time: 2026.12.20 23:19:04
-      title: 深圳线下闭门《海外高级隐私安全环境模拟课》开始报名
-      url: https://mp.weixin.qq.com/s?__biz=Mzg3NTYyMDcwNw==&mid=2247486364&idx=1&sn=5fea451851f40959b97f015be9d2ca7a
-    - author: 上海电特安隐私安全运营技术
-      release_time: 2026.12.20 23:19:04
-      title: AI逆向：09.大结果时代：用AI拿到结果才是硬道理
-      url: https://mp.weixin.qq.com/s?__biz=Mzg3NTYyMDcwNw==&mid=2247486364&idx=2&sn=df2fb78982d87a1fa856368137c2139e
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
