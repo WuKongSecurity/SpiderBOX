@@ -3801,8 +3801,8 @@
           description: LzProxy 提供 1GBps 高带宽静态住宅 IP，极具性价比的动态住宅代理，起价为 3 元/GB 起售，拥有 9000 万的住宅代理池，ISP 静态住宅 10 元/条 起，IDC 数据中心代理 8 元/条 起，业务覆盖数据采集、广告投放、社媒运营、跨境电商等场景
         - title: FlewIP
           logo: flewip.jpg
-          url: https://flewip.com/
-          description: 使用 FlewIP 静态 ISP、动态住宅和无限流量代理连接业务工具。比较套餐、了解地区选择，并按配置指南完成第一次代理请求
+          url: https://flewip.com/?utm_source=spiderbox&utm_medium=referral&utm_campaign=spiderbox
+          description: FlewIP offers an extensive pool of proxy IPs across 190+ countries and regions, with residential proxies starting at just $0.18/GB and static ISP proxies at only $5/IP/month. Enjoy more stable connections at lower costs with automatic IP rotation and sticky sessions. Try it for free today!
 
 #        - title: IPIDEA
 #          logo: ipidea.jpg
@@ -3955,8 +3955,8 @@
         - title: EveryInfra 万有引擎
           logo: everyinfra.jpg
           no_referral: true
-          url: https://everyinfra.com/
-          description: AI 时代的基础设施平台，145 个平台、1274 项数据能力，以及全网搜索和充值用户免费的 AI 接口。一把 API Key、一个钱包通吃 145 个平台、1274 项能力；API、MCP、SDK 三种接入。Claude、ChatGPT、Cursor 用 MCP 接一次就能用
+          url: https://everyinfra.com/?ref=spiderbox
+          description: AI 时代的基础设施平台，聚合 156 个平台 1583 项数据接口和 17 个 AI 搜索工具，按量 USD 0.56/1K 起且同步失败不收费
         - title: BrightData Datasets
           logo: brightdata.png
           no_referral: true

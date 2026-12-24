@@ -240,6 +240,44 @@ footer.main-footer .footer-text a:hover {
     background-image: linear-gradient(45deg, #24003f 0%, #5b0075 50%, #1c0054 100%);
 }
 
+/* 只裁切节日图层，保留搜索建议下拉框的溢出空间。 */
+#search-bg .festival-layer {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    contain: layout paint style;
+    isolation: isolate;
+}
+
+#search-bg .festival-layer canvas,
+#search-bg .festival-layer svg {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+#search-bg .festival-layer canvas {
+    will-change: contents;
+}
+
+#search-bg .festival-layer svg {
+    will-change: transform;
+}
+
+/* 借用公告上方的空白，不改变头部高度和下方正文位置。 */
+#search-bg .festival-layer ~ .bulletin-big #bulletin_box {
+    transform: translateY(-18px);
+}
+
+@media (max-width: 767.98px) {
+    #search-bg .festival-layer ~ .bulletin-big #bulletin_box {
+        transform: translateY(-28px);
+    }
+}
+
 /* @media (max-width: 768px) {
     #menu-item-sponsor {
       display: none;

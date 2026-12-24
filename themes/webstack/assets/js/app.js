@@ -1,4 +1,5 @@
-(function($){ 
+(function($){
+    const tooltipOptions = { trigger: 'hover', animation: false, container: 'body', delay: { show: 150, hide: 0 }, boundary: 'viewport' };
     $(document).ready(function(){
         // 侧栏菜单初始状态设置
         if(theme.minNav != '1')trigger_resizable(true);
@@ -9,7 +10,7 @@
         // 粘性页脚
         stickFooter();
         // 网址块提示 
-        if(isPC()){ $('[data-toggle="tooltip"]').tooltip({trigger: 'hover'}); }else{ $('.qr-img[data-toggle="tooltip"]').tooltip({trigger: 'hover'}); }
+        if(isPC()){ $('[data-toggle="tooltip"]').tooltip(tooltipOptions); }else{ $('.qr-img[data-toggle="tooltip"]').tooltip(tooltipOptions); }
         // 初始化tab滑块
         intoSlider();
         // 为指定导航链接追加来源追踪参数
@@ -355,11 +356,15 @@
         //$('.sidebar-nav').css("transition","width .3s");
     }
     //显示2级悬浮菜单
-    $(document).on('mouseover','.mini-sidebar .sidebar-menu ul:first>li,.mini-sidebar .flex-bottom ul:first>li',function(){
+    $('#sidebar').on('mouseover', '.mini-sidebar .sidebar-menu ul:first>li,.mini-sidebar .flex-bottom ul:first>li', function(){
         var offset = 2;
         if($(this).parents('.flex-bottom').length!=0)
             offset = -3;
-        $(".sidebar-popup.second").length == 0 && ($("body").append("<div class='second sidebar-popup sidebar-menu-inner text-sm'><div></div></div>"));
+        if ($('.sidebar-popup.second').length === 0) {
+            var popup = $("<div class='second sidebar-popup sidebar-menu-inner text-sm'><div></div></div>").appendTo('body');
+            popup.on('mouseleave', function() { popup.hide(); });
+            popup.on('mouseover', function() { popup.show(); });
+        }
         $(".sidebar-popup.second>div").html($(this).html());
         $(".sidebar-popup.second").show();
         var top = $(this).offset().top - $(window).scrollTop() + offset; 
@@ -370,12 +375,11 @@
         $(".sidebar-popup.second").stop().animate({"top":top}, 50);
     });
     //隐藏悬浮菜单面板
-    $(document).on('mouseleave','.mini-sidebar .sidebar-menu ul:first, .mini-sidebar .slimScrollBar,.second.sidebar-popup',function(){
-        $(".sidebar-popup.second").hide();
-    });
-    //常驻2级悬浮菜单面板
-    $(document).on('mouseover','.mini-sidebar .slimScrollBar,.second.sidebar-popup',function(){
-        $(".sidebar-popup.second").show();
+    $('#sidebar').on('mouseleave', '.mini-sidebar .sidebar-menu ul:first, .mini-sidebar .slimScrollBar', function(){
+        var popup = $(".sidebar-popup.second");
+        setTimeout(function(){
+            if (!$('#sidebar:hover').length && !popup.is(':hover')) popup.hide();
+        }, 100);
     });
  
     $(document).on('click', '.ajax-cm-home .ajax-cm', function(event) {
@@ -400,7 +404,7 @@
                 if (response.trim()) { 
                     var url = $(response);
                     box.html(url);
-                    if(isPC()) url.find('[data-toggle="tooltip"]').tooltip({ trigger: 'hover' });
+                    if(isPC()) url.find('[data-toggle="tooltip"]').tooltip(tooltipOptions);
                 } else { 
                 }
                 t.removeClass('disabled');
@@ -447,7 +451,7 @@
                         t.parents('.d-flex.flex-fill.flex-tab').children('.btn-move.tab-move').show().attr('href', url);
                     else
                         t.parents('.d-flex.flex-fill.flex-tab').children('.btn-move.tab-move').hide();
-                    if(isPC()) $('.ajax-url [data-toggle="tooltip"]').tooltip({ trigger: 'hover' });
+                    if(isPC()) $('.ajax-url [data-toggle="tooltip"]').tooltip(tooltipOptions);
                 } else { 
                     $('.ajax-loading').remove();
                 }
@@ -543,7 +547,7 @@
         }
         if(isEdit)
             newSite.children('.remove-site').show();
-        if(isPC()) $('.new-site[data-toggle="tooltip"]').tooltip({ trigger: 'hover' });
+        if(isPC()) $('.new-site[data-toggle="tooltip"]').tooltip(tooltipOptions);
     }
     function getItem(key) {
         var a = window.localStorage.getItem(key);

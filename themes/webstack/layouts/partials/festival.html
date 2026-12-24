@@ -1,0 +1,81 @@
+{{- with .Site.Params.festival -}}
+{{/* 每个场景独立打包，平日不下载动画资源。cdnURL 有值时改用 OSS 上的 SVG。 */}}
+{{- $cdnURL := replaceRE "/+$" "" (default "" $.Site.Params.cdnURL) -}}
+{{- $festivalPath := replaceRE "^/+|/+$" "" (default "images/festival" .path) -}}
+{{- $scripts := dict -}}
+{{- range slice "christmas" "home" "lion" "koi" -}}
+    {{- $art := "" -}}
+    {{- if $cdnURL -}}
+        {{- $art = printf "%s/%s/%s.svg" $cdnURL $festivalPath . -}}
+    {{- else -}}
+        {{- $art = (resources.Get (printf "js/festival/%s.svg" .)).Content -}}
+    {{- end -}}
+    {{- $options := dict "minify" true "target" "es2018" "params" (dict "art" $art) -}}
+    {{- $js := resources.Get (printf "js/festival/%s.js" .) | js.Build $options | fingerprint -}}
+    {{- $scripts = merge $scripts (dict . $js.RelPermalink) -}}
+{{- end -}}
+<script>
+    (() => {
+        function today() {
+            const now = Date.now();
+            const beijing = new Date(now + 8 * 3600000);
+            const date = beijing.toISOString().slice(0, 10);
+            const md = date.slice(5);
+            if (md >= '12-01' && md <= '12-30') return 'christmas';
+            if (md === '12-31') return 'spring';
+
+            const month = beijing.getUTCMonth() + 1;
+            if (month > 3) return 'off';
+            const lunar = new Intl.DateTimeFormat('en-US-u-ca-chinese', {
+                month: 'numeric', day: 'numeric', timeZone: 'Asia/Shanghai'
+            });
+            if (lunar.resolvedOptions().calendar !== 'chinese') return 'off';
+
+            // 从元旦起找到当年的农历正月二十，覆盖除夕前的跨年区间。
+            const year = beijing.getUTCFullYear();
+            let lunarTwenty = 0;
+            for (let day = 0; day < 91; day += 1) {
+                const candidate = Date.UTC(year, 0, 1 + day);
+                if (lunar.format(candidate) === '1/20') {
+                    lunarTwenty = candidate;
+                    break;
+                }
+            }
+            const currentDay = Date.UTC(year, beijing.getUTCMonth(), beijing.getUTCDate());
+            return lunarTwenty && currentDay <= lunarTwenty ? 'spring' : 'off';
+        }
+
+        const springScenes = ['home', 'lion', 'koi'];
+        const sceneStorageKey = 'spiderbox-festival-scene';
+        const randomScene = requested => {
+            if (springScenes.includes(requested)) return requested;
+            if (requested !== 'random') return 'home';
+
+            const now = Date.now();
+            let stored;
+            try { stored = JSON.parse(localStorage.getItem(sceneStorageKey) || 'null'); } catch (error) {}
+            if (stored && springScenes.includes(stored.scene) && Number(stored.nextChangeAt) > now) {
+                return stored.scene;
+            }
+
+            let scene = springScenes[Math.floor(Math.random() * springScenes.length)];
+            if (stored && springScenes.length > 1 && scene === stored.scene) {
+                scene = springScenes[(springScenes.indexOf(scene) + 1 + Math.floor(Math.random() * (springScenes.length - 1))) % springScenes.length];
+            }
+            // 每次至少一小时内不变，最长 24 小时自动换下一套。
+            const nextChangeAt = now + (3600000 + Math.random() * 23 * 3600000);
+            try { localStorage.setItem(sceneStorageKey, JSON.stringify({ scene, nextChangeAt })); } catch (error) {}
+            return scene;
+        };
+
+        const mode = {{ .mode }};
+        const festival = mode === 'auto' ? today() : mode;
+        if (festival !== 'christmas' && festival !== 'spring') return;
+        const scene = randomScene({{ .scene }});
+        const src = {{ $scripts }};
+        const script = document.createElement('script');
+        script.src = festival === 'christmas' ? src.christmas : src[scene];
+        document.currentScript.after(script);
+    })();
+</script>
+{{- end -}}
