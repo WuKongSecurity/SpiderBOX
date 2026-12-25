@@ -124,6 +124,22 @@
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: 吴见午
+      release_time: 2026.12.25 21:53:49
+      title: 某民营银行把 29 项生产配置锁进自研 SM4，dalvikvm 十分钟全解开
+      url: https://mp.weixin.qq.com/s?__biz=MzI5NDkwNTAyOQ==&mid=2247484946&idx=1&sn=e61c4711a268b504cc882518ec26228b
+    - author: 小白技术社
+      release_time: 2026.12.25 20:13:51
+      title: 纯 Go 实现 iOS App Store 全协议与 FairPlay 离线ipa砸壳
+      url: https://mp.weixin.qq.com/s?__biz=MzI4NTE1NDMwMA==&mid=2247485419&idx=1&sn=236177342ec505dc23c815f8399e358f
+    - author: 沐阳逆向与AI学习
+      release_time: 2026.12.25 11:58:57
+      title: 安卓/iOS 60帧同屏 + 全协议抓包 + AI 自动还原签名！我做的逆向工作台今天正式发布
+      url: https://mp.weixin.qq.com/s?__biz=MzI2Mzk4MjczMQ==&mid=2247484774&idx=1&sn=e7ff1e9871aaab0ffed6e58e38c98c78
+    - author: 软件安全与逆向分析
+      release_time: 2026.12.25 11:02:53
+      title: 来了！你要的全平台逆向分析神器-逆向之眼，一眼看穿程序本质
+      url: https://mp.weixin.qq.com/s?__biz=MzU3MTY5MzQxMA==&mid=2247485604&idx=1&sn=9de6819d8a2e098b1df63f1ca0233650
     - author: R逆向
       release_time: 2026.12.24 20:50:25
       title: AI 逆向实战：某本地生活 App mtgsig 签名与 DFP 指纹全链路还原
@@ -144,6 +160,10 @@
       release_time: 2026.12.24 16:00:00
       title: 几十元收购的账号，如何为黑产带来近百万非法收益？
       url: https://mp.weixin.qq.com/s?__biz=MzI2MDE5MTQxNg==&mid=2649724975&idx=1&sn=6d160a51e2f917e3ca83d069160e9d64
+    - author: 沐阳逆向与AI学习
+      release_time: 2026.12.24 11:52:29
+      title: 建议尽快升级！苹果全系紧急修复高危漏洞 C
+      url: https://mp.weixin.qq.com/s?__biz=MzI2Mzk4MjczMQ==&mid=2247484761&idx=1&sn=85a7b21dc6c5868b7bfdd034a5a7ca86
     - author: 沐阳逆向与AI学习
       release_time: 2026.12.24 11:47:45
       title: 建议尽快升级！苹果全系紧急修复高危漏洞 CVE-2026-114015，普通用户必看指南
@@ -224,29 +244,21 @@
       release_time: 2026.12.22 19:05:11
       title: 03｜手指在晃，reply.y 为什么没跟着动
       url: https://mp.weixin.qq.com/s?__biz=MzkxMzMxMjM0Ng==&mid=2247483942&idx=1&sn=62aed37417f191e715ff1aaf92533b67
-    - author: 个人信息与数据保护实务评论
-      release_time: 2026.12.22 16:39:39
-      title: 人工智能法草案拟提请全国人大常委会审议
-      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521415&idx=1&sn=74717a964255a14edd8bb09d4d84b05f
-    - author: 个人信息与数据保护实务评论
-      release_time: 2026.12.22 16:39:39
-      title: 国家网络与信息安全信息通报中心通报87款违法违规收集使用个人信息的移动应用
-      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521415&idx=2&sn=aacd32bf7be66fc759d99782330c49e5
-    - author: 轩辕的编程宇宙
-      release_time: 2026.12.22 16:37:42
-      title: 2027年的AI写给2026年底的年轻人的一封信
-      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507383&idx=1&sn=ca7add72ff744f3c3ebcf84960c4eb1a
-    - author: 如意私塾
-      release_time: 2026.12.22 14:12:05
-      title: serpapi | Google 搜索 SG_SS 参数逐字节分析解开看谷歌风控逻辑
-      url: https://mp.weixin.qq.com/s?__biz=MzkzMjY5MjY3NQ==&mid=2247485209&idx=1&sn=93e909efd70eacbb62d5627829deb384
-    - author: R逆向
-      release_time: 2026.12.22 10:53:22
-      title: AI逆向分析交流群
-      url: https://mp.weixin.qq.com/s?__biz=Mzg4MjY3NjA3Mw==&mid=2247483936&idx=1&sn=9db66d9ebefde6db485ed8f8e25dadb3
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
+    - author: '13955925361'
+      release_time: 2026.12.25 21:04:00
+      title: Akamai官方点名 带SBSD 校验的  ANA航空票价查询
+      url: https://www.52pojie.cn/thread-2144515-1-1.html
+    - author: TunnyCheung
+      release_time: 2026.12.24 20:37:00
+      title: 逆向破解守护宝家长端 1.8.4不闪退，不限时间，不限账号
+      url: https://www.52pojie.cn/thread-2144323-1-1.html
+    - author: scllqk
+      release_time: 2026.12.24 14:37:00
+      title: 古法逆向：使用ebpf追踪和kpm模块绕过某加固企业壳的frida检测
+      url: https://www.52pojie.cn/thread-2144281-1-1.html
     - author: cxs808
       release_time: 2026.12.23 10:52:00
       title: 比亚迪车机装手机版高德总闪退，smali 裁剪、重叠打包与手写 v2 签名全记录
@@ -355,21 +367,17 @@
       release_time: 2026.11.24 17:29:00
       title: 某网易ai逆向战利品分享好，格斗游戏
       url: https://www.52pojie.cn/thread-2139488-1-1.html
-    - author: kzn123123
-      release_time: 2026.11.23 23:36:00
-      title: 我把某果短剧 App 的广告，从代码层干掉了
-      url: https://www.52pojie.cn/thread-2139350-1-1.html
-    - author: 芽衣
-      release_time: 2026.11.23 21:54:00
-      title: RS文件管理器 RS manager 破解会员教程
-      url: https://www.52pojie.cn/thread-2139339-1-1.html
-    - author: hoshu
-      release_time: 2026.11.23 12:37:00
-      title: 某银行apk分享
-      url: https://www.52pojie.cn/thread-2139247-1-1.html
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: wx_suse
+      release_time: 2026.12.25 17:07:12
+      title: '[原创] 利用CVE-2022-38694刷机天翼一号 2021 执行流程'
+      url: https://bbs.kanxue.com/thread-294010.htm
+    - author: wx_suse
+      release_time: 2026.12.25 17:04:12
+      title: '[原创] 利用CVE-2022-38694刷机天翼一号 2021（TYH211U）到发现一个新的ROOT管理工具AxManager'
+      url: https://bbs.kanxue.com/thread-294009.htm
     - author: 太岁又沐风
       release_time: 2026.12.24 20:48:00
       title: '[原创]AI 逆向实战：某本地生活 App mtgsig 签名与 DFP 指纹全链路还原'
@@ -482,14 +490,6 @@
       release_time: 2026.12.16 11:08:38
       title: 评论数据别直接用：水军过滤与 LLM 批量打标的完整管道
       url: https://blog.csdn.net/weixin_46874932/article/details/172550634
-    - author: Sping__
-      release_time: 2026.12.16 11:07:33
-      title: 一份数据日报脚本：聚合抖音/小红书/TikTok 多平台动态自动推送
-      url: https://blog.csdn.net/weixin_46874932/article/details/172550564
-    - author: alds
-      release_time: 2026.12.15 21:04:45
-      title: '[原创]GhostLock临时root第二弹 ：轻松对抗企业级hook检测'
-      url: https://bbs.kanxue.com/thread-293905.htm
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
