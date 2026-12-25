@@ -267,6 +267,17 @@ footer.main-footer .footer-text a:hover {
     will-change: transform;
 }
 
+/* 让公告框贴近搜索选项，初始渲染和节日图层挂载使用同一位置。 */
+#search-bg .bulletin-big #bulletin_box {
+    transform: translateY(-10px);
+}
+
+@media (max-width: 767.98px) {
+    #search-bg .bulletin-big #bulletin_box {
+        transform: translateY(-25px);
+    }
+}
+
 /* @media (max-width: 768px) {
     #menu-item-sponsor {
       display: none;
