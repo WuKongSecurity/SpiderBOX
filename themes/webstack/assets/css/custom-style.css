@@ -267,17 +267,6 @@ footer.main-footer .footer-text a:hover {
     will-change: transform;
 }
 
-/* 借用公告上方的空白，不改变头部高度和下方正文位置。 */
-#search-bg .festival-layer ~ .bulletin-big #bulletin_box {
-    transform: translateY(-18px);
-}
-
-@media (max-width: 767.98px) {
-    #search-bg .festival-layer ~ .bulletin-big #bulletin_box {
-        transform: translateY(-28px);
-    }
-}
-
 /* @media (max-width: 768px) {
     #menu-item-sponsor {
       display: none;
