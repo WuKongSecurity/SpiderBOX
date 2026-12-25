@@ -6,7 +6,8 @@ mount(art, fireworks, parts => {
     let lastWidth;
     const confetti = Array.from(parts.confetti.children);
     return (w, time) => {
-        const t = (time + 2.2) % 15;
+        // 首次绘制从画布左侧外部开始。
+        const t = time % 15;
         const target = w * .72;
         const drum1 = w * .29, drum2 = w * .53;
         if (w !== lastWidth) {

@@ -10,7 +10,8 @@ mount(art, fireworks, parts => {
     let lastWidth;
     return (w, time) => {
         // 在两盏站灯前依次换乘。每段路都有独立的进站减速和出站加速。
-        const t = (time + 1.85) % 17;
+        // 首次绘制从第一段列车出现在左侧外部开始。
+        const t = time % 17;
         const stop1 = w * .33, stop2 = w * .6;
         const busStop = Math.min(w - 146, w * .8);
         const door = w - 51;

@@ -9,7 +9,6 @@ export function pose(node, x, y, angle = 0, sx = 1, sy = sx) {
 }
 
 export async function mount(art, sky, scene) {
-    const host = document.getElementById('search-bg');
     let svgMarkup = art;
     if (typeof svgMarkup === 'string' && !svgMarkup.trimStart().startsWith('<')) {
         try {
@@ -21,6 +20,18 @@ export async function mount(art, sky, scene) {
         }
     }
     if (typeof svgMarkup !== 'string' || !svgMarkup.trimStart().startsWith('<svg')) return;
+
+    // SVG 解析、Canvas 尺寸计算和首帧绘制集中在这里，放到首屏完成后的空闲时段。
+    await new Promise(resolve => {
+        if (window.requestIdleCallback) {
+            window.requestIdleCallback(resolve, { timeout: 1200 });
+        } else {
+            window.setTimeout(resolve, 80);
+        }
+    });
+
+    const host = document.getElementById('search-bg');
+    if (!host) return;
     const layer = document.createElement('div');
     layer.className = 'festival-layer';
     layer.setAttribute('aria-hidden', 'true');

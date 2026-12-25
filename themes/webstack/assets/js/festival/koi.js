@@ -33,7 +33,7 @@ mount(art, fireworks, parts => {
             pose(parts.shore, w, 0, 0, -1, 1);
             parts.water.setAttribute('d', `M-90 49q21.5-6 43 0t43 0${'t43 0'.repeat(Math.ceil(w / 43) + 2)}`);
         }
-        const travel = t * (w / 17 + 48) + gate - length * Math.floor(.52 * w / length);
+        const travel = t * (w / 17 + 48) - length * .5;
         const x = travel % (w + length * .49 + 28);
         leap(parts.big, parts.splash1, x, gate, length, 1, t);
         leap(parts.little, parts.splash2, x - length * .49, gate, length, .72, t + 1.4);

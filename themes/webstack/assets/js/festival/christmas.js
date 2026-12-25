@@ -22,7 +22,8 @@ mount(art, snow, parts => {
             parts.snow.setAttribute('d', `M0 52Q65 48 146 54T${w / 2} 53T${w - 98} 53T${w} 51V56H0Z`);
         }
         const speed = 25 + w / 15;
-        const x = (speed * t + 195 + w * .115) % (w + 275) - 195;
+        // 每次挂载都从画布左侧外部进入，避免首帧直接出现在中段。
+        const x = (speed * t) % (w + 275) - 195;
         pose(parts.flight, x, 2.6 + Math.sin(t * 3) * 1.8);
         pose(parts.wave, 35, 25, Math.sin(t * 6) * 21);
         parts.trail.style.opacity = .72 + .28 * Math.sin(t * 7);

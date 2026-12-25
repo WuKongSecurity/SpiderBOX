@@ -1,5 +1,39 @@
+// 首屏先完成可见内容，非关键初始化放到浏览器空闲时段，避免刷新时把主线程占满。
+function runWhenIdle(callback, timeout) {
+    if (window.requestIdleCallback) {
+        window.requestIdleCallback(callback, { timeout: timeout || 1200 });
+    } else {
+        window.setTimeout(callback, 0);
+    }
+}
+
 (function($){
     const tooltipOptions = { trigger: 'hover', animation: false, container: 'body', delay: { show: 150, hide: 0 }, boundary: 'viewport' };
+
+    // Tooltip 和来源参数都需要遍历大量资源卡片，分片处理避免空闲回调再次形成长任务。
+    function initDeferredEnhancements() {
+        var $tooltipTargets = isPC() ? $('[data-toggle="tooltip"]') : $('.qr-img[data-toggle="tooltip"]');
+        var referralTargets = $('a[data-referral-link="1"]').toArray();
+        var tooltipIndex = 0;
+        var referralIndex = 0;
+
+        function processChunk(deadline) {
+            var started = Date.now();
+            while (tooltipIndex < $tooltipTargets.length && Date.now() - started < 6 && (!deadline || deadline.timeRemaining() > 2)) {
+                $($tooltipTargets[tooltipIndex++]).tooltip(tooltipOptions);
+            }
+            while (referralIndex < referralTargets.length && Date.now() - started < 6 && (!deadline || deadline.timeRemaining() > 2)) {
+                applyReferralParams(referralTargets[referralIndex++]);
+            }
+
+            if (tooltipIndex < $tooltipTargets.length || referralIndex < referralTargets.length) {
+                runWhenIdle(processChunk, 1800);
+            }
+        }
+
+        runWhenIdle(processChunk, 1600);
+    }
+
     $(document).ready(function(){
         // 侧栏菜单初始状态设置
         if(theme.minNav != '1')trigger_resizable(true);
@@ -9,12 +43,10 @@
         intoSearch();
         // 粘性页脚
         stickFooter();
-        // 网址块提示 
-        if(isPC()){ $('[data-toggle="tooltip"]').tooltip(tooltipOptions); }else{ $('.qr-img[data-toggle="tooltip"]').tooltip(tooltipOptions); }
         // 初始化tab滑块
         intoSlider();
-        // 为指定导航链接追加来源追踪参数
-        applyReferralParams();
+        // 网址块提示和来源追踪不参与首屏绘制，等首帧完成后再初始化。
+        runWhenIdle(initDeferredEnhancements, 1600);
         // 初始化游客自定义数据
         /*if(theme.isCustomize == '1'){
             intoSites(false);
@@ -1357,55 +1389,67 @@ function ChromBookmarkConverter(){this.bookmarks={folders:[]},this.stripUnneeded
     // 初始化全局搜索数据
     window.searchAllLinks = [];
 
-    // 收集搜索数据
-    function collectSearchData($root) {
+    // 收集搜索数据。分批处理，避免资源卡片数量较多时一次性阻塞主线程。
+    function collectSearchData($root, done) {
         var allLinks = [];
         var $scope = $root || $(document);
-    
-        $scope.find('.url-card').each(function() {
-            var $card = $(this);
-            var $link = $card.find('a.card');
-            var title = $card.find('strong').text().trim();
-            var description = $card.find('.text-muted.text-xs').text().trim();
-            var url = $link.attr('href');
-            var logo = $card.find('img').attr('data-src') || $card.find('img').attr('src');
-            var $tabContent = $card.closest('.tab-content');
-            var $tabContainer = $card.closest('.tab-container');
-            var category = '';
-            var primaryCategory = '';
+        var cards = $scope.find('.url-card').toArray();
+        var index = 0;
 
-            if ($tabContainer.length) {
-                primaryCategory = $tabContainer.prevAll('.d-flex.flex-fill:first').find('h4').text().trim();
-            }
-            if (!primaryCategory) {
-                primaryCategory = $card.closest('.row').prevAll('.d-flex.flex-fill:first').find('h4').text().trim();
-            }
+        function processChunk(deadline) {
+            var started = Date.now();
+            while (index < cards.length && Date.now() - started < 6 && (!deadline || deadline.timeRemaining() > 2)) {
+                var $card = $(cards[index++]);
+                var $link = $card.find('a.card');
+                var title = $card.find('strong').text().trim();
+                var description = $card.find('.text-muted.text-xs').text().trim();
+                var url = $link.attr('href');
+                var logo = $card.find('img').attr('data-src') || $card.find('img').attr('src');
+                var $tabContent = $card.closest('.tab-content');
+                var $tabContainer = $card.closest('.tab-container');
+                var category = '';
+                var primaryCategory = '';
 
-            if ($tabContent.length && $tabContainer.length) {
-                var tabIndex = $tabContent.attr('data-tab');
-                var secondaryCategory = $tabContainer.find('.tab-menu .tab-item[data-tab="' + tabIndex + '"]').first().text().trim();
-                if (primaryCategory && secondaryCategory) {
-                    category = primaryCategory + '-' + secondaryCategory;
-                } else {
-                    category = primaryCategory || secondaryCategory;
+                if ($tabContainer.length) {
+                    primaryCategory = $tabContainer.prevAll('.d-flex.flex-fill:first').find('h4').text().trim();
                 }
-            } else {
-                category = primaryCategory;
+                if (!primaryCategory) {
+                    primaryCategory = $card.closest('.row').prevAll('.d-flex.flex-fill:first').find('h4').text().trim();
+                }
+
+                if ($tabContent.length && $tabContainer.length) {
+                    var tabIndex = $tabContent.attr('data-tab');
+                    var secondaryCategory = $tabContainer.find('.tab-menu .tab-item[data-tab="' + tabIndex + '"]').first().text().trim();
+                    if (primaryCategory && secondaryCategory) {
+                        category = primaryCategory + '-' + secondaryCategory;
+                    } else {
+                        category = primaryCategory || secondaryCategory;
+                    }
+                } else {
+                    category = primaryCategory;
+                }
+
+                if (title && url) {
+                    allLinks.push({
+                        title: title,
+                        description: description,
+                        url: url,
+                        logo: logo,
+                        category: category
+                    });
+                }
             }
-    
-            if (title && url) {
-                allLinks.push({
-                    title: title,
-                    description: description,
-                    url: url,
-                    logo: logo,
-                    category: category
-                });
+
+            if (index < cards.length) {
+                runWhenIdle(processChunk, 1200);
+                return;
             }
-        });
-    
-        window.searchAllLinks = allLinks;
-        // console.log('搜索数据收集完成，共', allLinks.length, '个链接');
+
+            window.searchAllLinks = allLinks;
+            if (done) done();
+        }
+
+        runWhenIdle(processChunk, 1200);
     }
 
     var searchDataLoading = false;
@@ -1420,7 +1464,9 @@ function ChromBookmarkConverter(){this.bookmarks={folders:[]},this.stripUnneeded
         fetch('/')
             .then(function(res) { return res.text(); })
             .then(function(html) {
-                collectSearchData($(html));
+                return new Promise(function(resolve) {
+                    collectSearchData($(html), resolve);
+                });
             })
             .finally(function() {
                 searchDataLoading = false;
@@ -1430,7 +1476,7 @@ function ChromBookmarkConverter(){this.bookmarks={folders:[]},this.stripUnneeded
 
     // 页面加载完成后收集数据
     $(window).on('load', function() {
-        setTimeout(collectSearchData, 500);
+        runWhenIdle(function() { collectSearchData(); }, 1800);
     });
 
     // 搜索功能事件绑定

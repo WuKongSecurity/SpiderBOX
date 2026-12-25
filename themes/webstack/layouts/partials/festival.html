@@ -8,7 +8,11 @@
     {{- if $cdnURL -}}
         {{- $art = printf "%s/%s/%s.svg" $cdnURL $festivalPath . -}}
     {{- else -}}
-        {{- $art = (resources.Get (printf "js/festival/%s.svg" .)).Content -}}
+        {{- with resources.Get (printf "js/festival/%s.svg" .) -}}
+            {{- $art = .Content -}}
+        {{- else -}}
+            {{- $art = readFile (printf "themes/webstack/assets/js/festival/%s.svg" .) -}}
+        {{- end -}}
     {{- end -}}
     {{- $options := dict "minify" true "target" "es2018" "params" (dict "art" $art) -}}
     {{- $js := resources.Get (printf "js/festival/%s.js" .) | js.Build $options | fingerprint -}}
@@ -74,6 +78,7 @@
         const scene = randomScene({{ .scene }});
         const src = {{ $scripts }};
         const script = document.createElement('script');
+        script.type = 'module';
         script.src = festival === 'christmas' ? src.christmas : src[scene];
         document.currentScript.after(script);
     })();
