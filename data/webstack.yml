@@ -6532,6 +6532,10 @@
           url: https://github.com/morluto/rea
           logo: github.png
           description: Reverse Engineer Anything，逆向分析一切，REA 将智能体连接到分析工具，用于检查原生二进制文件、JavaScript 和 Electron 应用、.NET 程序集以及网站。你也可以在终端中使用同样的工具。分析在本机运行，结果包含支撑各项结论的证据和相关限制
+        - title: MuProbe Agent
+          url: https://github.com/muyang520/MuProbe-Agent
+          logo: github.png
+          description: AI 真机同屏移动逆向工作台 · Android / iOS 60FPS 多机同屏 × 全协议抓包改包 × 18 款 AI Agent 协同中枢 × 三栏编解码与可运行 cURL 沙箱 × 10 大防幻觉移动逆向 Skills
         - title: gpt-5.6-instruct
           url: https://github.com/MDX-Tom/gpt-5.6-instruct
           logo: github.png
