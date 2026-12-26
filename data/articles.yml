@@ -247,6 +247,10 @@
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
+    - author: kuank
+      release_time: 2026.12.26 16:46:00
+      title: AI自动化网站渗透攻击的一次分享
+      url: https://www.52pojie.cn/thread-2144606-1-1.html
     - author: '13955925361'
       release_time: 2026.12.25 21:04:00
       title: Akamai官方点名 带SBSD 校验的  ANA航空票价查询
@@ -363,13 +367,18 @@
       release_time: 2026.11.25 22:43:00
       title: 逆向破解 椒盐音乐 12.6.0-play：混淆、防护与遥测的拆解笔记
       url: https://www.52pojie.cn/thread-2139716-1-1.html
-    - author: hoshu
-      release_time: 2026.11.24 17:29:00
-      title: 某网易ai逆向战利品分享好，格斗游戏
-      url: https://www.52pojie.cn/thread-2139488-1-1.html
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: she.
+      release_time: 2026.12.26 19:11:40
+      title: '[原创]  iOS 设备信息收集与风控（一）：硬件时间参数、设备标识与卸载重装关联'
+      url: https://bbs.kanxue.com/thread-294031.htm
+    - author: 太岁又沐风
+      release_time: 2026.12.26 18:25:37
+      title: '[原创]AI 逆向实战：某购物 App 10.70.20 libsgmainso.so 的 x-sign / x-mini-wua /
+        x-sgext 与设备注册全链路纯算法还原'
+      url: https://bbs.kanxue.com/thread-294028.htm
     - author: 太岁又沐风
       release_time: 2026.12.26 13:28:09
       title: '[原创]新的2027年如何学会AI逆向分析复杂目标'
@@ -482,14 +491,6 @@
       release_time: 2026.12.16 16:45:16
       title: '[分享]内核trace开源'
       url: https://bbs.kanxue.com/thread-293912.htm
-    - author: 我是七叔
-      release_time: 2026.12.16 15:49:11
-      title: '[原创]App Attest 底层原理分析（一）功能实现与调用链路'
-      url: https://bbs.kanxue.com/thread-293911.htm
-    - author: Sping__
-      release_time: 2026.12.16 11:09:38
-      title: 调用数据 API 的工程实践：重试、限流、缓存与余额对账
-      url: https://blog.csdn.net/weixin_46874932/article/details/172550698
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
