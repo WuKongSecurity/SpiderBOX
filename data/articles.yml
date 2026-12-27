@@ -247,6 +247,10 @@
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
+    - author: '13955925361'
+      release_time: 2026.12.27 14:25:00
+      title: Python纯协议还原 OSChina 登录页百度挂绳滑块验证码
+      url: https://www.52pojie.cn/thread-2144718-1-1.html
     - author: kuank
       release_time: 2026.12.26 16:46:00
       title: AI自动化网站渗透攻击的一次分享
@@ -363,13 +367,13 @@
       release_time: 2026.11.26 12:23:00
       title: '[iOS]Surge 6的逆向分析'
       url: https://www.52pojie.cn/thread-2139796-1-1.html
-    - author: lwxl
-      release_time: 2026.11.25 22:43:00
-      title: 逆向破解 椒盐音乐 12.6.0-play：混淆、防护与遥测的拆解笔记
-      url: https://www.52pojie.cn/thread-2139716-1-1.html
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: scllqk
+      release_time: 2026.12.27 10:08:11
+      title: '[原创]古法逆向：从使用ebpf追踪和kpm模块绕过某加固企业壳的LSPosed检测到成为真正的小丑'
+      url: https://bbs.kanxue.com/thread-294037.htm
     - author: she.
       release_time: 2026.12.26 19:11:40
       title: '[原创]  iOS 设备信息收集与风控（一）：硬件时间参数、设备标识与卸载重装关联'
@@ -487,10 +491,6 @@
       release_time: 2026.12.16 18:58:48
       title: '[原创]给 Android 组件通信“抓包改包”：基于 Frida 的 Intent / ContentProvider 运行时拦截与重放'
       url: https://bbs.kanxue.com/thread-293915.htm
-    - author: Yangser
-      release_time: 2026.12.16 16:45:16
-      title: '[分享]内核trace开源'
-      url: https://bbs.kanxue.com/thread-293912.htm
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
