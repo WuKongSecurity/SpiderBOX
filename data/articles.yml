@@ -1,6 +1,10 @@
 - icon: fas fa-list
   list:
   - links:
+    - author: 一只勇敢的小佳
+      release_time: 2026.12.27 20:44:54
+      title: 无痕hook超级工具（临时root也可用）
+      url: https://www.bilibili.com/video/BV1NT2JzAESd
     - author: 如意-AI浏览器开发
       release_time: 2026.12.23 18:05:30
       title: 安卓APK指纹浏览器开发教程
@@ -117,13 +121,29 @@
       release_time: 2026.11.10 13:25:19
       title: 基于linker的so加固-linker的作用
       url: https://www.bilibili.com/video/BV1coWT6DEUM
-    - author: EithanSolace
-      release_time: 2026.11.10 08:00:00
-      title: 密码学补完计划[第五十期] DSA
-      url: https://www.bilibili.com/video/BV1LWWN6vEnQ
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: 上海电特安隐私安全运营技术
+      release_time: 2026.12.27 22:00:00
+      title: r0browser cli上线，pip/npm/Playwright/Puppeteer原生支持～！
+      url: https://mp.weixin.qq.com/s?__biz=Mzg3NTYyMDcwNw==&mid=2247486370&idx=1&sn=fbcde3871cbc75ce8c5d58544b51b664
+    - author: 上海电特安隐私安全运营技术
+      release_time: 2026.12.27 22:00:00
+      title: 深圳线下闭门《海外高级隐私安全环境模拟课》开始报名
+      url: https://mp.weixin.qq.com/s?__biz=Mzg3NTYyMDcwNw==&mid=2247486370&idx=2&sn=074326737414154ae20727abfa98089d
+    - author: 上海电特安隐私安全运营技术
+      release_time: 2026.12.27 22:00:00
+      title: AI逆向：10.AI祈福系列：大许愿时代
+      url: https://mp.weixin.qq.com/s?__biz=Mzg3NTYyMDcwNw==&mid=2247486370&idx=3&sn=fd77be1dd7dacc282e97b7cff7e01397
+    - author: 矛和盾的故事
+      release_time: 2026.12.27 12:00:00
+      title: AI 时代的端上代码保护：从 VMP 逆向实测到可信执行芯片设想
+      url: https://mp.weixin.qq.com/s?__biz=MzU3MDc0MTY1MA==&mid=2247484220&idx=1&sn=d72a7b2e31d347ba1b118663bc825177
+    - author: 小伍哥聊风控
+      release_time: 2026.12.27 11:39:13
+      title: 常驻型智能体（always-on agents）出现，AI替代风控人员指日可待了
+      url: https://mp.weixin.qq.com/s?__biz=MzA4OTAwMjY2Nw==&mid=2650197301&idx=1&sn=06e729b8d0131252eaf98b989babc14d
     - author: 吴见午
       release_time: 2026.12.25 21:53:49
       title: 某民营银行把 29 项生产配置锁进自研 SM4，dalvikvm 十分钟全解开
@@ -224,26 +244,6 @@
       release_time: 2026.12.23 11:06:05
       title: 我用AI小改智伴1x机器人
       url: https://mp.weixin.qq.com/s?__biz=MzI4NTE1NDMwMA==&mid=2247485412&idx=1&sn=b308f054fb8e6bf18560cec011c1a7dd
-    - author: 软件安全与逆向分析
-      release_time: 2026.12.23 10:54:29
-      title: 做了个蓝莓-视窗通把苹果的窗口缩放体验完美带到Windows与安卓
-      url: https://mp.weixin.qq.com/s?__biz=MzU3MTY5MzQxMA==&mid=2247485584&idx=1&sn=481226fd83638c9fd07904f28b21703a
-    - author: Coder小Q
-      release_time: 2026.12.23 08:30:00
-      title: 【杂谈】Claude 禁止密码(数学)研究之后，放出一系列密码研究内容
-      url: https://mp.weixin.qq.com/s?__biz=MzUwOTc3MTQyNg==&mid=2247498432&idx=1&sn=2ac1e26e20c8767e1ebc8b9c25d62c2c
-    - author: 二进制磨剑
-      release_time: 2026.12.22 21:52:25
-      title: MIM（MiniMax internal model） 在最新 IDA Pro 中发现多个任意代码执行漏洞
-      url: https://mp.weixin.qq.com/s?__biz=MzI1Mjk2MTM1OQ==&mid=2247486210&idx=1&sn=ee9c8c013da753180d29c87a867bd67a
-    - author: Coder小Q
-      release_time: 2026.12.22 20:00:00
-      title: 【杂谈】Claude 继限制密码分析之后，限制数学能力的研究
-      url: https://mp.weixin.qq.com/s?__biz=MzUwOTc3MTQyNg==&mid=2247498424&idx=1&sn=e758b868e6825e72d75b21741b0b31af
-    - author: ai辅助逆向手记
-      release_time: 2026.12.22 19:05:11
-      title: 03｜手指在晃，reply.y 为什么没跟着动
-      url: https://mp.weixin.qq.com/s?__biz=MzkxMzMxMjM0Ng==&mid=2247483942&idx=1&sn=62aed37417f191e715ff1aaf92533b67
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
@@ -370,6 +370,10 @@
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: wx_插曲
+      release_time: 2026.12.27 17:40:50
+      title: Appdome分析
+      url: https://bbs.kanxue.com/thread-294046.htm
     - author: scllqk
       release_time: 2026.12.27 10:08:11
       title: '[原创]古法逆向：从使用ebpf追踪和kpm模块绕过某加固企业壳的LSPosed检测到成为真正的小丑'
@@ -487,10 +491,6 @@
       release_time: 2026.12.16 22:29:19
       title: '[原创] 基于支配关系和DFS对有环JS状态机控制流的还原'
       url: https://bbs.kanxue.com/thread-293917.htm
-    - author: frankheat
-      release_time: 2026.12.16 18:58:48
-      title: '[原创]给 Android 组件通信“抓包改包”：基于 Frida 的 Intent / ContentProvider 运行时拦截与重放'
-      url: https://bbs.kanxue.com/thread-293915.htm
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
