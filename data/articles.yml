@@ -370,6 +370,10 @@
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: 棕熊
+      release_time: 2026.12.28 10:03:42
+      title: '[原创]后AI时代-我在攻防两端的半年与下一站'
+      url: https://bbs.kanxue.com/thread-294056.htm
     - author: wx_插曲
       release_time: 2026.12.27 17:40:50
       title: Appdome分析
@@ -487,10 +491,6 @@
       release_time: 2026.12.17 12:07:37
       title: '[原创]一种更优的SELinux隐藏实现方式：avc_denied+劫持策略写入'
       url: https://bbs.kanxue.com/thread-293924.htm
-    - author: 90岁糖果超甜
-      release_time: 2026.12.16 22:29:19
-      title: '[原创] 基于支配关系和DFS对有环JS状态机控制流的还原'
-      url: https://bbs.kanxue.com/thread-293917.htm
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
