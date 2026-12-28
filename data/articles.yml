@@ -247,10 +247,26 @@
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
+    - author: zhugeshi
+      release_time: 2026.12.28 16:11:00
+      title: 过某密加固企业版 frida 检测分析记录
+      url: https://www.52pojie.cn/thread-2144882-1-1.html
+    - author: Sound
+      release_time: 2026.12.28 03:14:00
+      title: 爱猫梆梆加固APK环境检测绕过+内存Patch
+      url: https://www.52pojie.cn/thread-2144774-1-1.html
+    - author: XiaoYangTech
+      release_time: 2026.12.27 18:02:00
+      title: 一场迟到五年的"审判"：AI逆向《摸摸鱼》Phantom + Mira 虚拟化体系
+      url: https://www.52pojie.cn/thread-2144747-1-1.html
     - author: '13955925361'
       release_time: 2026.12.27 14:25:00
       title: Python纯协议还原 OSChina 登录页百度挂绳滑块验证码
       url: https://www.52pojie.cn/thread-2144718-1-1.html
+    - author: 006lp
+      release_time: 2026.12.26 22:56:00
+      title: 逆向解析 ColorOS 离线号码库 (四)：17.6.0 复盘、两处官方 Bug 与纯 Python 离线实现
+      url: https://www.52pojie.cn/thread-2144657-1-1.html
     - author: kuank
       release_time: 2026.12.26 16:46:00
       title: AI自动化网站渗透攻击的一次分享
@@ -351,29 +367,25 @@
       release_time: 2026.11.29 15:09:00
       title: 逆向某咔APP二次元图片下载
       url: https://www.52pojie.cn/thread-2140244-1-1.html
-    - author: haojiguang
-      release_time: 2026.11.29 13:59:00
-      title: 代理全灭、Frida 被秒、改包被咬——最后用 Linux 内核自带的 uprobe 把 Flutter ...
-      url: https://www.52pojie.cn/thread-2140233-1-1.html
-    - author: lwxl
-      release_time: 2026.11.28 07:18:00
-      title: Felicity 音乐播放器破解链路分析与修复建议
-      url: https://www.52pojie.cn/thread-2140078-1-1.html
-    - author: hoshu
-      release_time: 2026.11.26 17:42:00
-      title: 转转逆向分享git项目缓发
-      url: https://www.52pojie.cn/thread-2139849-1-1.html
-    - author: HackXK
-      release_time: 2026.11.26 12:23:00
-      title: '[iOS]Surge 6的逆向分析'
-      url: https://www.52pojie.cn/thread-2139796-1-1.html
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: zhugeshi
+      release_time: 2026.12.28 16:05:16
+      title: '[原创]过某密加固企业版 frida 检测分析记录'
+      url: https://bbs.kanxue.com/thread-294060.htm
+    - author: 太岁又沐风
+      release_time: 2026.12.28 15:57:16
+      title: '[原创][原创]AI 逆向实战：某购物 App（iOS）anti-token、设备注册meta_info （外层，不含p*）分析'
+      url: https://bbs.kanxue.com/thread-294059.htm
     - author: 棕熊
       release_time: 2026.12.28 10:03:42
       title: '[原创]后AI时代-我在攻防两端的半年与下一站'
       url: https://bbs.kanxue.com/thread-294056.htm
+    - author: 哈哈嘿
+      release_time: 2026.12.28 09:37:24
+      title: '[原创]新人请多指教'
+      url: https://bbs.kanxue.com/thread-294052.htm
     - author: wx_插曲
       release_time: 2026.12.27 17:40:50
       title: Appdome分析
@@ -479,18 +491,6 @@
       release_time: 2026.12.18 10:44:01
       title: '[原创]基于Android Linker的so加固'
       url: https://bbs.kanxue.com/thread-293931.htm
-    - author: 大胖狗
-      release_time: 2026.12.17 22:30:54
-      title: '[原创]记一次小白的首次实战 某瓣APP过frida检测'
-      url: https://bbs.kanxue.com/thread-293930.htm
-    - author: 小堆
-      release_time: 2026.12.17 15:17:56
-      title: '[原创]许愿式逆向 - 以某票务APP为例'
-      url: https://bbs.kanxue.com/thread-293926.htm
-    - author: Lun_OS
-      release_time: 2026.12.17 12:07:37
-      title: '[原创]一种更优的SELinux隐藏实现方式：avc_denied+劫持策略写入'
-      url: https://bbs.kanxue.com/thread-293924.htm
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
