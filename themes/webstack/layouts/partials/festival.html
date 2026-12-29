@@ -25,8 +25,8 @@
             const beijing = new Date(now + 8 * 3600000);
             const date = beijing.toISOString().slice(0, 10);
             const md = date.slice(5);
-            if (md >= '12-01' && md <= '12-30') return 'christmas';
-            if (md === '12-31') return 'spring';
+            if (md >= '12-15' && md <= '12-27') return 'christmas';
+            if (md >= '12-28') return 'spring';
 
             const month = beijing.getUTCMonth() + 1;
             if (month > 3) return 'off';
