@@ -124,6 +124,30 @@
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: 轩辕的编程宇宙
+      release_time: 2026.12.29 10:37:23
+      title: 我让GPT输出“一本道高清无码”，结果差点没绷住···
+      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507417&idx=1&sn=849ef66bcd10f5e7d14e4fa039fde88d
+    - author: 沐阳逆向与AI学习
+      release_time: 2026.12.29 10:03:58
+      title: 装在 Claude 里的“暗箱体检机”：153 次系统查询、扫 7890 端口，曝光 33 小时后官方连夜删了
+      url: https://mp.weixin.qq.com/s?__biz=MzI2Mzk4MjczMQ==&mid=2247484815&idx=1&sn=cdbc900e4c1a1167bbc7f074d723322a
+    - author: 逆向有你
+      release_time: 2026.12.29 09:34:51
+      title: 安卓逆向 -- 王者营地userId和token抓包获取
+      url: https://mp.weixin.qq.com/s?__biz=MzA4MzgzNTU5MA==&mid=2652042357&idx=1&sn=e1b54301a9715bc402b1da768a7b8ecf
+    - author: 爬虫逆向技术栈
+      release_time: 2026.12.28 18:22:57
+      title: hitcronet基于Cronet的tls指纹库
+      url: https://mp.weixin.qq.com/s?__biz=Mzk0MjM5MTU3Ng==&mid=2247484049&idx=1&sn=821d5f86ab95c525214c9b64ea3b6755
+    - author: R逆向
+      release_time: 2026.12.28 16:00:19
+      title: AI 逆向实战：某购物 App（iOS）请求签名、anti-token、设备注册meta_info （外层）分析
+      url: https://mp.weixin.qq.com/s?__biz=Mzg4MjY3NjA3Mw==&mid=2247483978&idx=1&sn=60bb5b45e05bb32e1695747eff246200
+    - author: 逆向有你
+      release_time: 2026.12.28 11:18:14
+      title: JS逆向 -- 某平台签到全流程抓包分析
+      url: https://mp.weixin.qq.com/s?__biz=MzA4MzgzNTU5MA==&mid=2652042351&idx=1&sn=1726875df7444b6b9627d41bd13b4de8
     - author: 上海电特安隐私安全运营技术
       release_time: 2026.12.27 22:00:00
       title: r0browser cli上线，pip/npm/Playwright/Puppeteer原生支持～！
@@ -152,6 +176,10 @@
       release_time: 2026.12.25 20:13:51
       title: 纯 Go 实现 iOS App Store 全协议与 FairPlay 离线ipa砸壳
       url: https://mp.weixin.qq.com/s?__biz=MzI4NTE1NDMwMA==&mid=2247485419&idx=1&sn=236177342ec505dc23c815f8399e358f
+    - author: 沐阳逆向与AI学习
+      release_time: 2026.12.25 15:25:30
+      title: 安卓/iOS 60帧同屏 + 全协议抓包 + AI 自动
+      url: https://mp.weixin.qq.com/s?__biz=MzI2Mzk4MjczMQ==&mid=2247484782&idx=1&sn=b04794c25d23303fc146cba6fc33ccd4
     - author: 沐阳逆向与AI学习
       release_time: 2026.12.25 11:58:57
       title: 安卓/iOS 60帧同屏 + 全协议抓包 + AI 自动还原签名！我做的逆向工作台今天正式发布
@@ -216,34 +244,6 @@
       release_time: 2026.12.23 19:47:43
       title: 04｜同一部手机，为什么有两套方向数据
       url: https://mp.weixin.qq.com/s?__biz=MzkxMzMxMjM0Ng==&mid=2247483947&idx=1&sn=03219d3862a64a36e818493c1ab3dc67
-    - author: 吴见午
-      release_time: 2026.12.23 18:31:42
-      title: 拆了 11 个 App 的 WebView：四层攻击面与端到端验证
-      url: https://mp.weixin.qq.com/s?__biz=MzI5NDkwNTAyOQ==&mid=2247484936&idx=1&sn=3ae219a3a38adcd738348aff324a5abb
-    - author: 爬虫逆向小林哥
-      release_time: 2026.12.23 18:27:00
-      title: 腾*防水墙 tdc.js 纯算分析
-      url: https://mp.weixin.qq.com/s?__biz=MzU4MDY4ODU2MA==&mid=2247487457&idx=1&sn=9572e348f2e0702a1de238c67d3eb5cc
-    - author: 个人信息与数据保护实务评论
-      release_time: 2026.12.23 16:29:52
-      title: 非法获取逾6亿条公民个人信息并出售获利，汨罗法院认定构成侵犯公民个人信息罪
-      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521419&idx=1&sn=90a92a12c82a07241d1ef2528ab0a754
-    - author: 当爬虫遇到逆向
-      release_time: 2026.12.23 16:22:12
-      title: 【AI逆向】某薯的shield（没有手搓激情版）
-      url: https://mp.weixin.qq.com/s?__biz=Mzg4MjE4NzA5NA==&mid=2247483953&idx=1&sn=3fb15a4c7221b57dd72c73105e925928
-    - author: 毫不犹豫使用AI逆向
-      release_time: 2026.12.23 14:35:19
-      title: ali 直滑x5sec 逆向协议分析
-      url: https://mp.weixin.qq.com/s?__biz=Mzg4NDU4MDY3Nw==&mid=2247484070&idx=1&sn=897d8b2d9993a897b2742cbfd566003a
-    - author: 逆向有你
-      release_time: 2026.12.23 14:16:16
-      title: 保安三班倒还看不过来，月底水电费又对不上账？延凡科技智慧园区平台，让园区管理一屏统览
-      url: https://mp.weixin.qq.com/s?__biz=MzA4MzgzNTU5MA==&mid=2652042340&idx=1&sn=7556cd7ea8d62381dd95417c0f7b220a
-    - author: 小白技术社
-      release_time: 2026.12.23 11:06:05
-      title: 我用AI小改智伴1x机器人
-      url: https://mp.weixin.qq.com/s?__biz=MzI4NTE1NDMwMA==&mid=2247485412&idx=1&sn=b308f054fb8e6bf18560cec011c1a7dd
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
@@ -370,6 +370,14 @@
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: Elenia
+      release_time: 2026.12.29 11:17:02
+      title: '[原创]微信聊天记录删了真的就找不到了吗？'
+      url: https://bbs.kanxue.com/thread-294069.htm
+    - author: babyfox
+      release_time: 2026.12.29 10:55:00
+      title: '[原创]个人如何提升金融资产安全性'
+      url: https://bbs.kanxue.com/thread-294068.htm
     - author: lbwnb_nblbw
       release_time: 2026.12.29 01:29:08
       title: '[下载]DexObfuscator - Android apk dex 混淆工具开源'
@@ -483,14 +491,6 @@
       release_time: 2026.12.19 18:59:27
       title: '[原创]某洲游戏辅助八宝洲详细原理剖析'
       url: https://bbs.kanxue.com/thread-293948.htm
-    - author: mb_adiebzjv
-      release_time: 2026.12.19 10:16:17
-      title: '[讨论]大家ai都用到什么程度了？'
-      url: https://bbs.kanxue.com/thread-293944.htm
-    - author: iskoishi
-      release_time: 2026.12.18 21:22:09
-      title: '[原创]​从一张主题到内核任意读写：HyperOS 4.0.36（madrid）全链静态分析'
-      url: https://bbs.kanxue.com/thread-293940.htm
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
