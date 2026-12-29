@@ -1214,6 +1214,10 @@
           logo: github.png
           url: https://github.com/2833844911/cyCronet
           description: Python 库，作者陈不不，基于 cronet，彻底完整模拟谷歌浏览器请求协议指纹，没有任何检测点，可自定义 tls 套件，设置代理，使用方式和 requests 类似
+        - title: hitcronet
+          logo: github.png
+          url: https://github.com/Mrkeras/hitcronet
+          description: Python 库，基于 Chromium Cronet 的 Python HTTP 客户端：同步/异步、代理、WebSocket、TLS/HTTP2 指纹
         - title: requests
           logo: github.png
           url: https://github.com/wangluozhe/requests
@@ -1242,6 +1246,10 @@
           logo: CycleTLS.jpg
           url: https://github.com/Danny-Dasilva/CycleTLS
           description: Golang 和 Node 库，模拟 TLS/JA3/JA4 指纹，支持 HTTP/3 和 QUIC，支持 WebSocket
+        - title: hitcronet-node
+          logo: github.png
+          url: https://github.com/Mrkeras/hitcronet-node
+          description: Node 库，基于 Chromium Cronet 的 Node.js HTTP 客户端：Promise/Session、流式、上传、代理、WebSocket、TLS/HTTP/2 指纹
         - title: hellojs
           logo: github.png
           url: https://github.com/unreleased/hellojs
