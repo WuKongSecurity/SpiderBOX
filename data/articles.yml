@@ -124,6 +124,22 @@
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: 进击的HACK
+      release_time: 2026.12.29 18:54:51
+      title: 面向 DeepSeek Harness 的黑板驱动型蜂群安全插件
+      url: https://mp.weixin.qq.com/s?__biz=MzkxNjMwNDUxNg==&mid=2247490546&idx=1&sn=e4182a5e1ff5b3f455f62a9184b78447
+    - author: 个人信息与数据保护实务评论
+      release_time: 2026.12.29 16:55:22
+      title: 工信部通报41款APP及SDK存在侵害用户权益行为
+      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521430&idx=1&sn=d6cff8022e31a77b19610729abad599f
+    - author: 个人信息与数据保护实务评论
+      release_time: 2026.12.29 16:55:22
+      title: 江苏发布2026年度网络与数据安全执法典型案例
+      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521430&idx=2&sn=86a7a844af6fa4fb9b1fa30ab106e8d5
+    - author: coderwhy
+      release_time: 2026.12.29 16:00:00
+      title: AI时代-程序员到底应该学什么？- coderwhy
+      url: https://mp.weixin.qq.com/s?__biz=Mzg5MDAzNzkwNA==&mid=2247490778&idx=1&sn=7df3cde3252595c0d39e905082b950f6
     - author: 轩辕的编程宇宙
       release_time: 2026.12.29 10:37:23
       title: 我让GPT输出“一本道高清无码”，结果差点没绷住···
@@ -228,25 +244,17 @@
       release_time: 2026.12.24 11:12:00
       title: 新版0.3.1 tls-profile requests补丁库 支持免编译自定义TLS 指纹
       url: https://mp.weixin.qq.com/s?__biz=MzY4ODI4MzQwNQ==&mid=2247483997&idx=1&sn=871b7e2925d93ce97db4a3a888949c9e
-    - author: 软件安全与逆向分析
-      release_time: 2026.12.24 01:04:00
-      title: 做了个猕猴桃-专为本地文件浏览与终端访问而生的访达通
-      url: https://mp.weixin.qq.com/s?__biz=MzU3MTY5MzQxMA==&mid=2247485581&idx=1&sn=e24043d41e498749530719f74a0ef4b0
-    - author: R逆向
-      release_time: 2026.12.23 22:43:15
-      title: ios27.3.1以下老设备一键抓包 凭据可被窃取
-      url: https://mp.weixin.qq.com/s?__biz=Mzg4MjY3NjA3Mw==&mid=2247483948&idx=1&sn=5450c6756932d34679ecd02e868bf9ae
-    - author: R逆向
-      release_time: 2026.12.23 21:36:06
-      title: AI 逆向实战：某短视频 App sig、__NS_sig3 与 __NS_xfalcon 签名还原
-      url: https://mp.weixin.qq.com/s?__biz=Mzg4MjY3NjA3Mw==&mid=2247483942&idx=1&sn=665090e6b188d2c1c585e87196141170
-    - author: ai辅助逆向手记
-      release_time: 2026.12.23 19:47:43
-      title: 04｜同一部手机，为什么有两套方向数据
-      url: https://mp.weixin.qq.com/s?__biz=MzkxMzMxMjM0Ng==&mid=2247483947&idx=1&sn=03219d3862a64a36e818493c1ab3dc67
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
+    - author: '13955925361'
+      release_time: 2026.12.29 16:36:00
+      title: 阿里V2 集蜂云纯算
+      url: https://www.52pojie.cn/thread-2145066-1-1.html
+    - author: xiqing
+      release_time: 2026.12.29 01:31:00
+      title: iOS 设备信息收集与风控（一）：硬件时间参数、设备标识与卸载重装关联
+      url: https://www.52pojie.cn/thread-2144957-1-1.html
     - author: zhugeshi
       release_time: 2026.12.28 16:11:00
       title: 过某密加固企业版 frida 检测分析记录
@@ -359,17 +367,13 @@
       release_time: 2026.12.05 16:26:00
       title: 安卓apk手动插桩
       url: https://www.52pojie.cn/thread-2141251-1-1.html
-    - author: zhuchkkll
-      release_time: 2026.12.02 13:20:00
-      title: 逆向 WebView类型  某COS APP
-      url: https://www.52pojie.cn/thread-2140750-1-1.html
-    - author: zhuchkkll
-      release_time: 2026.11.29 15:09:00
-      title: 逆向某咔APP二次元图片下载
-      url: https://www.52pojie.cn/thread-2140244-1-1.html
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: 鸡小葵
+      release_time: 2026.12.29 15:24:25
+      title: '[原创]X安卓登录失败逆向分析与绕过.md'
+      url: https://bbs.kanxue.com/thread-294071.htm
     - author: Elenia
       release_time: 2026.12.29 11:17:02
       title: '[原创]微信聊天记录删了真的就找不到了吗？'
@@ -378,6 +382,10 @@
       release_time: 2026.12.29 10:55:00
       title: '[原创]个人如何提升金融资产安全性'
       url: https://bbs.kanxue.com/thread-294068.htm
+    - author: 哈哈嘿
+      release_time: 2026.12.29 09:49:05
+      title: '[原创]新人请多指教'
+      url: https://bbs.kanxue.com/thread-294067.htm
     - author: lbwnb_nblbw
       release_time: 2026.12.29 01:29:08
       title: '[下载]DexObfuscator - Android apk dex 混淆工具开源'
@@ -483,14 +491,6 @@
       release_time: 2026.12.20 03:47:49
       title: Android ARM64 原生 ELF64 防逆向与 4KB 对齐工程笔记（附 ZeroDomain-ARM64.elf 公开样本交流）
       url: https://bbs.kanxue.com/thread-293951.htm
-    - author: Elenia
-      release_time: 2026.12.19 19:41:32
-      title: Android 12–16 非 Root 多通道同源虚拟定位实现记录
-      url: https://bbs.kanxue.com/thread-293949.htm
-    - author: ODcat
-      release_time: 2026.12.19 18:59:27
-      title: '[原创]某洲游戏辅助八宝洲详细原理剖析'
-      url: https://bbs.kanxue.com/thread-293948.htm
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
