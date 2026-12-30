@@ -1,6 +1,10 @@
 - icon: fas fa-list
   list:
   - links:
+    - author: Breeze_122134
+      release_time: 2026.12.30 18:13:05
+      title: 腾讯天御滑块
+      url: https://www.bilibili.com/video/BV1sV2yzNEyM
     - author: 冷月不是程序员
       release_time: 2026.12.29 00:39:07
       title: 本地模型能拆解JSVMP吗？一个视频告诉你
@@ -117,13 +121,25 @@
       release_time: 2026.11.14 10:53:37
       title: 【鱼神插件1.3.0】-以头脑风暴的方式用AI写代码。
       url: https://www.bilibili.com/video/BV1wZWC6dEoT
-    - author: 风华Ahu
-      release_time: 2026.11.11 02:49:40
-      title: fhv8库3分钟速通kasada！
-      url: https://www.bilibili.com/video/BV1maWG6GEZo
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: 毫不犹豫使用AI逆向
+      release_time: 2026.12.30 16:58:31
+      title: IPAD企微 群管理业务 协议实现
+      url: https://mp.weixin.qq.com/s?__biz=Mzg4NDU4MDY3Nw==&mid=2247484080&idx=1&sn=289c70ec6e20722cc4b0d5b8ef888f19
+    - author: 个人信息与数据保护实务评论
+      release_time: 2026.12.30 16:19:39
+      title: 银企直联遭AI攻击，公安部提示加强网络安全防护
+      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521438&idx=1&sn=f592b8fbdc902cbe4017f45a6567e461
+    - author: 个人信息与数据保护实务评论
+      release_time: 2026.12.30 16:19:39
+      title: 日本政府系统遭网络攻击，约6.1万条个人信息泄露
+      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521438&idx=2&sn=f2bba411b456bd5b72fdcbb65ba7d570
+    - author: 极验
+      release_time: 2026.12.30 16:00:00
+      title: 2027业务安全前瞻：Agent自动化再进一步，业务安全如何应对？
+      url: https://mp.weixin.qq.com/s?__biz=MzI2MDE5MTQxNg==&mid=2649725003&idx=1&sn=682d665f371d205568a3abbf1cc873a8
     - author: 小白技术社
       release_time: 2026.12.30 14:02:28
       title: 在 Mac 上原生跑起鸿蒙 NEXT 应用（微信、小游戏、抖音、高德实测）
@@ -228,22 +244,6 @@
       release_time: 2026.12.24 20:50:25
       title: AI 逆向实战：某本地生活 App mtgsig 签名与 DFP 指纹全链路还原
       url: https://mp.weixin.qq.com/s?__biz=Mzg4MjY3NjA3Mw==&mid=2247483961&idx=1&sn=25e10b57453b3d4ba3d53b244c4afa89
-    - author: 吴见午
-      release_time: 2026.12.24 18:08:34
-      title: 把银行 H5 离线包协议搬到 PC 上跑通：屹通信封五步复现
-      url: https://mp.weixin.qq.com/s?__biz=MzI5NDkwNTAyOQ==&mid=2247484941&idx=1&sn=1fbf2d5cd247b6cfcbf1bbc60750e95c
-    - author: 个人信息与数据保护实务评论
-      release_time: 2026.12.24 16:29:49
-      title: 劳力士向中国用户发出数据泄露通知，涉及姓名、身份证号码、婚姻状况
-      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521423&idx=1&sn=6e0541b93ac2c0e9c0438d93a93dec11
-    - author: 个人信息与数据保护实务评论
-      release_time: 2026.12.24 16:29:49
-      title: 戴尔在韩因泄漏1.6万名客户个人信息被罚约318万元
-      url: https://mp.weixin.qq.com/s?__biz=MzI1ODY3NDk2Nw==&mid=2247521423&idx=2&sn=10065bc1dd6c5fab091424269a98d7fd
-    - author: 极验
-      release_time: 2026.12.24 16:00:00
-      title: 几十元收购的账号，如何为黑产带来近百万非法收益？
-      url: https://mp.weixin.qq.com/s?__biz=MzI2MDE5MTQxNg==&mid=2649724975&idx=1&sn=6d160a51e2f917e3ca83d069160e9d64
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
@@ -370,6 +370,18 @@
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: 幻鳕
+      release_time: 2026.12.30 17:33:08
+      title: '[原创]从 Google Play Integrity 到移动端设备可信认证：挑战-应答机制设计与实践'
+      url: https://bbs.kanxue.com/thread-294095.htm
+    - author: 幻鳕
+      release_time: 2026.12.30 17:11:04
+      title: '[原创]Android 网络抓包技术进阶：从自建 Demo 逐层绕过 HTTPS 防护与证书绑定'
+      url: https://bbs.kanxue.com/thread-294093.htm
+    - author: 幻鳕
+      release_time: 2026.12.30 16:37:01
+      title: '[原创] Android 网络抓包原理'
+      url: https://bbs.kanxue.com/thread-294090.htm
     - author: 鸡小葵
       release_time: 2026.12.29 15:24:25
       title: '[原创]X安卓登录失败逆向分析与绕过.md'
@@ -479,18 +491,6 @@
       release_time: 2026.12.21 14:48:36
       title: 针对app风控keybox设备大佬们是怎么解决的 能不能解决这些
       url: https://bbs.kanxue.com/thread-293964.htm
-    - author: 太岁又沐风
-      release_time: 2026.12.20 14:16:18
-      title: '[原创]AOSP 云手机五套检测实现：身份一致性、渲染环境与 KeyBox 证书链'
-      url: https://bbs.kanxue.com/thread-293954.htm
-    - author: iskoishi
-      release_time: 2026.12.20 12:28:19
-      title: '[原创]HyperOS 4.0.36 的 AOD：第二个 MAML，和一条不走主题的投递'
-      url: https://bbs.kanxue.com/thread-293953.htm
-    - author: mb_dqmjfdvn
-      release_time: 2026.12.20 03:47:49
-      title: Android ARM64 原生 ELF64 防逆向与 4KB 对齐工程笔记（附 ZeroDomain-ARM64.elf 公开样本交流）
-      url: https://bbs.kanxue.com/thread-293951.htm
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
