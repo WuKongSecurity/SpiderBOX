@@ -124,6 +124,18 @@
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: 小白技术社
+      release_time: 2026.12.30 14:02:28
+      title: 在 Mac 上原生跑起鸿蒙 NEXT 应用（微信、小游戏、抖音、高德实测）
+      url: https://mp.weixin.qq.com/s?__biz=MzI4NTE1NDMwMA==&mid=2247485444&idx=1&sn=c2559f5db46f434432ffe5db6c70ce44
+    - author: 轩辕的编程宇宙
+      release_time: 2026.12.30 11:20:13
+      title: Google旗舰级模型疑似被盗，冲到开源榜前两名了！
+      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507427&idx=1&sn=d1389a139e4c5e528f859d1fa3d225f4
+    - author: 沐阳逆向与AI学习
+      release_time: 2026.12.30 11:10:17
+      title: 一大早刷屏说谷歌 Hydrogen 和 Carbon 权重被偷了，我去翻了下原件
+      url: https://mp.weixin.qq.com/s?__biz=MzI2Mzk4MjczMQ==&mid=2247484835&idx=1&sn=d476dc5ae2a43678c612891369b8e808
     - author: 进击的HACK
       release_time: 2026.12.29 18:54:51
       title: 面向 DeepSeek Harness 的黑板驱动型蜂群安全插件
@@ -144,6 +156,10 @@
       release_time: 2026.12.29 10:37:23
       title: 我让GPT输出“一本道高清无码”，结果差点没绷住···
       url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507417&idx=1&sn=849ef66bcd10f5e7d14e4fa039fde88d
+    - author: 沐阳逆向与AI学习
+      release_time: 2026.12.29 10:24:18
+      title: 装在 Claude 里的“暗箱体检机”：153 次系
+      url: https://mp.weixin.qq.com/s?__biz=MzI2Mzk4MjczMQ==&mid=2247484823&idx=1&sn=e7f6130a3d2834befd1c4d7124e8ed27
     - author: 沐阳逆向与AI学习
       release_time: 2026.12.29 10:03:58
       title: 装在 Claude 里的“暗箱体检机”：153 次系统查询、扫 7890 端口，曝光 33 小时后官方连夜删了
@@ -184,6 +200,10 @@
       release_time: 2026.12.27 11:39:13
       title: 常驻型智能体（always-on agents）出现，AI替代风控人员指日可待了
       url: https://mp.weixin.qq.com/s?__biz=MzA4OTAwMjY2Nw==&mid=2650197301&idx=1&sn=06e729b8d0131252eaf98b989babc14d
+    - author: 小白技术社
+      release_time: 2026.12.26 16:20:56
+      title: 巨魔/逆向党必备！全自动 iOS 在线砸壳站来了：支持国区/美区等，秒传库不限量白嫖！
+      url: https://mp.weixin.qq.com/s?__biz=MzI4NTE1NDMwMA==&mid=2247485427&idx=1&sn=658bb3fe65c2c37f0ee047f57cb5c1be
     - author: 吴见午
       release_time: 2026.12.25 21:53:49
       title: 某民营银行把 29 项生产配置锁进自研 SM4，dalvikvm 十分钟全解开
@@ -224,26 +244,6 @@
       release_time: 2026.12.24 16:00:00
       title: 几十元收购的账号，如何为黑产带来近百万非法收益？
       url: https://mp.weixin.qq.com/s?__biz=MzI2MDE5MTQxNg==&mid=2649724975&idx=1&sn=6d160a51e2f917e3ca83d069160e9d64
-    - author: 沐阳逆向与AI学习
-      release_time: 2026.12.24 11:52:29
-      title: 建议尽快升级！苹果全系紧急修复高危漏洞 C
-      url: https://mp.weixin.qq.com/s?__biz=MzI2Mzk4MjczMQ==&mid=2247484761&idx=1&sn=85a7b21dc6c5868b7bfdd034a5a7ca86
-    - author: 沐阳逆向与AI学习
-      release_time: 2026.12.24 11:47:45
-      title: 建议尽快升级！苹果全系紧急修复高危漏洞 CVE-2026-114015，普通用户必看指南
-      url: https://mp.weixin.qq.com/s?__biz=MzI2Mzk4MjczMQ==&mid=2247484753&idx=1&sn=1f149152c2d3515ac35e36b7913320c1
-    - author: ai辅助逆向手记
-      release_time: 2026.12.24 11:40:25
-      title: 05｜请求体对上了，验证还是返回 500
-      url: https://mp.weixin.qq.com/s?__biz=MzkxMzMxMjM0Ng==&mid=2247483952&idx=1&sn=af089da30ca42de33c7db8fc3421f49d
-    - author: 轩辕的编程宇宙
-      release_time: 2026.12.24 11:17:17
-      title: iPhone爆重大安全漏洞，赶紧升级！AI冲击网络安全的故事还在上演
-      url: https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&mid=2247507394&idx=1&sn=30c24789b531025edd1c45f0f088c8bb
-    - author: wangyu223
-      release_time: 2026.12.24 11:12:00
-      title: 新版0.3.1 tls-profile requests补丁库 支持免编译自定义TLS 指纹
-      url: https://mp.weixin.qq.com/s?__biz=MzY4ODI4MzQwNQ==&mid=2247483997&idx=1&sn=871b7e2925d93ce97db4a3a888949c9e
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
