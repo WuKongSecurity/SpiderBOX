@@ -247,6 +247,10 @@
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
+    - author: jycone
+      release_time: 2026.12.31 22:13:00
+      title: zjs 加密脚本解密报告
+      url: https://www.52pojie.cn/thread-2145515-1-1.html
     - author: jiang08
       release_time: 2026.12.31 00:46:00
       title: 逆向实战：某运营商云盘APP
@@ -363,10 +367,6 @@
       release_time: 2026.12.12 21:28:00
       title: 阿里V3大疆官网登录短信滑动验证码
       url: https://www.52pojie.cn/thread-2142385-1-1.html
-    - author: DryHeyyy
-      release_time: 2026.12.10 15:00:00
-      title: 数美滑块验证码协议级绕过
-      url: https://www.52pojie.cn/thread-2142043-1-1.html
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
