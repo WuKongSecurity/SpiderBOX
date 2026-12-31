@@ -124,6 +124,14 @@
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
+    - author: 沐阳逆向与AI学习
+      release_time: 2026.12.31 09:47:29
+      title: 2026年终复盘：AI长出手脚这一年，一个人真能顶一支团队了。
+      url: https://mp.weixin.qq.com/s?__biz=MzI2Mzk4MjczMQ==&mid=2247484853&idx=1&sn=4b293d1e0c5931c6b7294a1158e546d3
+    - author: Coder小Q
+      release_time: 2026.12.31 08:30:00
+      title: 【年终总结】2026 年终总结：大震惊
+      url: https://mp.weixin.qq.com/s?__biz=MzUwOTc3MTQyNg==&mid=2247498451&idx=1&sn=b9f95ffcd2c8fc92804178b52077d28c
     - author: 毫不犹豫使用AI逆向
       release_time: 2026.12.30 16:58:31
       title: IPAD企微 群管理业务 协议实现
@@ -236,14 +244,6 @@
       release_time: 2026.12.25 11:58:57
       title: 安卓/iOS 60帧同屏 + 全协议抓包 + AI 自动还原签名！我做的逆向工作台今天正式发布
       url: https://mp.weixin.qq.com/s?__biz=MzI2Mzk4MjczMQ==&mid=2247484774&idx=1&sn=e7ff1e9871aaab0ffed6e58e38c98c78
-    - author: 软件安全与逆向分析
-      release_time: 2026.12.25 11:02:53
-      title: 来了！你要的全平台逆向分析神器-逆向之眼，一眼看穿程序本质
-      url: https://mp.weixin.qq.com/s?__biz=MzU3MTY5MzQxMA==&mid=2247485604&idx=1&sn=9de6819d8a2e098b1df63f1ca0233650
-    - author: R逆向
-      release_time: 2026.12.24 20:50:25
-      title: AI 逆向实战：某本地生活 App mtgsig 签名与 DFP 指纹全链路还原
-      url: https://mp.weixin.qq.com/s?__biz=Mzg4MjY3NjA3Mw==&mid=2247483961&idx=1&sn=25e10b57453b3d4ba3d53b244c4afa89
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
@@ -370,6 +370,30 @@
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: 梧桐生
+      release_time: 2026.12.31 15:46:15
+      title: '[原创]深入剖析 Apple dyld4 与现代 Mach-O 加载机制：Chained Fixups、PAC 与解析实战'
+      url: https://bbs.kanxue.com/thread-294108.htm
+    - author: 幻鳕
+      release_time: 2026.12.31 13:59:04
+      title: '[原创]Android 设备指纹：从采集、检测到 SDK 逆向（中）'
+      url: https://bbs.kanxue.com/thread-294106.htm
+    - author: 幻鳕
+      release_time: 2026.12.31 13:34:02
+      title: '[原创]Android 设备指纹：风控视角下的四层模型与对抗思路（上）'
+      url: https://bbs.kanxue.com/thread-294105.htm
+    - author: 幻鳕
+      release_time: 2026.12.31 13:21:00
+      title: '[原创]客户端底层迁到 Rust 之后，逆向到底变了什么——以接口签名和 MQTT 长连接为例'
+      url: https://bbs.kanxue.com/thread-294104.htm
+    - author: 梧桐生
+      release_time: 2026.12.31 11:32:49
+      title: '[原创] iOS 端侧设备信息收集与风控技术全景：底层原理、隐私边界与审计排坑'
+      url: https://bbs.kanxue.com/thread-294101.htm
+    - author: method
+      release_time: 2026.12.31 11:26:49
+      title: '[原创]某大厂两代原生虚拟机的手工分析与还原记录'
+      url: https://bbs.kanxue.com/thread-294099.htm
     - author: 幻鳕
       release_time: 2026.12.30 17:33:08
       title: '[原创]从 Google Play Integrity 到移动端设备可信认证：挑战-应答机制设计与实践'
@@ -467,30 +491,6 @@
       release_time: 2026.12.22 14:25:55
       title: '[分享]GCASH'
       url: https://bbs.kanxue.com/thread-293979.htm
-    - author: 一只鸭子
-      release_time: 2026.12.22 00:39:37
-      title: '[原创]【系列文章】阿里 sgmian 番外篇:阿里花指令与数据类型规范'
-      url: https://bbs.kanxue.com/thread-293976.htm
-    - author: 太岁又沐风
-      release_time: 2026.12.21 23:15:31
-      title: '[原创]AI 逆向分析实战：某购物 App 请求jdgs参数还原'
-      url: https://bbs.kanxue.com/thread-293975.htm
-    - author: 太岁又沐风
-      release_time: 2026.12.21 22:28:26
-      title: '[原创]AI 逆向实战：用 WDH 还原某航司网站 Shape 签名 ee30zvqlwf-*'
-      url: https://bbs.kanxue.com/thread-293972.htm
-    - author: ODcat
-      release_time: 2026.12.21 17:56:53
-      title: '[原创]XPosed的学习'
-      url: https://bbs.kanxue.com/thread-293968.htm
-    - author: 八月欢喜
-      release_time: 2026.12.21 16:27:38
-      title: XHS PC 端 WebSocket 长连接与消息协议分析
-      url: https://blog.csdn.net/weixin_52283613/article/details/172839794
-    - author: wx_阿伦_109
-      release_time: 2026.12.21 14:48:36
-      title: 针对app风控keybox设备大佬们是怎么解决的 能不能解决这些
-      url: https://bbs.kanxue.com/thread-293964.htm
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
