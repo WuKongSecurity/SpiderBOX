@@ -1,6 +1,10 @@
 - icon: fas fa-list
   list:
   - links:
+    - author: 逆向狗都不学
+      release_time: 2026.12.31 18:38:34
+      title: KernelPatch Module
+      url: https://www.bilibili.com/video/BV1oV2szYEBt
     - author: Breeze_122134
       release_time: 2026.12.30 18:13:05
       title: 腾讯天御滑块
@@ -117,10 +121,6 @@
       release_time: 2026.11.16 17:00:52
       title: Android逆向之SO文件加固
       url: https://www.bilibili.com/video/BV1d4sP6qEu4
-    - author: B站用户骚神
-      release_time: 2026.11.14 10:53:37
-      title: 【鱼神插件1.3.0】-以头脑风暴的方式用AI写代码。
-      url: https://www.bilibili.com/video/BV1wZWC6dEoT
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
@@ -247,6 +247,14 @@
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
+    - author: jiang08
+      release_time: 2026.12.31 00:46:00
+      title: 逆向实战：某运营商云盘APP
+      url: https://www.52pojie.cn/thread-2145335-1-1.html
+    - author: 91vip
+      release_time: 2026.12.30 18:57:00
+      title: 小米 9 SE + Ubuntu chroot：一次 360 企业加固脱壳与无头 AI 远程环境记录
+      url: https://www.52pojie.cn/thread-2145285-1-1.html
     - author: '13955925361'
       release_time: 2026.12.29 16:36:00
       title: 阿里V2 集蜂云纯算
@@ -359,14 +367,6 @@
       release_time: 2026.12.10 15:00:00
       title: 数美滑块验证码协议级绕过
       url: https://www.52pojie.cn/thread-2142043-1-1.html
-    - author: lrj2025kernel
-      release_time: 2026.12.06 20:38:00
-      title: 从0构造apk,不依赖 IDE 和 Gradle
-      url: https://www.52pojie.cn/thread-2141404-1-1.html
-    - author: lrj2025kernel
-      release_time: 2026.12.05 16:26:00
-      title: 安卓apk手动插桩
-      url: https://www.52pojie.cn/thread-2141251-1-1.html
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
