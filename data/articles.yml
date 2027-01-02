@@ -1,6 +1,10 @@
 - icon: fas fa-list
   list:
   - links:
+    - author: 小肩膀-逆向安全培训
+      release_time: 2027.01.02 18:52:55
+      title: 【AI写内存科技】自动日常副本+日常任务
+      url: https://www.bilibili.com/video/BV1Qum3zQEn5
     - author: 逆向狗都不学
       release_time: 2026.12.31 18:38:34
       title: KernelPatch Module
@@ -117,10 +121,6 @@
       release_time: 2026.11.17 13:38:46
       title: 基于linker的so加固-linker执行流程1
       url: https://www.bilibili.com/video/BV1Dusg6VESv
-    - author: 逆向狗都不学
-      release_time: 2026.11.16 17:00:52
-      title: Android逆向之SO文件加固
-      url: https://www.bilibili.com/video/BV1d4sP6qEu4
     logo: images/logo/bilibili_32x32.png
     term: 哔哩哔哩
   - links:
