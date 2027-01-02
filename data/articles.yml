@@ -247,6 +247,18 @@
     logo: images/logo/mpweixin_32x32.png
     term: 公众号
   - links:
+    - author: XiaoYangTech
+      release_time: 2027.01.01 22:00:00
+      title: 白板上的江湖：国家中小学智慧教育平台逆向长记
+      url: https://www.52pojie.cn/thread-2145638-1-1.html
+    - author: chn264
+      release_time: 2027.01.01 21:04:00
+      title: 去除某乎开屏广告 + 分析某梆字符串解密算法
+      url: https://www.52pojie.cn/thread-2145629-1-1.html
+    - author: wuaixiaojiu
+      release_time: 2027.01.01 19:30:00
+      title: 用编译器打败虚拟机：ARM64 VMProtect 3.12 纯静态去混淆与去虚拟化实录
+      url: https://www.52pojie.cn/thread-2145623-1-1.html
     - author: jycone
       release_time: 2026.12.31 22:13:00
       title: zjs 加密脚本解密报告
@@ -355,21 +367,13 @@
       release_time: 2026.12.15 21:25:00
       title: 汽水音乐移动端取流机制解析
       url: https://www.52pojie.cn/thread-2142811-1-1.html
-    - author: '13955925361'
-      release_time: 2026.12.15 20:06:00
-      title: 阿里v3大疆滑动验证码解决换代的问题
-      url: https://www.52pojie.cn/thread-2142798-1-1.html
-    - author: lrj2025kernel
-      release_time: 2026.12.14 15:34:00
-      title: c语言实现Dex文件解析器
-      url: https://www.52pojie.cn/thread-2142577-1-1.html
-    - author: '13955925361'
-      release_time: 2026.12.12 21:28:00
-      title: 阿里V3大疆官网登录短信滑动验证码
-      url: https://www.52pojie.cn/thread-2142385-1-1.html
     logo: images/logo/52pojie_32x32.png
     term: 吾爱破解
   - links:
+    - author: 考古学家lx(李玺)
+      release_time: 2027.01.02 02:46:22
+      title: TikTok X-Dynosaur5.3.1
+      url: https://blog.csdn.net/weixin_43582101/article/details/163339975
     - author: mb_bhbepvnr
       release_time: 2027.01.01 21:16:12
       title: '[原创] 去除某乎开屏广告 + 分析某梆字符串解密算法'
@@ -487,10 +491,6 @@
       release_time: 2026.12.25 17:04:12
       title: '[原创] 利用CVE-2022-38694刷机天翼一号 2021（TYH211U）到发现一个新的ROOT管理工具AxManager'
       url: https://bbs.kanxue.com/thread-294009.htm
-    - author: 太岁又沐风
-      release_time: 2026.12.24 20:48:00
-      title: '[原创]AI 逆向实战：某本地生活 App mtgsig 签名与 DFP 指纹全链路还原'
-      url: https://bbs.kanxue.com/thread-294002.htm
     logo: images/logo/kanxue_32x32.png
     term: 看雪论坛/先知社区/CSDN等
   taxonomy: 最新文章/视频
